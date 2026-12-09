@@ -6,8 +6,8 @@ Everything you need for the course is here. Each session's folder appears **on t
 
 | When | Open |
 |---|---|
-| Before the course | [Course Outline](Course%20Outline.md) and [Before the course](Before%20the%20course.md) (set up your laptop) |
-| Session 1 | [Afternoon Guide](Session%2001%20-%20LLMs%20vs%20Agents/Afternoon%20Guide.md) · [Slides](Session%2001%20-%20LLMs%20vs%20Agents/Slides.pdf) |
+| Before the course | [Course Outline](Course%20Outline.md) |
+| Session 1 | [Afternoon Guide](Session%2001%20-%20LLMs%20vs%20Agents/Afternoon%20Guide.md) · [Slides](Session%2001%20-%20LLMs%20vs%20Agents/Slides.pdf) · [Set up your laptop and Git](Session%2001%20-%20LLMs%20vs%20Agents/Set%20up%20your%20laptop%20and%20Git.pdf) |
 
 ## Get it on your laptop
 
