@@ -11,8 +11,8 @@ Decide now who is **Teammate A** (creates the repository) and **Teammate B**.
 ## Part 1. Set up (about 1 hour 30 minutes)
 
 ### Step 1. Check your laptop (both)
-In the terminal, run the five lines of the "Final check" table at the end of *Before the course*. If one fails, redo
-that part of *Before the course* first.
+In the terminal, run the six lines of the "Final check" slide in this morning's *Set up your laptop* slides
+(`Set up your laptop and Git.pdf`, in this folder). If one fails, redo that step of the slides first.
 
 ### Step 2. Get the course repository (both)
 1. In the terminal: `cd C:\dev` (Mac: `cd ~/dev`).
