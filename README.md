@@ -9,6 +9,7 @@ link each morning.
 | When | What is here |
 |---|---|
 | Before the course | [Course Outline](Course%20Outline.md), [Setup card: start here, from zero](Cards/Setup%20card%20-%20Start%20here%20from%20zero.md), and the [starter](starter/) project your team copies in Session 1 |
+| Session 1 | [Session 01 - LLMs vs Agents](Session%2001%20-%20LLMs%20vs%20Agents/) |
 
 Also here: [Afternoon Assignments](Afternoon%20Assignments.md) (one a day, turned in on Google Classroom before
 9:30 AM the next class day), the [Cards](Cards/) folder (setup cards and step-by-step cards) and, from the
