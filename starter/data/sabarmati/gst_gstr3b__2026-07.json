@@ -1,0 +1,90 @@
+{
+  "gstin": "24AAKCS4821M1Z2",
+  "ret_period": "072026",
+  "sup_details": {
+    "osup_det": {
+      "txval": 4810000.0,
+      "iamt": 28860.0,
+      "camt": 105820.0,
+      "samt": 105820.0,
+      "csamt": 0
+    },
+    "osup_zero": {
+      "txval": 0,
+      "iamt": 0,
+      "csamt": 0
+    },
+    "osup_nil_exmp": {
+      "txval": 0
+    },
+    "isup_rev": {
+      "txval": 0,
+      "iamt": 0,
+      "camt": 0,
+      "samt": 0,
+      "csamt": 0
+    },
+    "osup_nongst": {
+      "txval": 0
+    }
+  },
+  "inter_sup": {
+    "unreg_details": [
+      {
+        "pos": "27",
+        "txval": 577200.0,
+        "iamt": 28860.0
+      }
+    ],
+    "comp_details": [],
+    "uin_details": []
+  },
+  "itc_elg": {
+    "itc_avl": [
+      {
+        "ty": "OTH",
+        "iamt": 26839.8,
+        "camt": 98412.6,
+        "samt": 98412.6,
+        "csamt": 0
+      }
+    ],
+    "itc_rev": [
+      {
+        "ty": "OTH",
+        "iamt": 0,
+        "camt": 0,
+        "samt": 0,
+        "csamt": 0
+      }
+    ],
+    "itc_net": {
+      "iamt": 26839.8,
+      "camt": 98412.6,
+      "samt": 98412.6,
+      "csamt": 0
+    },
+    "itc_inelg": [
+      {
+        "ty": "OTH",
+        "iamt": 0,
+        "camt": 0,
+        "samt": 0,
+        "csamt": 0
+      }
+    ]
+  },
+  "intr_ltfee": {
+    "intr_details": {
+      "iamt": 0,
+      "camt": 0,
+      "samt": 0,
+      "csamt": 0
+    }
+  },
+  "_meta": {
+    "synthetic": true,
+    "scenario": "sabarmati-agro-traders",
+    "generated_by": "data/sabarmati/generate.py"
+  }
+}

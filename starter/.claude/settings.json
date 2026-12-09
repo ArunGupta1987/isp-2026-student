@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 .claude/hooks/check_docs.py --stop-hook || python .claude/hooks/check_docs.py --stop-hook"
+          }
+        ]
+      }
+    ]
+  }
+}

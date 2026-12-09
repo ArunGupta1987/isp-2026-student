@@ -1,0 +1,12 @@
+# Exact versions: pinned so a compromised new release can't slip in (see Session 11).
+# Upgrade deliberately, then re-run the tests.
+pillow==12.3.0         # reads images and video frames (multimodal evidence)
+pydantic==2.14.3
+fastmcp==4.2.0
+fastapi==0.163.1
+uvicorn==0.54.0
+httpx==0.28.1         # calls the AI companies directly (app/llm.py) and FastAPI's TestClient
+Faker==40.54.0
+jsonschema==4.26.0
+python-dotenv==1.2.4
+pytest==9.2.0

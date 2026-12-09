@@ -1,0 +1,39 @@
+{
+  "reference_id": 90412337,
+  "GSTIN": "24AAKCS4821M1Z2",
+  "legal_name_of_business": "SABARMATI AGRO TRADERS PRIVATE LIMITED",
+  "trade_name_of_business": "SABARMATI AGRO TRADERS",
+  "center_jurisdiction": "Range-II, Division-V, Ahmedabad South",
+  "state_jurisdiction": "Ghatak 52 (Ahmedabad)",
+  "date_of_registration": "2017-07-01",
+  "constitution_of_business": "Private Limited Company",
+  "taxpayer_type": "Regular",
+  "gst_in_status": "Active",
+  "last_update_date": "2026-11-02",
+  "nature_of_business_activities": [
+    "Wholesale Business",
+    "Warehouse / Depot"
+  ],
+  "principal_place_address": "Plot 14, Narol Industrial Estate, Ahmedabad, Gujarat, 382405",
+  "principal_place_split_address": {
+    "building_name": "",
+    "street": "Plot 14, Narol Industrial Estate",
+    "location": "Narol",
+    "building_number": "",
+    "district": "Ahmedabad",
+    "state": "Gujarat",
+    "city": "Ahmedabad",
+    "flat_number": "",
+    "latitude": "",
+    "longitude": "",
+    "pincode": "382405"
+  },
+  "additional_address_array": [],
+  "valid": true,
+  "message": "GSTIN Exists",
+  "_meta": {
+    "synthetic": true,
+    "scenario": "sabarmati-agro-traders",
+    "generated_by": "data/sabarmati/generate.py"
+  }
+}

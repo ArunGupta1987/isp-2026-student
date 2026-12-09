@@ -1,0 +1,38 @@
+{
+  "reference_id": 90412338,
+  "GSTIN": "24AAQFN2290R1ZI",
+  "legal_name_of_business": "NARMADA FOODS LLP",
+  "trade_name_of_business": "NARMADA FOODS",
+  "center_jurisdiction": "Range-II, Division-V, Ahmedabad South",
+  "state_jurisdiction": "Ghatak 52 (Ahmedabad)",
+  "date_of_registration": "2026-07-15",
+  "constitution_of_business": "Limited Liability Partnership",
+  "taxpayer_type": "Regular",
+  "gst_in_status": "Active",
+  "last_update_date": "2026-11-02",
+  "nature_of_business_activities": [
+    "Wholesale Business"
+  ],
+  "principal_place_address": "Shed 3, Narol Industrial Estate, Ahmedabad, Gujarat, 382405",
+  "principal_place_split_address": {
+    "building_name": "",
+    "street": "Shed 3, Narol Industrial Estate",
+    "location": "Narol",
+    "building_number": "",
+    "district": "Ahmedabad",
+    "state": "Gujarat",
+    "city": "Ahmedabad",
+    "flat_number": "",
+    "latitude": "",
+    "longitude": "",
+    "pincode": "382405"
+  },
+  "additional_address_array": [],
+  "valid": true,
+  "message": "GSTIN Exists",
+  "_meta": {
+    "synthetic": true,
+    "scenario": "sabarmati-agro-traders",
+    "generated_by": "data/sabarmati/generate.py"
+  }
+}

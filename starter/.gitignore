@@ -1,0 +1,12 @@
+# secrets
+.env
+# local cost ledger and caches
+costs.csv
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+promptfoo-output/
+ledger/
+# when /speckit-docs-sync last ran on this laptop (used by .claude/hooks/check_docs.py)
+.specify/docs-sync-stamp

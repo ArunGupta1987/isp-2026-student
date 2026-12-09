@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PAN verification response (Setu form)",
+  "description": "Result of checking a PAN with the Income Tax database, in Setu's PAN API response form.",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "object",
+      "properties": {
+        "aadhaar_seeding_status": {
+          "type": "string"
+        },
+        "category": {
+          "type": "string"
+        },
+        "full_name": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "middle_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "category",
+        "full_name"
+      ],
+      "additionalProperties": false
+    },
+    "message": {
+      "type": "string"
+    },
+    "verification": {
+      "type": "string",
+      "enum": [
+        "success",
+        "failed"
+      ]
+    },
+    "traceId": {
+      "type": "string"
+    },
+    "_meta": {
+      "type": "object",
+      "properties": {
+        "synthetic": {
+          "type": "boolean"
+        },
+        "scenario": {
+          "type": "string"
+        },
+        "generated_by": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "required": [
+    "message",
+    "verification"
+  ],
+  "additionalProperties": false
+}
