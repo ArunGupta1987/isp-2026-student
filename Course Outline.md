@@ -209,7 +209,7 @@ Learn how agents use documents and data through RAG (retrieval-augmented generat
 
 **Afternoon Student Lab Session**
 
-Build the document search, RAG or database layer, make every important answer cite its source, and hide personal data before it reaches an AI. Write a cite-your-source skill. Pull the latest version before starting, and resolve a merge conflict with Claude's help.
+Build the document search, RAG or database layer, make every important answer cite its source, and hide personal data before it reaches an AI. Write a cite-your-source skill.
 
 **Assignment:** document search with cited answers, a tamper-proof record, personal data hidden with Presidio, and a cite-your-source skill.
 
@@ -233,7 +233,7 @@ Learn how agents keep state and memory over long-running, multi-day work, and ho
 
 **Afternoon Student Lab Session**
 
-Add state, checkpoints and stopping rules to the workflow. Break it on purpose (timeouts, missing data) and make it recover or hand over to a person. Debug one bad answer with the five steps, and practise undoing on the team's own project.
+Add state, checkpoints and stopping rules to the workflow. Break it on purpose (timeouts, missing data) and make it recover or hand over to a person. Debug one bad answer with the five steps.
 
 **Assignment:** checkpoints, stopping rules and handover to a person, planted failures each proven by a test, and one bad answer debugged.
 
@@ -275,7 +275,7 @@ Learn how agentic systems can be attacked or misused through prompt injection, u
 
 **Afternoon Student Lab Session**
 
-Attack the team's own product (prompt injection, unsafe actions, too much power) and add a tested control for each. Add Langfuse tracing and a spending cap, scan with Gitleaks and fix what it finds, keep keys in GitHub Secrets, and redeploy.
+Attack the team's own product (prompt injection, unsafe actions, too much power) and add a tested control for each. Add Langfuse tracing and a spending cap, scan with Gitleaks and fix what it finds, and redeploy.
 
 **Assignment:** an attack table with a tested control for each attack, tracing, a spending cap in code, a clean Gitleaks scan and a redeployed demo.
 
@@ -303,7 +303,7 @@ Students pitch their agentic app (website and demo) and receive feedback.
 
 **Afternoon Student Lab Session**
 
-Rehearse the pitch and demo, and make the final improvements using the morning's feedback. Prepare the repository for investors: a clear README, an architecture diagram and a test badge.
+Make the final improvements using the morning's feedback, finish the pitch deck, and prepare an investor-ready repository.
 
 **Assignment (due before the Expo):** the feedback changes, an investor-ready repository, the final pitch deck and the Expo version tagged.
 
