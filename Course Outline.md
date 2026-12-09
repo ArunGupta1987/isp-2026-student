@@ -73,7 +73,7 @@ Each morning is taught on two screens: the slides on one, and the Claude Code de
 
 ### Expectations from Students
 
-Students should bring a laptop. Before Session 1, each student follows the course's setup card, which explains every step for Windows and Mac, to install Claude Code (with the Claude Pro plan the course provides), Git and Python, and completes Anthropic Academy's free Claude Code 101 course. A setup clinic is held in the first week for anyone who is stuck. Students create a GitHub account with their university email and apply for the GitHub Student Developer Pack; GitHub Codespaces is the back-up for laptops that cannot run Docker. Each team keeps its product in its own public GitHub repository, created from the course starter, saves (commits and pushes) its work every session and tags each session's version. Students are expected to review what the coding assistant changes, run tests, and understand the main parts of their system even when the AI writes much of the code.
+Students should bring a laptop. Before Session 1, each student follows the course's setup card, which explains every step for Windows and Mac, to install Claude Code (with the Claude Pro plan the course provides), Git and Python, and completes Anthropic Academy's free Claude Code 101 course. A setup clinic is held in the first week for anyone who is stuck. Students create a GitHub account with their university email and apply for the GitHub Student Developer Pack. Each team keeps its product in its own public GitHub repository, created from the course starter, saves (commits and pushes) its work every session and tags each session's version. Students are expected to review what the coding assistant changes, run tests, and understand the main parts of their system even when the AI writes much of the code.
 
 Each afternoon ends with a required team assignment that applies that morning to the team's own product: a one-page reflection on what the team accomplished, written without AI, and a link to the team's repository at that day's tag, turned in on Google Classroom before 9:30 AM on the next class day. Teams that keep up with all thirteen assignments finish with a deployed, production-grade product by the Expo.
 
@@ -99,7 +99,7 @@ Depending on the needs of the chosen problem, projects will draw on course conce
 
 No single textbook is required. Instructor slides, live demos, the Detective Agent running example, the course starter repository, step-by-step setup cards and afternoon guides, and synthetic BFSI data are the main course materials.
 
-**Tools:** Every student has a Claude Pro plan for Claude Code, provided by the course; free back-ups (Gemini in Google AI Studio, build.nvidia.com and Hugging Face) cover the days when the limit runs out. The other tools are free, from known and reputable makers, and run on an ordinary laptop without a GPU: Git and GitHub (with the Student Developer Pack and Codespaces), GitHub Spec Kit, Supabase with pgvector, Pydantic, FastMCP, Docling, Presidio, promptfoo, Langfuse, React and FastAPI, Docker, PostHog and Gitleaks, with further tools introduced session by session. Core libraries come pre-configured in the starter repository. Students learn to check each tool's cost, data-use terms and licence before using it in a product.
+**Tools:** Every student has a Claude Pro plan for Claude Code, provided by the course; free back-ups (Gemini in Google AI Studio, build.nvidia.com and Hugging Face) cover the days when the limit runs out. The other tools are free, from known and reputable makers, and run on an ordinary laptop without a GPU: Git and GitHub (with the Student Developer Pack), GitHub Spec Kit, Supabase with pgvector, Pydantic, FastMCP, Docling, Presidio, promptfoo, Langfuse, React and FastAPI, Vercel, PostHog and Gitleaks, with further tools introduced session by session. Core libraries come pre-configured in the starter repository. Students learn to check each tool's cost, data-use terms and licence before using it in a product.
 
 **Detailed course content:** A companion document lists every topic covered in each morning session, in order.
 
@@ -255,15 +255,15 @@ Build the interface around the target user's daily work, including a screen wher
 
 **Topic & Subtopic Details**
 
-Learn how to package the application with Docker so it runs the same on any computer, and deploy it to the internet (GitHub Codespaces to run it; the screens on Vercel, the backend on Render or Hugging Face Spaces, and Supabase for login and the database). Learn what real customer use needs: HTTPS, login and roles, separating each client's data, secrets and backups. Understand every cost of running an agent, and choose models to control token use.
+Learn how to package the application so it can be deployed straight from its GitHub repository with no secret keys in it, and deploy it to the internet: Vercel builds and hosts the screens and the backend, and Supabase for the database and logins. Every push then updates the live app by itself. Learn what real customer use needs: HTTPS, login and roles, separating each client's data, secrets and backups. Understand every cost of running an agent, and choose models to control token use.
 
 **Founder's Corner:** cost, price and margin: pricing models and a first pass at unit economics.
 
 **Afternoon Student Lab Session**
 
-Package the project with Docker and put a demo online. Add hosting and review-time costs to the cost log, compare the cost per task on two models, and estimate a price.
+Deploy the project on Vercel, with Supabase for its data and the secret keys in Vercel's settings. Add hosting and review-time costs to the cost log, compare the cost per task on two models, and estimate a price.
 
-**Assignment:** the product packaged with Docker, a live demo anyone can open, and a cost table with a price estimate.
+**Assignment:** the product deployed on Vercel with Supabase for its data and no secret keys in the repository, a live demo anyone can open, and a cost table with a price estimate.
 
 ### Session 11: Securing, Monitoring and Auditing the System
 

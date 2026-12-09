@@ -86,8 +86,7 @@ GitHub is the website where your team's project will live, so your teammate and 
    Write the username down.
 3. Type in the code GitHub emails you. **You should see** your GitHub home page with your username at the top right.
 4. Go to `https://education.github.com/pack` and apply as a student with your university email. Approval takes
-   about three days; you do not need to wait for it. It includes Codespaces (a computer in the cloud), the back-up if
-   your laptop cannot run Docker (step 10).
+   about three days; you do not need to wait for it.
 
 You create your team's repository (the project folder on GitHub) in Session 1's Afternoon Guide, not now.
 
@@ -122,17 +121,7 @@ Node.js lets your laptop run web tools; you need it from Session 7.
 2. Open the file, click **Next** (Windows) or **Continue** (Mac) on each screen, then **Install**.
 3. Open a new terminal and type `node --version`. **You should see** `v` and numbers.
 
-## 10. Install Docker Desktop
-
-Docker runs an app in a sealed box so it works the same on any computer; you need it in Session 10.
-
-1. In the browser, go to `https://www.docker.com/products/docker-desktop` and download it for your computer (on a
-   Mac, pick **Apple Silicon** if Apple menu → **About This Mac** shows an "Apple M" chip, otherwise **Intel**).
-2. Open the file and install it, accepting the suggested options. Restart the laptop if it asks.
-3. Open **Docker Desktop** and wait until it says the engine is running.
-4. In a new terminal, type `docker run hello-world`. **You should see** `Hello from Docker!`. On Windows, if it asks for WSL 2 or virtualization, see the stuck table.
-
-## 11. Create the free website accounts
+## 10. Create the free website accounts
 
 In the browser, sign up for a free account on each site (use your university email). Use only made-up data in them:
 Gemini's free tier may use what you type to train its AI.
@@ -141,11 +130,11 @@ Gemini's free tier may use what you type to train its AI.
 |---|---|
 | `https://aistudio.google.com` (you must be 18 or over) | Gemini, a back-up AI for when your Claude limit runs out (Session 2) |
 | `https://build.nvidia.com` | another free back-up AI |
-| `https://huggingface.co` | another free back-up AI, and a place to share AI apps |
+| `https://huggingface.co` | another free back-up AI |
 | `https://supabase.com` | a database and login service for your product (a free project pauses after a week unused; restore it from its dashboard) |
 | `https://cloud.langfuse.com` | shows what your AI did and what it cost |
 
-## 12. Do the Claude Code 101 course
+## 11. Do the Claude Code 101 course
 
 In the browser, go to `https://anthropic.skilljar.com/claude-code-101` and complete Anthropic Academy's free course
 (about 1.5 to 3 hours, with a certificate), so everyone starts Session 1 with the same basics.
@@ -162,7 +151,6 @@ Open a new terminal and type each line. All must answer as shown.
 | `gh auth status` | `Logged in to github.com` and your username |
 | `python --version` (Mac: `python3 --version`) | `Python 3.` and numbers |
 | `node --version` | `v` and numbers |
-| `docker run hello-world` | `Hello from Docker!` |
 
 Then get the course files: follow "Get it on your laptop" in the course README.
 
@@ -175,6 +163,5 @@ Then get the course files: follow "Get it on your laptop" in the course README.
 | `python --version` opens the Microsoft Store or prints nothing (Windows) | Repeat step 8 and tick **Add python.exe to PATH** |
 | The sign-in page does not open (step 5 or 7) | Copy the web address the terminal shows into your browser |
 | Claude Code says your plan does not include Claude Code | In Claude Code type `/login` and sign in with the account the course gave you |
-| Docker says WSL 2 or virtualization is missing (Windows) | Bring it to the setup clinic (the first week's help session; it needs a start-up setting changed); use Codespaces until then |
 | The terminal seems frozen | Press `Ctrl+C` once to stop the current command |
 | Still stuck after about 20 minutes | Come to the instructor's office with your laptop and what you tried |
