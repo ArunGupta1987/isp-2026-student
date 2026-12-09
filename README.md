@@ -1,23 +1,61 @@
-# Reimagining Finance with Agentic AI: student materials
+# Reimagining Finance with Agentic AI
 
 Ahmedabad University · Independent Study Period, December 2026 · Professor Arun Gupta
 
-This page grows during the course. Each session's materials appear here **on the morning of that session**:
-the afternoon guide, the slides, and that day's part of the afternoon assignments. Google Classroom posts the
-link each morning.
+Everything you need for the course is here. Each session's folder appears **on the morning of that session**.
 
-| When | What is here |
+| When | Open |
 |---|---|
-| Before the course | [Course Outline](Course%20Outline.md), [Setup card: start here, from zero](Cards/Setup%20card%20-%20Start%20here%20from%20zero.md), and the [starter](starter/) project your team copies in Session 1 |
-| Session 1 | [Session 01 - LLMs vs Agents](Session%2001%20-%20LLMs%20vs%20Agents/) |
+| Before the course | [Course Outline](Course%20Outline.md) and [Before the course](Before%20the%20course.md) (set up your laptop) |
+| Session 1 | [Afternoon Guide](Session%2001%20-%20LLMs%20vs%20Agents/Afternoon%20Guide.md) · [Slides](Session%2001%20-%20LLMs%20vs%20Agents/Slides.pdf) |
 
-Also here: [Afternoon Assignments](Afternoon%20Assignments.md) (one a day, turned in on Google Classroom before
-9:30 AM the next class day), the [Cards](Cards/) folder (setup cards and step-by-step cards) and, from the
-end of Session 1, the [Detective Agent](detective-agent/) (the course's running example, one folder per class).
+## Get it on your laptop
 
-**Get it on your laptop once, then update it each morning.** In the terminal, in your course folder
-(`C:\dev` on Windows, `~/dev` on a Mac): the first time, `gh repo clone ArunGupta1987/isp-2026-student`; after
-that, `cd isp-2026-student` and then `git pull`. The *Setup card: your team's repository on GitHub* walks you
-through it.
+In the terminal, in your course folder (`cd C:\dev` on Windows, `cd ~/dev` on a Mac):
 
-**Never** put a password, an API key or real customer data in your own repository: it is public.
+- **First time:** `gh repo clone ArunGupta1987/isp-2026-student`
+- **Every morning after that:** `cd isp-2026-student`, then `git pull`
+
+## Your daily routine
+
+In Claude Code, inside your team's repository. Type each prompt as shown:
+
+1. **Start:** `Pull the latest changes from GitHub.`
+2. **New piece of work (from Session 5):** `Create a branch called feature/short-name and switch to it.`
+3. **Build:** plan first (press `Shift+Tab` for Plan Mode), read every change before you choose **Yes**, and never let
+   Claude Code weaken a test to make it pass.
+4. **Check:** `Run the tests and tell me the result.`
+5. **Save:** `Commit this with a clear message and push it to GitHub.`
+6. **From Session 7:** `Open a pull request into main.` Your teammate reads it and merges it on GitHub.
+7. **End of the afternoon:** fill in today's entry in `LOG.md`, then submit today's assignment (below).
+
+Never put a password, an API key or real customer data in your repository: it is public. Keys go only in `.env`.
+
+## Submitting each afternoon's assignment
+
+Due **before 9:30 AM on the next class day** (Session 13: before the Expo). Both teammates turn it in. What to build
+and what to write about are in **Today's assignment**, at the end of that session's Afternoon Guide.
+
+1. **Together, without AI**, write a one-page reflection sheet in Google Docs: what you set out to do, what you did,
+   what did not work and why, what you learned, what comes next, and who did what. Cover every point in today's
+   assignment. Then click **File → Download → PDF Document**.
+2. In Claude Code (replace `03` with today's session number):
+   `Commit and push all of today's changes, create the tag session-03 and push it, then give me our repository's web address at that tag.`
+   **From Session 7**, `main` is protected, so instead: `Put today's changes on a branch, push it and open a pull request into main.`
+   When your teammate has merged it: `Switch to main, pull, create the tag session-07, push it, and give me our repository's web address at that tag.`
+3. Screenshots, if today's assignment asks for them: Windows `Windows+PrtScn` (saved in **Pictures → Screenshots**);
+   Mac `Cmd+Shift+3` (saved on the **Desktop**).
+4. In the browser, open `https://classroom.google.com/c/ODk0MDczMzEwOTU4` with your **university** account, click
+   **Classwork**, then today's assignment. Use **Add or create → File** for the PDF and screenshots, and **Add or
+   create → Link** for the web address. Click **Turn in**. **You should see** "Turned in".
+
+## If you get stuck
+
+| What you see | Try this |
+|---|---|
+| `git pull` says "not a git repository" | You are in the wrong folder. Type `cd C:\dev\isp-2026-student` (Mac `cd ~/dev/isp-2026-student`) |
+| The push is rejected ("fetch first") | In Claude Code: `Pull the latest changes from GitHub, then push my commit.` |
+| "Tag already exists" | In Claude Code: `Move the tag session-03 to my latest commit and push it again.` |
+| You cannot see the class in Google Classroom | Switch to your university Google account (your picture, top right) |
+| Something is not finished by the deadline | Submit what you have and say what is missing in your reflection sheet |
+| Still stuck after about 20 minutes | Come to the instructor's office with your laptop and what you tried |
