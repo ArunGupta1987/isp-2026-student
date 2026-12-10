@@ -10,52 +10,75 @@ To paste, press `Ctrl+V` (Windows) or `Cmd+V` (Mac).
 
 Decide now who is **Teammate A** (creates the repository) and **Teammate B**.
 
-## Before you start: is your laptop ready? (both)
+## Part 0. Get your laptop ready (both)
 
-You set up your laptop this morning. Open a **new** terminal (Windows: press the Windows key, type `powershell`,
-click **Windows PowerShell**. Mac: press `Cmd+Space`, type `terminal`, press `Enter`) and type each line:
+**You need:** a laptop with Windows 10 or later, or macOS 13 or later; the **Claude account the course gave you**;
+your university email; and Word or Google Docs (free in the browser). You will install four free programs: **Git**
+(saves versions of your files), the **GitHub CLI** (lets your laptop talk to GitHub), the **Claude app** (where
+Claude Code runs) and **Python** (a programming language Claude Code sometimes uses to read files).
 
-| Type | You should see |
+**Already did this in the morning?** Open a terminal (step 0.1) and type each line below. If every line answers as
+shown and the Claude app has a **Code** tab, skip to "Claude Code in five steps". Otherwise do only the steps for the
+line that failed. Every step is safe to do twice.
+
+| Type in the terminal | You should see |
 |---|---|
+| `git --version` | `git version 2.` and numbers |
 | `git config --global user.name` | your name |
 | `gh auth status` | `Logged in to github.com` and your username |
 | `python --version` (Mac: `python3 --version`) | `Python 3.` and numbers |
 
-Then open the **Claude** app (Windows: Start menu; Mac: Applications). **You should see** a **Code** tab at the top
-of the left sidebar (if the sidebar shows only icons, hover over them to see the names).
+**0.1 Open a terminal.** Windows: press the Windows key, type `powershell`, click **Windows PowerShell**. Mac: press
+`Cmd+Space`, type `terminal`, press `Enter`. After installing anything, close the terminal and open a new one, so it
+finds the new program.
 
-All four as shown? Go to "Claude Code in five steps". If one was not, do that part of the set-up below, then check
-again. Every set-up step is safe to do twice. After installing anything, close the terminal and open a new one.
+**0.2 Make your course folder** (terminal): `mkdir C:\dev` (Mac: `mkdir ~/dev`). "Already exists" is fine.
 
-<details>
-<summary><b>Set-up steps (open only if a check above failed)</b></summary>
+**0.3 Install Git.**
+- Windows: in the browser go to `git-scm.com/downloads/win`, click **Click here to download** (64-bit Git for
+  Windows Setup), open the file, click **Next** on every screen, then **Install** and **Finish**.
+- Mac: in the terminal type `git --version`. If a window offers the "command line developer tools", click
+  **Install**, then **Agree**, and wait 5 to 15 minutes.
+- Check, in a new terminal: `git --version`. **You should see** `git version 2.` and numbers.
 
-1. **Course folder** (terminal): `mkdir C:\dev` (Mac: `mkdir ~/dev`). "Already exists" is fine.
-2. **Git**, the tool that saves versions of your files.
-   Windows: in the browser go to `git-scm.com/downloads/win`, click "64-bit Git for Windows Setup", open the file,
-   click **Next** on every screen, then **Install** and **Finish**.
-   Mac: in the terminal type `git --version`; if a window offers the "command line developer tools", click
-   **Install**, then **Agree**, and wait 5 to 15 minutes.
-3. **Tell Git who you are** (terminal), one line at a time, with your own name and university email:
-   ```text
-   git config --global user.name "Asha Patel"
-   git config --global user.email "asha.patel@ahduni.edu.in"
-   git config --global init.defaultBranch main
-   ```
-   **You should see** nothing: that means it worked.
-4. **The Claude app** (browser): go to `claude.ai/download`, download the app for your computer and install it.
-   Open it and sign in with the **Claude account the course gave you**.
-5. **Python** (browser): go to `python.org/downloads`, click **Download Python**, open the file. Windows: tick
-   **Add python.exe to PATH** (it lets the terminal find Python), then **Install Now**. Mac: **Continue** on each
-   screen, then **Install**.
-6. **GitHub account** (browser): go to `github.com`, click **Sign up**, use your university email and a username you
-   would put on a CV (for example `asha-patel`). Type the code GitHub emails you.
-7. **Connect your laptop to GitHub** (do this in the terminal, not in Claude Code, because it asks you questions): in
-   the browser, go to `cli.github.com`, download and install it. In a new terminal type `gh auth login`; choose
-   **GitHub.com**, **HTTPS**, **Yes**, **Login with a web browser**; type the one-time code in the browser and click
-   **Authorize github**. **You should see** `Logged in as` and your username.
+**0.4 Tell Git who you are** (terminal), one line at a time, with your own name and university email:
 
-</details>
+```text
+git config --global user.name "Asha Patel"
+git config --global user.email "asha.patel@ahduni.edu.in"
+git config --global init.defaultBranch main
+```
+
+**You should see** nothing: that means it worked.
+
+**0.5 Make a GitHub account** (browser): go to `github.com`, click **Sign up**, use your university email and a
+username you would put on a CV (for example `asha-patel`). Type the code GitHub emails you.
+
+**0.6 Install the GitHub CLI and sign in.**
+1. In the browser, go to `cli.github.com` and click **Download for Windows** (or **Download for Mac**).
+2. Open the downloaded file. Windows: click **Next** on every screen, then **Install** and **Finish**. Mac: click
+   **Continue** on each screen, then **Install**, and type your Mac password when asked.
+3. In a new terminal type `gh --version`. **You should see** `gh version 2.` and numbers.
+4. Type `gh auth login` (do this in the terminal, not in Claude Code, because it asks you questions). Use the arrow
+   keys and `Enter` to choose **GitHub.com**, **HTTPS**, **Yes**, **Login with a web browser**.
+5. Copy the one-time code it shows, press `Enter`, paste the code in the browser page that opens, and click
+   **Authorize github**. **You should see** `Logged in as` and your username in the terminal.
+
+**0.7 Install the Claude app and sign in.**
+1. In the browser, go to `claude.ai/download` and click **Download for Windows** (or **Download for macOS**).
+2. Open the downloaded file. Windows: follow the installer to the end. Mac: if a window shows the Claude icon and an
+   Applications folder, drag the icon onto the folder.
+3. Open **Claude** (Windows: Start menu; Mac: **Applications** folder). Sign in with the **Claude account the course
+   gave you**, not a personal free account.
+4. Click the **Code** tab at the top of the left sidebar (if you see only icons, hover over them to see the names).
+   **You should see** a message box with a row of small controls under it. If it asks you to upgrade, you are signed
+   in with the wrong account: click your name, sign out, and sign in with the course account.
+
+You do not need to change any setting in the app today.
+
+**0.8 Install Python** (browser): go to `python.org/downloads`, click **Download Python**, open the file. Windows:
+tick **Add python.exe to PATH** (it lets the terminal find Python), then **Install Now**. Mac: **Continue** on each
+screen, then **Install**. Check in a new terminal: `python --version` (Mac: `python3 --version`).
 
 ## Claude Code in five steps (all you need today)
 
@@ -67,8 +90,8 @@ today you need only this.
    - environment: choose **Local** (your own laptop; "Cloud" cannot see your files);
    - folder: click the folder control, choose **Open folder…** and pick `C:\dev` (Mac: the `dev` folder in your
      home folder). Each step below says which folder to pick.
-3. **Choose the mode Manual**, also in that row, so Claude Code asks you before every action. Leave the worktree
-   switch off and the model as it is.
+3. **Check the mode says Manual** (the default), also in that row, so Claude Code asks you before every action. Leave
+   the worktree switch off and the model as it is.
 4. **Talk to it:** paste the step's prompt into the message box and press `Enter`.
 5. **Approve or decline:** when Claude Code asks to run a command, read it. Approve it only if it matches the step
    (your own repository name and usernames); decline anything you do not recognise. To stop it at any time, click
@@ -228,7 +251,7 @@ brackets, then choose **Yes**:
 Create LOG.md if it does not exist, and add a "Session 1" entry. Built: team repository, README, ideas. Stuck on: [...]. Decided: [...]. Show me the change first.
 ```
 
-Then, in the Claude app, open **Settings → Usage** and note how much of your plan you used today, for your reflection.
+Then click the small usage ring in the row under the message box and note how much of your plan you used today, for your reflection.
 
 ### Step 9. Submit today's assignment (both teammates)
 
@@ -270,14 +293,15 @@ Commit and push all of today's changes, create the tag session-01 and push it, t
 
 | What you see | Try this |
 |---|---|
-| "is not recognized" or "command not found" | Close the terminal (or the Claude app), open it again, try again. Still failing? Do that part of the set-up steps above |
-| `gh` says you are not logged in | In a normal terminal (not Claude Code), run `gh auth login` (set-up step 7) |
+| "is not recognized" or "command not found" | Close the terminal (or the Claude app), open it again, try again. Still failing? Do that step of Part 0 again |
+| The Claude app asks you to upgrade, or has no **Code** tab | Sign out and sign in with the course's Claude account (step 0.7) |
+| `gh` says you are not logged in | In a normal terminal (not Claude Code), run `gh auth login` (step 0.6) |
 | A prompt does nothing useful, or Claude Code cannot find your files | Wrong folder: in the Code tab, start a new session and choose **Open folder…** → your team's folder |
 | Claude Code changed nothing, or is waiting | It is asking permission: read the request and approve or decline it |
 | `gh repo create` says the name already exists | Pick another name and paste the Step 2 prompt again |
 | The invitation step fails ("Not Found") | The username is misspelled. On your repository page: **Settings → Collaborators → Add people** |
 | `not a git repository` | Claude Code is on the wrong folder: start a new session on your team's folder (Step 3) |
-| `Author identity unknown` | Do set-up step 3 (tell Git who you are), then ask Claude Code to commit again |
+| `Author identity unknown` | Do step 0.4 (tell Git who you are), then ask Claude Code to commit again |
 | The push is rejected ("fetch first") | In Claude Code: `Pull the latest changes from GitHub, then push my commit.` |
 | "Tag already exists" | In Claude Code: `Move the tag session-01 to my latest commit and push it again.` |
 | You cannot see the class in Google Classroom | Switch to your university Google account (your picture, top right) |
