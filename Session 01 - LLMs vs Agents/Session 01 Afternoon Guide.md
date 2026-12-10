@@ -3,9 +3,10 @@
 **1:00–6:00 PM · With your teammate**
 
 By 6:00 you will have your team's repository (your project folder on GitHub) on both laptops, a README, two or three
-ideas for your agentic project, and a reflections note. Each step says where to type: the **terminal** (the window
-where you type commands), **Claude Code** (type `claude` in the terminal; it shows a `>` box where you type in plain
-English) or the **browser**. To paste, press `Ctrl+V` (Windows) or `Cmd+V` (Mac), then `Enter`.
+ideas for your agentic project, and a reflections note. Today **Claude Code does the GitHub work for you**: you type
+what you want in plain English, it shows each command, and you approve it. Each step says where to type: **Claude
+Code** (the **Code** tab in the Claude app), the **terminal** (the window where you type commands) or the **browser**.
+To paste, press `Ctrl+V` (Windows) or `Cmd+V` (Mac).
 
 Decide now who is **Teammate A** (creates the repository) and **Teammate B**.
 
@@ -16,20 +17,20 @@ click **Windows PowerShell**. Mac: press `Cmd+Space`, type `terminal`, press `En
 
 | Type | You should see |
 |---|---|
-| `cd C:\dev` (Mac: `cd ~/dev`) | the line now shows `dev` |
 | `git config --global user.name` | your name |
-| `claude --version` | numbers and `(Claude Code)` |
 | `gh auth status` | `Logged in to github.com` and your username |
 | `python --version` (Mac: `python3 --version`) | `Python 3.` and numbers |
 
-All five answered as shown? Go to Step 1. If one did not, do that part of the set-up below, then check again.
-Every set-up step is safe to do twice. After installing anything, close the terminal and open a new one.
+Then open the **Claude** app (Windows: Start menu; Mac: Applications). **You should see** a **Code** tab at the top
+of the left sidebar (if the sidebar shows only icons, hover over them to see the names).
+
+All four as shown? Go to "Claude Code in five steps". If one was not, do that part of the set-up below, then check
+again. Every set-up step is safe to do twice. After installing anything, close the terminal and open a new one.
 
 <details>
-<summary><b>Set-up steps (open only if a line above failed)</b></summary>
+<summary><b>Set-up steps (open only if a check above failed)</b></summary>
 
-1. **Course folder** (terminal): `mkdir C:\dev`, then `cd C:\dev` (Mac: `mkdir ~/dev`, then `cd ~/dev`). "Already
-   exists" is fine.
+1. **Course folder** (terminal): `mkdir C:\dev` (Mac: `mkdir ~/dev`). "Already exists" is fine.
 2. **Git**, the tool that saves versions of your files.
    Windows: in the browser go to `git-scm.com/downloads/win`, click "64-bit Git for Windows Setup", open the file,
    click **Next** on every screen, then **Install** and **Finish**.
@@ -42,22 +43,38 @@ Every set-up step is safe to do twice. After installing anything, close the term
    git config --global init.defaultBranch main
    ```
    **You should see** nothing: that means it worked.
-4. **Claude Code** (terminal). Windows: `irm https://claude.ai/install.ps1 | iex`. Mac:
-   `curl -fsSL https://claude.ai/install.sh | bash`. Then, in a new terminal: `cd C:\dev` (Mac `cd ~/dev`), type
-   `claude`, choose **Claude account with subscription**, sign in in the browser with the course's Claude account and
-   click **Authorize**. If asked whether you trust the folder, choose **Yes**. Type `/exit` when you see the `>` box.
+4. **The Claude app** (browser): go to `claude.ai/download`, download the app for your computer and install it.
+   Open it and sign in with the **Claude account the course gave you**.
 5. **Python** (browser): go to `python.org/downloads`, click **Download Python**, open the file. Windows: tick
-   **Add python.exe to PATH** (it lets the terminal find Python), then **Install Now**. Mac: **Continue** on each screen, then **Install**.
+   **Add python.exe to PATH** (it lets the terminal find Python), then **Install Now**. Mac: **Continue** on each
+   screen, then **Install**.
 6. **GitHub account** (browser): go to `github.com`, click **Sign up**, use your university email and a username you
    would put on a CV (for example `asha-patel`). Type the code GitHub emails you.
-7. **Connect the terminal to GitHub**: in the browser, go to `cli.github.com`, download and install it. In a new
-   terminal type `gh auth login`; choose **GitHub.com**, **HTTPS**, **Yes**, **Login with a web browser**; type the
-   one-time code in the browser and click **Authorize github**. **You should see** `Logged in as` and your username.
+7. **Connect your laptop to GitHub** (do this in the terminal, not in Claude Code, because it asks you questions): in
+   the browser, go to `cli.github.com`, download and install it. In a new terminal type `gh auth login`; choose
+   **GitHub.com**, **HTTPS**, **Yes**, **Login with a web browser**; type the one-time code in the browser and click
+   **Authorize github**. **You should see** `Logged in as` and your username.
 
 </details>
 
-**Two safety rules.** When Claude Code asks permission to do something, read it and choose **Yes** only if you
-understand it. Never type a password, an API key (a secret code that unlocks a paid service) or real customer data
+## Claude Code in five steps (all you need today)
+
+Claude Code is an AI assistant that works on the files on your laptop. You will learn it properly in Session 2;
+today you need only this.
+
+1. **Open it:** in the Claude app, click the **Code** tab at the top of the left sidebar.
+2. **Choose where it works**, in the row under the message box:
+   - environment: choose **Local** (your own laptop; "Cloud" cannot see your files);
+   - folder: click the folder control, choose **Open folder…** and pick `C:\dev` (Mac: the `dev` folder in your
+     home folder). Each step below says which folder to pick.
+3. **Choose the mode Manual**, also in that row, so Claude Code asks you before every action. Leave the worktree
+   switch off and the model as it is.
+4. **Talk to it:** paste the step's prompt into the message box and press `Enter`.
+5. **Approve or decline:** when Claude Code asks to run a command, read it. Approve it only if it matches the step
+   (your own repository name and usernames); decline anything you do not recognise. To stop it at any time, click
+   the stop button or press `Esc`.
+
+**Safety rule:** never type a password, an API key (a secret code that unlocks a paid service) or real customer data
 into Claude Code or any AI chat.
 
 ## Four Git words you will use today
@@ -82,22 +99,24 @@ You never have to type Git commands yourself: say this to Claude Code and it run
 
 The course repository holds every session's materials; you copy it to your laptop once.
 
-1. In the terminal: `cd C:\dev` (Mac: `cd ~/dev`).
-2. Then:
+1. In Claude Code, folder `C:\dev` (Mac `~/dev`), paste:
 
 ```text
-gh repo clone ArunGupta1987/isp-2026-student
+Clone https://github.com/ArunGupta1987/isp-2026-student into this folder.
 ```
 
-**You should see** `Cloning into 'isp-2026-student'...`. Skip this step if you already have it. Each morning after
-this, get the new session's files with `cd isp-2026-student`, then `git pull`.
+2. Approve the command (`gh repo clone ...` or `git clone ...`). **You should see** a new folder
+   `isp-2026-student`. Skip this step if you already have it.
+
+Each morning after this, open Claude Code on the folder `isp-2026-student` and type
+`Pull the latest changes from GitHub.` to get the new session's files.
 
 ### Step 2. Create your team's repository (Teammate A only)
 
 Your team's product will live in its own public repository on GitHub. Agree a name (small letters and hyphens, for
 example `loan-watch`) and get Teammate B's GitHub username (for example `ravi-shah`).
 
-1. In the terminal, in `C:\dev` (Mac `~/dev`), type `claude`. If it asks whether to trust the folder, choose **Yes**.
+1. In Claude Code, folder `C:\dev` (Mac `~/dev`), mode **Manual**.
 2. Paste this prompt. Change **only** `loan-watch` and `ravi-shah` in the first line:
 
 ```text
@@ -112,30 +131,26 @@ Our repository name is loan-watch. My teammate's GitHub username is ravi-shah. M
 8. Finally, tell me our repository's web address.
 ```
 
-3. Claude Code asks permission before each command. Check it uses your names, then choose **Yes**.
+3. Claude Code asks permission before each command. Check it uses your names, then approve.
    **You should see** your address, such as `https://github.com/asha-patel/loan-watch`. Send it to Teammate B.
-4. Type `/exit`.
 
 Your repository is **public**: anyone can see it, only your team can change it. Never put a key, a password or real
 customer data in it.
 
 ### Step 3. Open it on both laptops
 
-- **Teammate B:** accept the invitation in your university email (**View invitation → Accept invitation**). Then in
-  the terminal, in `C:\dev` (Mac `~/dev`), clone it with Teammate A's address:
+1. **Teammate B:** accept the invitation in your university email (**View invitation → Accept invitation**). Then, in
+   Claude Code, folder `C:\dev` (Mac `~/dev`), paste with Teammate A's address:
 
 ```text
-gh repo clone asha-patel/loan-watch
+Clone https://github.com/asha-patel/loan-watch into this folder.
 ```
 
-- **Both:** go into the folder and start Claude Code (use your own repository name):
+2. **Both:** start a new session in the Code tab and choose **Open folder…** → your team's folder, for example
+   `C:\dev\loan-watch` (Mac `~/dev/loan-watch`).
 
-```text
-cd loan-watch
-claude
-```
-
-This is how you start work every day from now on. **You should see** the Claude Code box with `>`.
+This is how you start work every day from now on: Code tab, your team's folder, mode Manual. **You should see**
+`README.md` when you ask Claude Code `What files are in this folder?`
 
 ## Part 2. Find your problem
 
@@ -213,7 +228,7 @@ brackets, then choose **Yes**:
 Create LOG.md if it does not exist, and add a "Session 1" entry. Built: team repository, README, ideas. Stuck on: [...]. Decided: [...]. Show me the change first.
 ```
 
-Then type `/usage`, note the figure for your reflection, and press `Esc`.
+Then, in the Claude app, open **Settings → Usage** and note how much of your plan you used today, for your reflection.
 
 ### Step 9. Submit today's assignment (both teammates)
 
@@ -248,17 +263,20 @@ Commit and push all of today's changes, create the tag session-01 and push it, t
 - Both laptops have your repository, and `Pull the latest changes from GitHub.` works on each.
 - Your README shows on GitHub as a heading with bullets.
 - `ideas.md` has two or three idea cards, and you can say which one you like best and why.
+- You can open Claude Code on your team's folder, in Manual mode, and approve a command after reading it.
 - You can say what a commit, a push and a pull do.
 
 ## If you get stuck
 
 | What you see | Try this |
 |---|---|
-| "is not recognized" or "command not found" | Close the terminal, open a new one, try again. Still failing? Do that part of the set-up steps above |
-| A command or prompt does nothing useful | Wrong window: prompts go in Claude Code (type `claude` first); commands like `cd` go in the plain terminal |
+| "is not recognized" or "command not found" | Close the terminal (or the Claude app), open it again, try again. Still failing? Do that part of the set-up steps above |
+| `gh` says you are not logged in | In a normal terminal (not Claude Code), run `gh auth login` (set-up step 7) |
+| A prompt does nothing useful, or Claude Code cannot find your files | Wrong folder: in the Code tab, start a new session and choose **Open folder…** → your team's folder |
+| Claude Code changed nothing, or is waiting | It is asking permission: read the request and approve or decline it |
 | `gh repo create` says the name already exists | Pick another name and paste the Step 2 prompt again |
 | The invitation step fails ("Not Found") | The username is misspelled. On your repository page: **Settings → Collaborators → Add people** |
-| `not a git repository` | You are in the wrong folder: `/exit`, then `cd C:\dev\loan-watch` (your name), then `claude` |
+| `not a git repository` | Claude Code is on the wrong folder: start a new session on your team's folder (Step 3) |
 | `Author identity unknown` | Do set-up step 3 (tell Git who you are), then ask Claude Code to commit again |
 | The push is rejected ("fetch first") | In Claude Code: `Pull the latest changes from GitHub, then push my commit.` |
 | "Tag already exists" | In Claude Code: `Move the tag session-01 to my latest commit and push it again.` |
