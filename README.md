@@ -7,7 +7,7 @@ Everything you need for the course is here. Each session's folder appears **on t
 | When | Open |
 |---|---|
 | Before the course | [Course Outline](Course%20Outline.md) |
-| Session 1 | [1_CourseKickoff.pptx](Session%2001%20-%20LLMs%20vs%20Agents/1_CourseKickoff.pptx) · [2_HowLLMsWork.pptx](Session%2001%20-%20LLMs%20vs%20Agents/2_HowLLMsWork.pptx) · [3_AgenticAI.pptx](Session%2001%20-%20LLMs%20vs%20Agents/3_AgenticAI.pptx) · [4_Agentic opportunities in finance I.pptx](Session%2001%20-%20LLMs%20vs%20Agents/4_Agentic%20opportunities%20in%20finance%20I.pptx) · [5_Git+GitHub.pptx](Session%2001%20-%20LLMs%20vs%20Agents/5_Git+GitHub.pptx) · [6_MarkdownFiles.pptx](Session%2001%20-%20LLMs%20vs%20Agents/6_MarkdownFiles.pptx) · [Session 01 Afternoon Guide.md](Session%2001%20-%20LLMs%20vs%20Agents/Session%2001%20Afternoon%20Guide.md) · [Reserve Projects.md](Session%2001%20-%20LLMs%20vs%20Agents/Reserve%20Projects.md) |
+| Session 1 | [1_CourseKickoff.pptx](Session%2001%20-%20LLMs%20vs%20Agents/1_CourseKickoff.pptx?raw=1) · [2_HowLLMsWork.pptx](Session%2001%20-%20LLMs%20vs%20Agents/2_HowLLMsWork.pptx?raw=1) · [3_AgenticAI.pptx](Session%2001%20-%20LLMs%20vs%20Agents/3_AgenticAI.pptx?raw=1) · [4_Agentic opportunities in finance I.pptx](Session%2001%20-%20LLMs%20vs%20Agents/4_Agentic%20opportunities%20in%20finance%20I.pptx?raw=1) · [5_Git+GitHub.pptx](Session%2001%20-%20LLMs%20vs%20Agents/5_Git+GitHub.pptx?raw=1) · [6_MarkdownFiles.pptx](Session%2001%20-%20LLMs%20vs%20Agents/6_MarkdownFiles.pptx?raw=1) · [Session 01 Afternoon Guide.md](Session%2001%20-%20LLMs%20vs%20Agents/Session%2001%20Afternoon%20Guide.md) · [Reserve Projects.md](Session%2001%20-%20LLMs%20vs%20Agents/Reserve%20Projects.md) |
 
 ## Get it on your laptop
 
