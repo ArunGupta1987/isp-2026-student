@@ -1,3 +1,7 @@
+This is my reflection.
+
+Arun
+
 # Reimagining Finance with Agentic AI
 
 Ahmedabad University · Independent Study Period, December 2026 · Professor Arun Gupta
