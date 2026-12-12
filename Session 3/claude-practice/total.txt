@@ -1,0 +1,6 @@
+Asha - December expenses total
+
+Number of expenses: 8
+Total spent: INR 5627
+
+Calculation: 1250 + 120 + 499 + 780 + 299 + 1899 + 600 + 180 = 5627

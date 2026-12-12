@@ -1,0 +1,11 @@
+Asha - December expenses (INR)
+
+Date        | Category      | Item                          | Amount
+2026-12-01  | Food          | Groceries: vegetables, dal    | 1250
+2026-12-03  | Transport     | Auto rickshaw to office       | 120
+2026-12-05  | Books         | Paperback novel               | 499
+2026-12-06  | Food          | Dinner at cafe                | 780
+2026-12-08  | Utilities     | Mobile recharge               | 299
+2026-12-09  | Clothing      | Winter jacket                 | 1899
+2026-12-10  | Entertainment | Movie tickets                 | 600
+2026-12-11  | Food          | Tea and snacks                | 180

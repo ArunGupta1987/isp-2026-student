@@ -1,0 +1,9 @@
+Asha - Monthly budget by category (INR)
+
+Category      | Monthly budget
+Food          | 2000
+Transport     | 1500
+Books         | 300
+Utilities     | 800
+Clothing      | 1500
+Entertainment | 1000
