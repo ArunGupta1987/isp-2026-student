@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Case desk: sign in</title>
+<style>
+  body { font-family: "Segoe UI", sans-serif; max-width: 420px; margin: 60px auto; color: #0B1220; }
+  input, button { font-size: 16px; padding: 8px; margin: 4px 0; width: 100%; box-sizing: border-box; }
+  button { cursor: pointer; }
+  #result { margin-top: 16px; padding: 12px; background: #F1F3F7; border-radius: 6px; min-height: 48px; }
+</style>
+</head>
+<body>
+<h1>Case desk</h1>
+<input id="email" type="email" placeholder="Email">
+<input id="password" type="password" placeholder="A made-up password">
+<button id="signup">Sign up</button>
+<button id="signin">Sign in</button>
+<button id="signout">Sign out</button>
+<div id="result">Not signed in.</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+  // Paste your own two values between the quotation marks. Both are safe to show in a web page.
+  const PROJECT_URL = "PASTE-YOUR-PROJECT-URL-HERE";
+  const PUBLISHABLE_KEY = "PASTE-YOUR-PUBLISHABLE-KEY-HERE";
+
+  const result = document.getElementById("result");
+  const typed = () => ({ email: document.getElementById("email").value,
+                         password: document.getElementById("password").value });
+  const show = (word, data, error) => {
+    if (error) result.textContent = "Refused: " + error.message;
+    else if (data.user) result.textContent = word + ". Your user id: " + data.user.id;
+    else result.textContent = word + ".";
+  };
+
+  if (PROJECT_URL.startsWith("PASTE") || PUBLISHABLE_KEY.startsWith("PASTE")) {
+    result.textContent = "Not connected yet: paste your Project URL and publishable key into login.html.";
+  } else {
+    const client = supabase.createClient(PROJECT_URL, PUBLISHABLE_KEY);
+    const run = async (word, job) => {
+      try { const { data, error } = await job(); show(word, data || {}, error); }
+      catch (problem) { result.textContent = "Could not reach Supabase: " + problem.message; }
+    };
+    document.getElementById("signup").onclick = () => run("Signed up", () => client.auth.signUp(typed()));
+    document.getElementById("signin").onclick = () => run("Signed in", () => client.auth.signInWithPassword(typed()));
+    document.getElementById("signout").onclick = () => run("Signed out", () => client.auth.signOut({ scope: "local" }));
+  }
+</script>
+</body>
+</html>
