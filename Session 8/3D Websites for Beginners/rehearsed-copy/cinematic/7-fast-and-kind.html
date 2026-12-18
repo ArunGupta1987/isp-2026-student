@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CreditLens: see loan trouble sooner</title>
+<meta name="description" content="CreditLens warns small-business lenders months before a loan goes bad, and links every warning to its document.">
+<!-- Fonts: Instrument Serif and Inter Tight, free under the SIL Open Font Licence. For launch, host them yourself. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#0b1220; --paper:#f4efe6; --amber:#e8a33d; --green:#2bb673; --mist:#9aa3b5; --soft:#d6dae2;
+          --glass:rgba(11,18,32,.72); --edge:rgba(244,239,230,.16); --scrim:rgba(11,18,32,.85);
+          --serif:"Instrument Serif", Georgia, serif; --sans:"Inter Tight", "Segoe UI", system-ui, sans-serif; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { overflow-x: clip; }
+  body { background: var(--ink); color: var(--paper); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration: none; }
+  a:focus-visible { outline: 3px solid var(--paper); outline-offset: 3px; }
+
+  /* The film: a tall section; inside it, a screen-sized stage that stays put while the frames play */
+  .film { height: 420vh; position: relative; }
+  .stage { position: sticky; top: 0; height: 100svh; overflow: hidden; background: var(--ink) url(hero.jpg) center / cover; }   /* the still shows until frames arrive */
+  #frames { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .stage::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(90deg, var(--scrim) 0%, transparent 55%), linear-gradient(0deg, var(--scrim) 0%, transparent 40%),
+                linear-gradient(180deg, var(--scrim) 0%, transparent 22%); }   /* dark at the left, bottom and top, so text reads on a bright film */
+
+  header { position: absolute; top: 0; left: 0; right: 0; z-index: 3; display: flex; justify-content: space-between; align-items: center;
+           padding: 26px 4vw; font-size: 14px; }
+  .logo { font-weight: 700; letter-spacing: .2px; font-size: 16px; } .logo i { font-family: var(--serif); font-weight: 400; color: var(--amber); font-size: 20px; }
+  header nav { display: flex; gap: 28px; color: var(--soft); }
+  header nav a:last-child { color: var(--paper); border-bottom: 1px solid var(--amber); padding-bottom: 2px; }
+
+  .title { position: absolute; left: 4vw; bottom: 9svh; z-index: 2; }
+  .title .big { font-weight: 800; font-size: clamp(88px, 17vw, 260px); line-height: .8; letter-spacing: -.05em; }
+  .title .serif { display: block; font-family: var(--serif); font-style: italic; font-weight: 400; color: var(--amber);
+                  font-size: clamp(56px, 9.5vw, 150px); line-height: .9; margin: -2.2vw 0 0 5vw; letter-spacing: -.01em; }
+  .title p { margin-top: 26px; max-width: 360px; font-size: 17px; line-height: 1.5; color: var(--soft); }
+
+  .card { position: absolute; top: 92px; right: 4vw; z-index: 2; width: 270px; padding: 18px 20px; border-radius: 12px;
+          background: var(--glass); border: 1px solid var(--edge); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); font-size: 13px; }
+  .card div { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid var(--edge); }
+  .card div:last-child { border: 0; } .card span:first-child { color: var(--mist); }
+  .card .flag { color: var(--amber); }
+
+  .index { position: absolute; left: 4vw; top: 30%; z-index: 2; font-family: var(--serif); font-size: 40px; color: var(--amber); }
+  .hint { position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%); z-index: 2; font-size: 13px; color: var(--soft); }
+  .demo { position: absolute; right: 4vw; bottom: 9svh; z-index: 2; background: var(--paper); color: var(--ink); padding: 14px 22px;
+          border-radius: 999px; font-weight: 700; font-size: 15px; }
+
+  /* Three chapters of the story, shown one at a time as the film plays */
+  .chapter { position: absolute; right: 4vw; top: 40%; z-index: 2; max-width: 380px; padding: 22px 26px; border-radius: 14px;
+             background: var(--glass); border: 1px solid var(--edge); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); opacity: 0; transform: translateY(16px);
+             transition: opacity .5s ease, transform .5s ease; }
+  .chapter.on { opacity: 1; transform: none; }
+  .chapter b { display: block; font-family: var(--serif); font-weight: 400; font-style: italic; color: var(--amber); font-size: 30px; }
+  .chapter h2 { font-weight: 700; font-size: clamp(28px, 3vw, 42px); line-height: 1.05; letter-spacing: -.02em; margin-top: 6px; }
+
+  /* After the film: a calm paper section, like a printed report */
+  .report { background: var(--paper); color: var(--ink); padding: 16vh 4vw; }
+  .report h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(44px, 6vw, 92px); line-height: .95; max-width: 12ch; }
+  .report h2 i { color: #a86a12; }
+  .rows { margin-top: 8vh; border-top: 1px solid var(--ink); }
+  .rows div { display: grid; grid-template-columns: 80px 1fr 1.4fr; gap: 24px; padding: 28px 0; border-bottom: 1px solid var(--ink); align-items: baseline; }
+  .rows span { font-family: var(--serif); font-size: 32px; } .rows h3 { font-size: 22px; font-weight: 700; } .rows p { color: #3b4558; font-size: 17px; line-height: 1.5; }
+  .end { display: flex; justify-content: space-between; align-items: center; margin-top: 12vh; gap: 20px; flex-wrap: wrap; }
+  .end a { background: var(--ink); color: var(--paper); padding: 16px 26px; border-radius: 999px; font-weight: 700; }
+  .end small { color: #3b4558; }
+  /* Kind: visitors who ask for less motion get the still picture, and no film */
+  @media (prefers-reduced-motion: reduce) { .film { height: auto; } #frames, .chapter, .hint { display: none; } .chapter { transition: none; } }
+  /* Phones: a short menu, no case card, smaller type */
+  @media (max-width: 700px) { header nav a:not(:last-child), .card, .index { display: none; }
+    .title { bottom: 16svh; } .title p { font-size: 15px; max-width: 300px; } .demo { left: 4vw; right: auto; bottom: 6svh; }
+    .chapter { left: 4vw; right: 4vw; top: 22%; } .rows div { grid-template-columns: 48px 1fr; } .rows p { grid-column: 2; } }
+</style>
+</head>
+<body>
+  <section class="film" aria-label="CreditLens">
+    <div class="stage">
+      <canvas id="frames" role="img" aria-label="A magnifying glass moves closer to a stack of a borrower's records"></canvas>
+      <header><a class="logo" href="#">Credit<i>Lens</i></a>
+        <nav aria-label="Main"><a href="#how">How it works</a><a href="#report">For credit teams</a><a href="#demo">Book a demo</a></nav></header>
+      <span class="index" aria-hidden="true">01</span>
+      <div class="card" aria-label="Example case (made up)">
+        <div><span>Borrower</span><span>Yavatmal Cotton Traders</span></div>
+        <div><span>Months tracked</span><span>12</span></div>
+        <div><span>Warning signs</span><span class="flag">3</span></div>
+        <div><span>Status</span><span>Review today</span></div>
+      </div>
+      <div class="title">
+        <h1><span class="big">SEE</span><span class="serif">sooner.</span></h1>
+        <p>CreditLens reads a borrower’s tax returns and bank statements, and warns your credit team months before a loan goes bad.</p>
+      </div>
+      <a class="demo" id="demo" href="#demo">Book a demo →</a>
+      <p class="hint">Scroll to look closer</p>
+      <div class="chapter" data-at="0.3"><b>02</b><h2>Sales fell for three months.</h2></div>
+      <div class="chapter" data-at="0.6"><b>03</b><h2>Borrowing rose at the same time.</h2></div>
+      <div class="chapter" data-at="0.88"><b>04</b><h2>CreditLens flagged it in week one.</h2></div>
+    </div>
+  </section>
+
+  <section class="report" id="report">
+    <h2>Built for a <i>credit committee.</i></h2>
+    <div class="rows" id="how">
+      <div><span>i</span><h3>Earlier warnings</h3><p>Falling sales and rising credit use, spotted months ahead, from documents the bank already has.</p></div>
+      <div><span>ii</span><h3>Every claim checked</h3><p>Each warning opens the page of the tax return or statement that proves it.</p></div>
+      <div><span>iii</span><h3>A person decides</h3><p>Your analyst makes every call. CreditLens explains, and never decides on its own.</p></div>
+    </div>
+    <div class="end"><small>CreditLens, the borrower and every number on this page are made up. Hero film made with AI (Google Flow).</small>
+      <a href="#demo">Book a demo →</a></div>
+  </section>
+
+<script>
+  // The flipbook: load the frames, then show the one that matches how far you have scrolled
+  const phone = matchMedia("(max-width: 700px)").matches;
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const COUNT = phone ? 96 : 192, folder = phone ? "frames/phone/" : "frames/desktop/";   // phones get smaller, fewer frames
+  const canvas = document.getElementById("frames"), ctx = canvas.getContext("2d");
+  const film = document.querySelector(".film"), chapters = [...document.querySelectorAll(".chapter")];
+  const frames = Array.from({ length: COUNT }, () => new Image());
+  // Fast: start loading only after the page has appeared, first frame first, so the page itself opens at once
+  function load() {
+    if (still) return;                                     // reduced motion: no film, nothing extra to download
+    frames.forEach((img, i) => { img.decoding = "async"; img.src = `${folder}f_${String(i + 1).padStart(3, "0")}.webp`; });
+  }
+  addEventListener("load", load);
+  let shown = -1;
+
+  function draw(i) {
+    const img = frames[i];
+    if (!img.complete || !img.naturalWidth) return;        // not loaded yet: keep the last frame
+    const w = canvas.width = canvas.clientWidth * devicePixelRatio, h = canvas.height = canvas.clientHeight * devicePixelRatio;
+    const s = Math.max(w / img.naturalWidth, h / img.naturalHeight);   // fill the screen, like a cover photo
+    ctx.drawImage(img, (w - img.naturalWidth * s) / 2, (h - img.naturalHeight * s) / 2, img.naturalWidth * s, img.naturalHeight * s);
+    shown = i;
+  }
+  function update() {
+    const r = film.getBoundingClientRect();
+    const p = Math.min(1, Math.max(0, -r.top / (r.height - innerHeight)));   // 0 at the top of the film, 1 at its end
+    const i = Math.round(p * (COUNT - 1));
+    if (i !== shown) draw(i);
+    chapters.forEach(c => c.classList.toggle("on", p >= +c.dataset.at && p < +c.dataset.at + 0.28));
+  }
+  addEventListener("scroll", () => requestAnimationFrame(update), { passive: true });
+  addEventListener("resize", () => { shown = -1; update(); });
+  frames[0].onload = update;
+</script>
+</body>
+</html>

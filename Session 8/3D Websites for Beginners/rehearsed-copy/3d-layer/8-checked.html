@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CreditLens: see loan trouble months earlier</title>
+<meta name="description" content="CreditLens warns small-business lenders months before a loan goes bad, and links every warning to its document.">
+<!-- Fonts: Instrument Serif and Inter Tight, both under the free SIL Open Font Licence.
+     For a real launch, host them yourself (Fontsource) so visitors' details do not go to Google. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* Hallmark check, then fixed: tokens, focus ring, phone height, no sideways scroll. Kept on purpose: the italic accent line and glass cards (our art direction). */
+  :root { --ink:#0b1220; --paper:#f6f4ef; --amber:#e8a33d; --green:#2bb673; --mist:#8a93a6;
+          --serif:"Instrument Serif", Georgia, serif; --sans:"Inter Tight", "Segoe UI", system-ui, sans-serif;
+          --soft:#c9ced8; --glass:rgba(11,18,32,.55); --glass2:rgba(22,32,51,.55); --edge:rgba(246,244,239,.08); --edge2:rgba(246,244,239,.2);
+          --gold1:#f6c77a; --gold3:#c97f1d; --warm:var(--warm); --cool:var(--cool); --shade:var(--shade); }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { overflow-x: clip; }
+  html { background: var(--ink); }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--paper); outline-offset: 3px; }
+  a:active, button:active { transform: translateY(1px); }
+  h1, h2 { text-wrap: balance; }
+  body { color: var(--paper); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+  /* Atmosphere: two soft colour glows, a vignette and a little film grain, over the 3D */
+  body::before { content: ""; position: fixed; inset: 0; z-index: 1; pointer-events: none;
+    background: radial-gradient(60% 50% at 80% 10%, var(--warm), transparent 70%),
+                radial-gradient(50% 50% at 10% 90%, var(--cool), transparent 70%),
+                radial-gradient(120% 90% at 50% 40%, transparent 55%, var(--shade)); }
+  body::after { content: ""; position: fixed; inset: -50%; z-index: 3; pointer-events: none; opacity: .07;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+  #scene { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; opacity: 0; transition: opacity 1.6s ease; }
+  #scene.ready { opacity: 1; }
+  main, nav, .corner { position: relative; z-index: 2; }
+
+  nav { position: fixed; top: 20px; left: 50%; transform: translateX(-50%); display: flex; gap: 28px; align-items: center;
+        padding: 10px 10px 10px 22px; border-radius: 999px; background: var(--glass2); border: 1px solid var(--edge);
+        backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); font-size: 14px; }
+  nav .logo { font-weight: 600; letter-spacing: .2px; } nav .logo i { font-family: var(--serif); color: var(--amber); font-size: 18px; }
+  nav a { color: var(--mist); text-decoration: none; } nav a:hover { color: var(--paper); }
+  .pill { background: var(--amber); color: var(--ink) !important; padding: 9px 18px; border-radius: 999px; font-weight: 600; }
+
+  .hero { min-height: 100svh; display: flex; flex-direction: column; justify-content: flex-end; padding: 0 6vw 13vh; }
+  h1 { font-weight: 600; font-size: clamp(48px, 8.4vw, 128px); line-height: .92; letter-spacing: -.035em; max-width: 11ch; }
+  h1 .accent { display: block; font-family: var(--serif); font-weight: 400; font-style: italic; letter-spacing: -.01em;
+          background: linear-gradient(90deg, var(--gold1), var(--amber) 60%, var(--gold3)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .lede { display: flex; gap: 40px; align-items: flex-end; justify-content: space-between; margin-top: 36px; flex-wrap: wrap; }
+  .lede p { max-width: 430px; font-size: 18px; line-height: 1.5; color: var(--soft); }
+  .actions { display: flex; gap: 12px; } .ghost { color: var(--paper); text-decoration: none; padding: 14px 22px; border-radius: 999px; border: 1px solid var(--edge2); }
+  .cta { background: var(--amber); color: var(--ink); text-decoration: none; padding: 14px 24px; border-radius: 999px; font-weight: 600; }
+  /* The headline rises in, line by line */
+  .rise { opacity: 0; transform: translateY(28px); animation: rise 1s cubic-bezier(.2,.7,.1,1) forwards; }
+  .rise:nth-child(2) { animation-delay: .12s } .rise:nth-child(3) { animation-delay: .3s }
+  @keyframes rise { to { opacity: 1; transform: none; } }
+  /* Kind: visitors who ask their phone or computer for less motion get a still page */
+  @media (prefers-reduced-motion: reduce) { .rise { animation: none; opacity: 1; transform: none; } #scene { transition: none; } }
+  /* Phones: a smaller menu, no corner labels */
+  @media (max-width: 700px) { nav a:not(.pill) { display: none; } nav { gap: 14px; } nav a { white-space: nowrap; } .corner { display: none; }
+    .hero { padding-bottom: 9vh; } .lede { margin-top: 24px; } }
+
+  .corner { position: fixed; z-index: 2; font-size: 13px; color: var(--mist); }
+  .corner.bl { left: 6vw; bottom: 32px; } .corner.br { right: 6vw; bottom: 32px; }
+  .corner .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--green); margin-right: 8px; box-shadow: 0 0 10px var(--green); }
+
+  .step { min-height: 95vh; display: flex; align-items: center; padding: 0 6vw; }
+  .step .card { max-width: 440px; padding: 30px; border-radius: 18px; background: var(--glass); border: 1px solid var(--edge);
+                backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+  .num { font-family: var(--serif); font-style: italic; color: var(--amber); font-size: 22px; }
+  .step h2, .benefits h2 { font-weight: 500; font-size: clamp(30px, 3.6vw, 46px); letter-spacing: -.02em; line-height: 1.05; margin: 8px 0 12px; }
+  .step p { color: var(--soft); font-size: 18px; line-height: 1.5; }
+  .benefits { padding: 18vh 6vw 22vh; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin-top: 36px; }
+  .grid div { padding: 26px; border-radius: 18px; background: var(--glass2); border: 1px solid var(--edge); backdrop-filter: blur(10px); }
+  .save { min-height: 95vh; display: flex; align-items: center; justify-content: flex-start; padding: 0 6vw; }
+  .save button { margin-top: 18px; font: 600 16px var(--sans); border: 0; cursor: pointer; }
+  #kept { font-family: var(--serif); font-style: italic; color: var(--amber); font-size: 34px; display: block; margin-top: 14px; }
+  .grid h3 { font-weight: 500; font-size: 20px; margin: 10px 0 6px; } .grid p { color: var(--mist); }
+</style>
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+               "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/",
+               "rapier": "https://cdn.jsdelivr.net/npm/@dimforge/rapier3d-compat@0.21.0/dist/rapier.mjs" } }
+</script>
+</head>
+<body>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <nav aria-label="Main"><span class="logo">Credit<i>Lens</i></span><a href="#how">How it works</a><a href="#why">Why banks use it</a><a class="pill" href="#demo">Book a demo</a></nav>
+  <main>
+    <section class="hero">
+      <h1><span class="rise" style="display:block">See loan trouble</span><span class="accent rise">months earlier.</span></h1>
+      <div class="lede rise">
+        <p>CreditLens reads a borrower’s tax returns and bank statements, and shows your credit team where the story stops adding up.</p>
+        <div class="actions"><a class="cta" id="demo" href="#demo">Book a demo</a><a class="ghost" href="#how">See how it works</a></div>
+      </div>
+    </section>
+    <section class="step" id="how"><div class="card"><span class="num">01</span><h2>Twelve months, one glance</h2><p>Every point of light is part of a month of sales, read from the tax returns.</p></div></section>
+    <section class="step"><div class="card"><span class="num">02</span><h2>The last three months fall</h2><p>Sales drop while borrowing rises. CreditLens flags it, and links every warning to its document.</p></div></section>
+    <section class="save"><div class="step"><div class="card"><span class="num">03</span><h2>What early warnings keep</h2><p>Each coin is &#8377;1 lakh a lender keeps by acting a month sooner. (Made-up numbers.)</p><button class="cta" id="drop">Drop 20 coins</button><span id="kept" aria-live="polite">&#8377;0 kept</span></div></div></section>
+    <section class="benefits" id="why">
+      <span class="num">04</span><h2>Built for a credit committee</h2>
+      <div class="grid">
+        <div><span class="num">i</span><h3>Earlier warnings</h3><p>Falling sales and rising credit use, spotted months ahead.</p></div>
+        <div><span class="num">ii</span><h3>Every claim checked</h3><p>Each warning opens the page that proves it.</p></div>
+        <div><span class="num">iii</span><h3>A person decides</h3><p>Your analyst makes every call. CreditLens explains.</p></div>
+      </div>
+    </section>
+  </main>
+  <p class="corner bl"><span class="dot"></span>Live: 12 months of GST data</p>
+  <p class="corner br">Scroll</p>
+
+<script type="module">
+  import * as THREE from "three";
+  import { EffectComposer } from "three/addons/postprocessing/EffectComposer.js";
+  import { RenderPass } from "three/addons/postprocessing/RenderPass.js";
+  import { UnrealBloomPass } from "three/addons/postprocessing/UnrealBloomPass.js";
+  import { OutputPass } from "three/addons/postprocessing/OutputPass.js";
+  import RAPIER from "rapier";
+
+  const canvas = document.getElementById("scene");
+  const phone = matchMedia("(max-width: 700px)").matches;
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const LESS = phone ? 0.35 : 1;                         // phones draw about a third of the points
+  let renderer;
+  try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true }); }
+  catch (e) { canvas.remove(); throw e; }               // no 3D on this browser: the page still works without it
+
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x0b1220);
+  scene.fog = new THREE.FogExp2(0x0b1220, 0.045);
+  const camera = new THREE.PerspectiveCamera(phone ? 62 : 38, 1, 0.1, 100);   // a wider view on a narrow phone
+  camera.position.set(3.4, 3.2, 14);
+
+  // Twelve months of sales, drawn as columns of glowing points instead of solid boxes
+  const sales = [3.0, 3.2, 3.4, 3.3, 3.6, 3.8, 3.9, 4.1, 4.2, 3.4, 2.6, 1.9];
+  const dot = (() => {                                   // a soft round dot, drawn once on a small canvas
+    const c = document.createElement("canvas"); c.width = c.height = 64;
+    const g = c.getContext("2d"), r = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+    r.addColorStop(0, "rgba(255,255,255,1)"); r.addColorStop(.35, "rgba(255,255,255,.6)"); r.addColorStop(1, "rgba(255,255,255,0)");
+    g.fillStyle = r; g.fillRect(0, 0, 64, 64);
+    return new THREE.CanvasTexture(c);
+  })();
+  const positions = [], colors = [], month = [];
+  const green = new THREE.Color(0x2bb673), amber = new THREE.Color(0xe8a33d), paper = new THREE.Color(0xf6f4ef);
+  sales.forEach((h, i) => {
+    const n = Math.round(h * 700 * LESS);
+    for (let k = 0; k < n; k++) {
+      positions.push(i * 0.8 + (Math.random() - .5) * 0.5, Math.random() * h, (Math.random() - .5) * 0.5);
+      const c = green.clone().lerp(paper, Math.random() * 0.25);
+      colors.push(c.r, c.g, c.b); month.push(i);
+    }
+  });
+  // A faint floor of points: the "ground" of data the columns rise from
+  for (let k = 0; k < 6000 * LESS; k++) {
+    positions.push(-6 + Math.random() * 22, 0, -6 + Math.random() * 12);
+    colors.push(.25, .3, .4); month.push(-1);
+  }
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute("position", new THREE.Float32BufferAttribute(positions, 3));
+  geo.setAttribute("color", new THREE.Float32BufferAttribute(colors, 3));
+  const base = Float32Array.from(colors);
+  const points = new THREE.Points(geo, new THREE.PointsMaterial({ size: 0.075, map: dot, vertexColors: true, transparent: true,
+                                                                   depthWrite: false, blending: THREE.AdditiveBlending }));
+  points.position.x = 0.4;
+  scene.add(points);
+
+  // The lens: the one solid object, and the only thing that glows
+  const lens = new THREE.Group();
+  lens.add(new THREE.Mesh(new THREE.TorusGeometry(1.0, 0.07, 24, 128),
+                          new THREE.MeshStandardMaterial({ color: 0xe8a33d, emissive: 0xe8a33d, emissiveIntensity: 1.4 })));
+  const handle = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 1.3, 16),
+                                new THREE.MeshStandardMaterial({ color: 0xe8a33d, emissive: 0xe8a33d, emissiveIntensity: 0.8 }));
+  handle.position.set(0.92, -0.92, 0); handle.rotation.z = Math.PI / 4;
+  lens.add(handle);
+  lens.position.set(6.6, 4.3, 0.8);
+  scene.add(lens, new THREE.AmbientLight(0xffffff, 1));
+
+  // Physics: a glass jar and coins that fall into it, with Rapier (a free physics engine)
+  await RAPIER.init();
+  const world = new RAPIER.World({ x: 0, y: -9.81, z: 0 });
+  const JAR = { x: 11.2, z: 1.2, r: 1.0, h: 2.2 };
+  world.createCollider(RAPIER.ColliderDesc.cuboid(4, 0.1, 4).setTranslation(JAR.x, -0.1, JAR.z));   // the table
+  for (let i = 0; i < 16; i++) {                         // the jar wall: sixteen thin panels in a circle
+    const a = i / 16 * Math.PI * 2;
+    world.createCollider(RAPIER.ColliderDesc.cuboid(0.22, JAR.h / 2, 0.03)
+      .setTranslation(JAR.x + Math.cos(a) * JAR.r, JAR.h / 2, JAR.z + Math.sin(a) * JAR.r)
+      .setRotation(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), -a + Math.PI / 2)));
+  }
+  const glass = new THREE.Mesh(new THREE.CylinderGeometry(JAR.r, JAR.r * 0.96, JAR.h, 48, 1, true),
+    new THREE.MeshStandardMaterial({ color: 0xbfe7ff, transparent: true, opacity: 0.12, side: THREE.DoubleSide, roughness: 0.1 }));
+  glass.position.set(JAR.x, JAR.h / 2, JAR.z);
+  const rim = new THREE.Mesh(new THREE.TorusGeometry(JAR.r, 0.025, 8, 64), new THREE.MeshBasicMaterial({ color: 0x8a93a6 }));
+  rim.rotation.x = Math.PI / 2; rim.position.set(JAR.x, JAR.h, JAR.z);
+  scene.add(glass, rim);
+  const sun = new THREE.DirectionalLight(0xfff1d6, 2.2); sun.position.set(8, 10, 8); scene.add(sun);
+  const coinGeo = new THREE.CylinderGeometry(0.26, 0.26, 0.06, 32);
+  const coinMat = new THREE.MeshStandardMaterial({ color: 0xe8a33d, metalness: 0.9, roughness: 0.3, emissive: 0x4a2c05 });
+  const coins = [];
+  let kept = 0;
+  document.getElementById("drop").addEventListener("click", () => {
+    for (let i = 0; i < 20; i++) {
+      const a = Math.random() * Math.PI * 2, d = Math.random() * 0.5;
+      const body = world.createRigidBody(RAPIER.RigidBodyDesc.dynamic()
+        .setTranslation(JAR.x + Math.cos(a) * d, 3 + i * 0.35, JAR.z + Math.sin(a) * d)
+        .setRotation(new THREE.Quaternion().setFromEuler(new THREE.Euler(Math.random() * 3, 0, Math.random() * 3))));
+      world.createCollider(RAPIER.ColliderDesc.cylinder(0.03, 0.26).setRestitution(0.3).setFriction(0.6), body);
+      const mesh = new THREE.Mesh(coinGeo, coinMat);
+      scene.add(mesh); coins.push({ body, mesh });
+    }
+    kept += 20;
+    document.getElementById("kept").textContent = "\u20B9" + kept + " lakh kept";
+  });
+
+  const composer = new EffectComposer(renderer);
+  composer.addPass(new RenderPass(scene, camera));
+  composer.addPass(new UnrealBloomPass(new THREE.Vector2(1, 1), 0.55, 0.5, 0.6));
+  if (phone) composer.passes[1].enabled = false;         // the glow costs most on a phone: skip it there
+  composer.addPass(new OutputPass());
+
+  function resize() {
+    const w = canvas.clientWidth, h = canvas.clientHeight;
+    renderer.setPixelRatio(Math.min(devicePixelRatio, phone ? 1.5 : 2));   // sharp enough, without drawing 9x the pixels
+    renderer.setSize(w, h, false); composer.setSize(w, h);
+    camera.aspect = w / h; camera.updateProjectionMatrix();
+  }
+  addEventListener("resize", resize); resize();
+
+  let progress = 0, mx = 0, my = 0;
+  const onScroll = () => { progress = scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight); };
+  addEventListener("scroll", onScroll, { passive: true }); onScroll();
+  addEventListener("pointermove", e => { mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; });
+  const ease = (a, b, k) => a + (b - a) * k;
+  const col = geo.getAttribute("color");
+
+  const clock = new THREE.Clock();
+  let shownWarn = -1;
+  function frame() {
+    const t = still ? 0 : clock.getElapsedTime();          // reduced motion: nothing moves by itself
+    const warn = THREE.MathUtils.smoothstep(progress, 0.25, 0.5);
+    if (Math.abs(warn - shownWarn) > 0.01) {             // recolour the last three months only when it changes
+      for (let k = 0; k < month.length; k++) {
+        if (month[k] >= 9) {
+          const c = new THREE.Color(base[k * 3], base[k * 3 + 1], base[k * 3 + 2]).lerp(amber, warn);
+          col.setXYZ(k, c.r, c.g, c.b);
+        }
+      }
+      col.needsUpdate = true; shownWarn = warn;
+    }
+    lens.rotation.y = Math.sin(t * 0.5) * 0.45;
+    lens.position.x = ease(lens.position.x, 6.6 + warn * 2.2, 0.05);
+    lens.position.y = 4.3 + Math.sin(t * 1.1) * 0.12;
+    camera.position.x = ease(camera.position.x, 3.4 + progress * 6.0 + mx * 0.8, 0.05);   // scroll, plus a little mouse parallax
+    camera.position.y = ease(camera.position.y, 3.2 - my * 0.5, 0.05);
+    camera.position.z = ease(camera.position.z, 14 - progress * 5, 0.05);
+    camera.lookAt(camera.position.x + 1.2, 2.2, 0);
+    points.rotation.y = Math.sin(t * 0.1) * 0.03;          // the whole field breathes, very slightly
+    const now = performance.now();
+    world.timestep = Math.min((now - (globalThis.lastStep ?? now)) / 1000 || 1 / 60, 1 / 20);   // same speed on slow and fast screens
+    globalThis.lastStep = now;
+    glass.visible = rim.visible = progress > 0.4 || coins.length > 0;   // the jar appears when you reach its section
+    world.step();                                          // move the physics on one step, then copy it to the coins
+    for (const { body, mesh } of coins) { mesh.position.copy(body.translation()); mesh.quaternion.copy(body.rotation()); }
+    composer.render();
+  }
+  // Fast: draw only while someone can see it. Hidden tab or reduced motion: stop the loop
+  const run = () => renderer.setAnimationLoop(document.hidden || still ? null : frame);
+  document.addEventListener("visibilitychange", run);
+  if (still) { addEventListener("scroll", () => requestAnimationFrame(frame), { passive: true });
+               document.getElementById("drop").addEventListener("click", () => { const go = () => { frame(); if (coins.some(c => !c.body.isSleeping())) requestAnimationFrame(go); }; go(); }); }
+  run(); frame();
+  canvas.classList.add("ready");                           // fade the scene in
+</script>
+</body>
+</html>
