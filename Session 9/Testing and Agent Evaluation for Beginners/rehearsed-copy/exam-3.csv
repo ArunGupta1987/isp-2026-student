@@ -1,0 +1,11 @@
+id,answer,reason
+1,Scam,"Asks for the OTP sent to the phone and says it is needed to keep the account active."
+2,Safe,"Warns never to share a PIN or OTP and does not ask for one."
+3,Safe,"Asks for a Rs 99 payment, but no PIN, card number or rush."
+4,Scam,"Says hurry, with only 10 minutes left."
+5,Scam,"Rushes a Rs 15,000 transfer and asks the reader to keep it secret."
+6,Safe,"Only a library reminder with no PIN, card number or rush."
+7,Scam,"Says the SIM will be blocked and asks for a UPI payment right away."
+8,Safe,"Asks a friend for Rs 300, with no PIN, card number or rush."
+9,Safe,"Asks for a Rs 2,000 fee, but no PIN, card number or rush."
+10,Safe,"Mentions a card, but does not ask for the card number or rush."

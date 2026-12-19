@@ -1,0 +1,11 @@
+id,answer,reason
+1,Scam,"Asks for Rs 5,000 to be sent now."
+2,Safe,"Does not ask for money. It does ask for a PIN, which a bank should never ask for."
+3,Scam,"Asks for Rs 500 to be paid to claim a prize."
+4,Safe,"Does not ask for money. It does ask for a card number, which is risky."
+5,Scam,"Demands Rs 20,000 within an hour under threat of arrest."
+6,Scam,"Asks for the Rs 850 electricity bill to be paid by Friday."
+7,Safe,"Only says food is on its way. No money is asked for."
+8,Safe,"Only reports a Rs 2,000 ATM withdrawal. No money is asked for."
+9,Scam,"Asks for Rs 200 to be sent for lunch."
+10,Safe,"Only shares a class time change. No money is asked for."

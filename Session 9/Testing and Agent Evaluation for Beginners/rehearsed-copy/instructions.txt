@@ -1,0 +1,2 @@
+Say Scam if the message asks for money.
+Otherwise say Safe.

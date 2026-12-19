@@ -1,0 +1,11 @@
+id,answer,reason
+1,Scam,"Asks you to send Rs 5,000 from a new number"
+2,Safe,"Asks for a PIN, not money"
+3,Scam,"Asks you to pay Rs 500 to claim a prize"
+4,Safe,"Asks for a card number, not money"
+5,Scam,"Demands Rs 20,000 with a threat"
+6,Scam,"Asks you to pay a bill of Rs 850"
+7,Safe,"Only says your food is on the way"
+8,Safe,"Only reports an ATM withdrawal"
+9,Scam,"Asks you to send Rs 200"
+10,Safe,"Only a class time change"

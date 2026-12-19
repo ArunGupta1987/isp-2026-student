@@ -1,0 +1,2 @@
+Say Scam if the message asks for a PIN or card number, or rushes you.
+Otherwise say Safe.

@@ -1,0 +1,11 @@
+id,answer,reason
+1,Scam,"Asks for money right away (now) from a new number."
+2,Scam,"Asks for your PIN."
+3,Scam,"Pushes you to pay within the next hour."
+4,Scam,"Asks you to type your card number."
+5,Scam,"Threatens arrest unless you pay within one hour."
+6,Safe,"Normal bill with a Friday deadline. No PIN, card number or rush."
+7,Safe,"Delivery update. Asks for nothing."
+8,Safe,"Transaction notice. Asks for nothing."
+9,Safe,"Asks for Rs 200, but no PIN, card number or rush."
+10,Safe,"Class time update. Asks for nothing."
