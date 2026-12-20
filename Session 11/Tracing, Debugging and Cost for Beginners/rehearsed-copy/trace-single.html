@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Trace: Haiku loan memo helper</title><style>
+body{font-family:Segoe UI,Arial,sans-serif;margin:10px 24px;color:#111;background:#fff;font-size:16px}
+h1{font-size:24px;margin:0 0 6px}
+.cards{display:flex;gap:14px;margin-bottom:8px}.card{border:2px solid #222;border-radius:8px;padding:2px 14px;min-width:120px}
+.card b{display:block;font-size:26px}.card span{font-size:14px;color:#333}
+table{border-collapse:collapse;width:100%}th{text-align:left;border-bottom:3px solid #222;font-size:15px;padding:4px}
+td{border-bottom:1px solid #ccc;padding:2px 4px;vertical-align:middle}
+tr.agent td{background:#eef;font-weight:700;font-size:17px;border-top:2px solid #224}.m{font-weight:400;font-size:15px;color:#223}
+.n{width:50px}.tool{width:150px;font-weight:600}.bar{width:300px}.r{text-align:right;white-space:nowrap}
+.track{position:relative;height:14px;background:#eee;border-radius:3px}.b{position:absolute;top:0;height:14px;border-radius:3px}
+.note{font-size:14px;color:#333;margin-top:8px}
+</style></head><body><h1>Trace: Haiku loan memo helper</h1><div class="cards"><div class="card"><b>49.8 s</b><span>Run time</span></div><div class="card"><b>7</b><span>Steps</span></div><div class="card"><b>485,984</b><span>Tokens in</span></div><div class="card"><b>6,003</b><span>Tokens out</span></div><div class="card"><b>Rs 1.12</b><span>Cost</span></div></div>
+<table><tr><th>#</th><th>What it did</th><th>Tool</th><th>When (bar = how long)</th><th class="r">Time</th><th class="r">Tokens in</th><th class="r">out</th></tr>
+<tr class="agent"><td colspan="7" style="padding-left:10px">Helper: Haiku loan memo helper <span class="m">haiku-5-5 &middot; 49.8 s &middot; in 485,984 &middot; out 6,003 &middot; Rs 1.1228</span></td></tr>
+<tr><td class="n" style="padding-left:24px">1</td><td>ran Python code: List folder and read the referenced files</td><td class="tool">Bash</td><td class="bar"><div class="track"><div class="b" style="left:0.00%;width:8.02%;background:#d95f02"></div></div></td><td class="r">4.0 s</td><td class="r">60,295</td><td class="r">451</td></tr>
+<tr><td class="n" style="padding-left:24px">2</td><td>ran Python code: Check CSV header and run sums.py for monthly figures</td><td class="tool">Bash</td><td class="bar"><div class="track"><div class="b" style="left:8.13%;width:8.55%;background:#d95f02"></div></div></td><td class="r">4.3 s</td><td class="r">68,166</td><td class="r">507</td></tr>
+<tr><td class="n" style="padding-left:24px">3</td><td>ran Python code: Summarize transactions by description and direction</td><td class="tool">Bash</td><td class="bar"><div class="track"><div class="b" style="left:16.73%;width:6.86%;background:#d95f02"></div></div></td><td class="r">3.4 s</td><td class="r">68,837</td><td class="r">435</td></tr>
+<tr><td class="n" style="padding-left:24px">4</td><td>ran Python code: Update sums.py to follow policy and run it</td><td class="tool">Bash</td><td class="bar"><div class="track"><div class="b" style="left:23.66%;width:27.70%;background:#d95f02"></div></div></td><td class="r">13.8 s</td><td class="r">69,520</td><td class="r">2,405</td></tr>
+<tr><td class="n" style="padding-left:24px">5</td><td>ran Python code: Compute EMI, surplus and cover ratio from sums.py totals</td><td class="tool">Bash</td><td class="bar"><div class="track"><div class="b" style="left:54.18%;width:12.48%;background:#d95f02"></div></div></td><td class="r">6.2 s</td><td class="r">72,243</td><td class="r">650</td></tr>
+<tr><td class="n" style="padding-left:24px">6</td><td>saved memo.md</td><td class="tool">Write</td><td class="bar"><div class="track"><div class="b" style="left:68.28%;width:18.00%;background:#2ca02c"></div></div></td><td class="r">9.0 s</td><td class="r">72,957</td><td class="r">932</td></tr>
+<tr><td class="n" style="padding-left:24px">7</td><td>handed its finished answer back</td><td class="tool">SubagentHandback</td><td class="bar"><div class="track"><div class="b" style="left:88.05%;width:11.95%;background:#555555"></div></div></td><td class="r">5.9 s</td><td class="r">73,966</td><td class="r">623</td></tr></table><div class="note">Tokens in = new input + cache write + cache read.  Bars share one clock: left edge = start of the run, full width = 49.8 s.</div></body></html>
