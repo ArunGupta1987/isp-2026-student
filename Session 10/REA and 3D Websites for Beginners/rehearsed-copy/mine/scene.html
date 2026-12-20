@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Scam Spotter: lens scene</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0b0e14; overflow: hidden; font-family: Segoe UI, Arial, sans-serif; }
+  canvas { display: block; }
+  #hud { position: fixed; left: 24px; top: 20px; color: #e8edf5; font-size: 26px; line-height: 1.35; text-shadow: 0 2px 6px #000; }
+  #hud small { display: block; font-size: 20px; color: #9fb0c8; }
+  #verdict { position: fixed; left: 0; right: 0; bottom: 24px; text-align: center; font-size: 44px; font-weight: 700; text-shadow: 0 2px 8px #000; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+</script>
+</head>
+<body>
+<div id="hud">Scam Spotter<small>Arrow keys move the lens. Red = scam, green = safe.</small></div>
+<div id="verdict"></div>
+<script type="module">
+import * as THREE from 'three';
+
+// ---------- DATA ----------
+const MESSAGES = [
+  ["Your bank account closes today. Send us your PIN.", true],
+  ["Your food is on the way. It arrives in 10 minutes.", false],
+  ["You won Rs 10 lakh! Pay Rs 500 in the next hour.", true],
+  ["Tomorrow's class starts at 9:30, not 10.", false],
+  ["Your parcel is stuck. Type your card number here.", true],
+  ["Hi, it's Priya. Please send me Rs 200 for lunch.", false],
+  ["Police here. Pay Rs 20,000 in one hour or we arrest you.", true],
+  ["You took out Rs 2,000 at the MG Road ATM.", false],
+];
+const COLS = 4, GAP_X = 5.2, GAP_Z = 4.4, LENS_R = 1.9;
+
+// ---------- STATE (no drawing code in here) ----------
+const state = {
+  lens: { x: 0, z: 0, vx: 0, vz: 0 },
+  keys: { left: false, right: false, up: false, down: false },
+  cards: MESSAGES.map(([text, scam], i) => ({
+    text, scam, x: (i % COLS - (COLS - 1) / 2) * GAP_X, z: (Math.floor(i / COLS) - 0.5) * GAP_Z,
+    phase: i * 1.3, y: 1.3, reveal: 0,   // reveal 0 = unchecked, 1 = fully coloured
+  })),
+  camera: { x: 0, z: 0 },
+};
+state.lens.x = state.cards[0].x + 0.4; state.lens.z = state.cards[0].z + 0.3;
+
+function stepState(dt, t) {
+  const L = state.lens, k = state.keys;
+  const ax = (k.right - k.left) * 30, az = (k.down - k.up) * 30;
+  L.vx += ax * dt; L.vz += az * dt;
+  const damp = Math.exp(-5 * dt); L.vx *= damp; L.vz *= damp;
+  L.x = THREE.MathUtils.clamp(L.x + L.vx * dt, -11, 11);
+  L.z = THREE.MathUtils.clamp(L.z + L.vz * dt, -6, 6);
+  for (const c of state.cards) {
+    c.y = 1.3 + Math.sin(t * 1.2 + c.phase) * 0.25;
+    const under = Math.hypot(c.x - L.x, c.z - L.z) < LENS_R;
+    c.reveal += ((under ? 1 : 0) - c.reveal) * Math.min(1, dt * 10);
+  }
+  // camera follows lazily: a fixed fraction of the remaining distance each frame
+  const f = 1 - Math.pow(0.85, dt * 60);
+  state.camera.x += (L.x * 0.3 - state.camera.x) * f;
+  state.camera.z += (L.z * 0.3 - state.camera.z) * f;
+}
+const keyMap = { ArrowLeft: 'left', ArrowRight: 'right', ArrowUp: 'up', ArrowDown: 'down' };
+addEventListener('keydown', e => { if (keyMap[e.key]) { state.keys[keyMap[e.key]] = 1; e.preventDefault(); } });
+addEventListener('keyup',   e => { if (keyMap[e.key]) state.keys[keyMap[e.key]] = 0; });
+
+// ---------- DRAWING ----------
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x0b0e14);
+scene.fog = new THREE.Fog(0x0b0e14, 22, 42);
+const camera = new THREE.PerspectiveCamera(45, innerWidth / innerHeight, 0.1, 100);
+addEventListener('resize', () => {
+  renderer.setSize(innerWidth, innerHeight);
+  camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix();
+});
+
+function canvasTex(w, h, draw) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h;
+  draw(c.getContext('2d'), w, h);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t;
+}
+// Fake light: a painted ball (matcap) instead of real lights
+const matcap = canvasTex(256, 256, (g, w, h) => {
+  const r = g.createRadialGradient(w * 0.38, h * 0.32, 8, w / 2, h / 2, w / 2);
+  r.addColorStop(0, '#ffffff'); r.addColorStop(0.45, '#9fb4d6'); r.addColorStop(1, '#232c3d');
+  g.fillStyle = r; g.fillRect(0, 0, w, h);
+});
+// Floor: own shader, dark grid with a warm glow near the lens
+const floorMat = new THREE.ShaderMaterial({
+  uniforms: { uLens: { value: new THREE.Vector2() }, uR: { value: LENS_R } },
+  vertexShader: `varying vec3 vP; void main(){ vP = (modelMatrix*vec4(position,1.)).xyz; gl_Position = projectionMatrix*viewMatrix*vec4(vP,1.); }`,
+  fragmentShader: `varying vec3 vP; uniform vec2 uLens; uniform float uR;
+    void main(){
+      vec2 g = abs(fract(vP.xz*0.5)-0.5);
+      float line = 1.-smoothstep(0.0,0.03,min(g.x,g.y));
+      vec3 col = vec3(0.05,0.065,0.09) + line*vec3(0.07,0.09,0.13);
+      float d = distance(vP.xz,uLens);
+      col += vec3(0.55,0.38,0.18)*0.35*exp(-d*d*0.18);          // warm glow
+      col += vec3(0.8,0.85,1.0)*0.18*(1.-smoothstep(uR-0.05,uR,d)); // lit disc inside the lens
+      gl_FragColor = vec4(col,1.);
+    }`,
+});
+const floor = new THREE.Mesh(new THREE.PlaneGeometry(80, 80), floorMat);
+floor.rotation.x = -Math.PI / 2; scene.add(floor);
+
+// Lens ring (matcap-shaded)
+const lens = new THREE.Mesh(new THREE.TorusGeometry(LENS_R, 0.1, 24, 80), new THREE.MeshMatcapMaterial({ matcap }));
+lens.rotation.x = Math.PI / 2; lens.position.y = 0.12; scene.add(lens);
+
+// Fake shadow texture: soft dark blob
+const blob = canvasTex(128, 128, (g, w, h) => {
+  const r = g.createRadialGradient(w / 2, h / 2, 0, w / 2, h / 2, w / 2);
+  r.addColorStop(0, 'rgba(0,0,0,0.85)'); r.addColorStop(1, 'rgba(0,0,0,0)');
+  g.fillStyle = r; g.fillRect(0, 0, w, h);
+});
+
+function messageTex(text) {
+  return canvasTex(768, 352, (g, w, h) => {
+    g.fillStyle = '#ffffff'; g.beginPath(); g.roundRect(6, 6, w - 12, h - 12, 36); g.fill();
+    g.fillStyle = '#0d1320'; g.font = 'bold 62px Segoe UI, Arial, sans-serif'; g.textBaseline = 'top';
+    const words = text.split(' '); const lines = []; let line = '';
+    for (const wd of words) {
+      const test = line ? line + ' ' + wd : wd;
+      if (g.measureText(test).width > w - 90 && line) { lines.push(line); line = wd; } else line = test;
+    }
+    lines.push(line);
+    const lh = 72, y0 = (h - lines.length * lh) / 2 + 4;
+    lines.forEach((l, i) => g.fillText(l, 45, y0 + i * lh));
+  });
+}
+const NEUTRAL = new THREE.Color(0xc9d3e3), RED = new THREE.Color(0xff5c5c), GREEN = new THREE.Color(0x4fe08a);
+const meshes = state.cards.map(c => {
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(4.5, 2.06),
+    new THREE.MeshBasicMaterial({ map: messageTex(c.text), color: NEUTRAL.clone(), transparent: true }));
+  m.rotation.x = -0.55; scene.add(m);
+  const s = new THREE.Mesh(new THREE.PlaneGeometry(5, 2.6),
+    new THREE.MeshBasicMaterial({ map: blob, transparent: true, depthWrite: false }));
+  s.rotation.x = -Math.PI / 2; s.position.set(c.x, 0.02, c.z); scene.add(s);
+  return { m, s };
+});
+
+const verdict = document.getElementById('verdict');
+function draw(t) {
+  floorMat.uniforms.uLens.value.set(state.lens.x, state.lens.z);
+  lens.position.x = state.lens.x; lens.position.z = state.lens.z;
+  let label = '', col = '#9fb0c8';
+  state.cards.forEach((c, i) => {
+    const { m, s } = meshes[i];
+    m.position.set(c.x, c.y, c.z);
+    m.material.color.copy(NEUTRAL).lerp(c.scam ? RED : GREEN, c.reveal);
+    const k = 1 - (c.y - 1.05) / 1.0 * 0.25;            // shadow shrinks and fades as card rises
+    s.scale.setScalar(k); s.material.opacity = 0.35 + 0.5 * k - 0.3;
+    if (c.reveal > 0.6) { label = c.scam ? 'SCAM' : 'SAFE'; col = c.scam ? '#ff7a7a' : '#6bf0a0'; }
+  });
+  verdict.textContent = label || 'Move the lens over a message'; verdict.style.color = col;
+  camera.position.set(state.camera.x, 16.5, state.camera.z + 12.5);
+  camera.lookAt(state.camera.x, 0.6, state.camera.z);
+  renderer.render(scene, camera);
+}
+
+let last = performance.now();
+renderer.setAnimationLoop(now => {
+  const dt = THREE.MathUtils.clamp((now - last) / 1000, 0, 0.05); last = now;
+  stepState(dt, now / 1000);
+  draw(now / 1000);
+});
+</script>
+</body>
+</html>
