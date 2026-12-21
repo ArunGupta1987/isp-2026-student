@@ -1,0 +1,328 @@
+id,type,name,erp_name,gstin,city,net_sales_fy2025_26_rs_lakh,last_order_date,active,status,account_manager,key_account,notes,qty,unit_price_rs,value_rs,promised_date,invoice_date,amount_incl_gst_rs_lakh,terms_days,due_date,on_hand,reserved,quality_hold,available_to_promise,as_of,counted_qty,erp_due_date,effective_due_date,approver,notice_date,new_delivery_date,superseded,amount_rs_lakh,limit,source
+GRP-VAYUNA,customer_group,Vayuna group,,,,1470.0,2026-11-24,yes,,,,3 billing entities,,,,,,,,,,,,,,,,,,,,,,,owner_decisions.md decision 1; sources/06_erp_sales_fy2025-26.csv
+GRP-INDREL,customer_group,Indrel Tractors and Farm Equipment Ltd,,,,540.0,2026-11-20,yes,,,,1 billing entity,,,,,,,,,,,,,,,,,,,,,,,owner_decisions.md decision 1; sources/06_erp_sales_fy2025-26.csv
+GRP-SAHYA,customer_group,Sahya group,,,,400.0,2026-11-17,yes,,,,2 billing entities,,,,,,,,,,,,,,,,,,,,,,,owner_decisions.md decision 1; sources/06_erp_sales_fy2025-26.csv
+GRP-COASTLINE,customer_group,Coastline Fleet Services Pvt Ltd,,,,275.0,2026-11-14,yes,,,,1 billing entity,,,,,,,,,,,,,,,,,,,,,,,owner_decisions.md decision 1; sources/06_erp_sales_fy2025-26.csv
+GRP-ORBIT,customer_group,Orbit Two-Wheelers Ltd,,,,320.0,2026-11-19,yes,,,,1 billing entity,,,,,,,,,,,,,,,,,,,,,,,owner_decisions.md decision 1; sources/06_erp_sales_fy2025-26.csv
+GRP-NIMBUS,customer_group,Nimbus Agri Machines Pvt Ltd,,,,0.0,2025-02-11,no,,,,1 billing entity,,,,,,,,,,,,,,,,,,,,,,,owner_decisions.md decision 1; sources/06_erp_sales_fy2025-26.csv
+GRP-PRITHVI,customer_group,Prithvi Earthmovers Ltd,,,,135.0,2026-11-03,yes,,,,1 billing entity,,,,,,,,,,,,,,,,,,,,,,,owner_decisions.md decision 1; sources/06_erp_sales_fy2025-26.csv
+GRP-KESTREL,customer_group,Kestrel group,,,,190.0,2026-11-22,yes,,,,2 billing entities,,,,,,,,,,,,,,,,,,,,,,,owner_decisions.md decision 1; sources/06_erp_sales_fy2025-26.csv
+GRP-DHRUVA,customer_group,Dhruva E-Rickshaw Pvt Ltd,,,,55.0,2026-11-25,yes,,,,1 billing entity,,,,,,,,,,,,,,,,,,,,,,,owner_decisions.md decision 1; sources/06_erp_sales_fy2025-26.csv
+GRP-MALWA,customer_group,Malwa Tractor Parts Pvt Ltd,,,,80.0,2026-10-21,yes,,,,1 billing entity,,,,,,,,,,,,,,,,,,,,,,,owner_decisions.md decision 1; sources/06_erp_sales_fy2025-26.csv
+GRP-TRIDENT,customer_group,Trident Coach Builders Ltd,,,,65.0,2026-11-13,yes,,,,1 billing entity,,,,,,,,,,,,,,,,,,,,,,,owner_decisions.md decision 1; sources/06_erp_sales_fy2025-26.csv
+GRP-ZEPHYR,customer_group,Zephyr Logistics Pvt Ltd,,,,45.0,2026-09-26,yes,,,,1 billing entity,,,,,,,,,,,,,,,,,,,,,,,owner_decisions.md decision 1; sources/06_erp_sales_fy2025-26.csv
+GRP-HALCYON,customer_group,Halcyon Gensets Pvt Ltd,,,,30.0,2025-09-30,no,,,,1 billing entity,,,,,,,,,,,,,,,,,,,,,,,owner_decisions.md decision 1; sources/06_erp_sales_fy2025-26.csv
+GRP-VARDA,customer_group,Varda Agro Implements Pvt Ltd,,,,35.0,2026-08-19,yes,,,,1 billing entity,,,,,,,,,,,,,,,,,,,,,,,owner_decisions.md decision 1; sources/06_erp_sales_fy2025-26.csv
+BE-VAYUNA,billing_entity,Vayuna Mobility Holdings Ltd,,,,1030.0,,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv
+BE-INDREL,billing_entity,Indrel Tractors and Farm Equipment Ltd,,,,540.0,,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv
+BE-SAHYA,billing_entity,Sahya Bus Corporation Ltd,,,,350.0,,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv
+BE-COASTLINE,billing_entity,Coastline Fleet Services Pvt Ltd,,,,275.0,,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv
+BE-ORBIT,billing_entity,Orbit Two-Wheelers Ltd,,,,320.0,,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv
+BE-MERUVA,billing_entity,Meruva EV Pvt Ltd,,,,330.0,,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv
+BE-NIMBUS,billing_entity,Nimbus Agri Machines Pvt Ltd,,,,0.0,,no,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv
+BE-PRITHVI,billing_entity,Prithvi Earthmovers Ltd,,,,135.0,,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv
+BE-KESTREL,billing_entity,Kestrel Auto Ancillary Pvt Ltd,,,,120.0,,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv
+BE-KAA,billing_entity,KAA Exports Pvt Ltd,,,,70.0,,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv
+BE-DHRUVA,billing_entity,Dhruva E-Rickshaw Pvt Ltd,,,,55.0,,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv
+BE-MALWA,billing_entity,Malwa Tractor Parts Pvt Ltd,,,,80.0,,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv
+BE-TRIDENT,billing_entity,Trident Coach Builders Ltd,,,,65.0,,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv
+BE-ZEPHYR,billing_entity,Zephyr Logistics Pvt Ltd,,,,45.0,,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv
+BE-ARKA,billing_entity,Arka Mobility Pvt Ltd,,,,110.0,,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv
+BE-HALCYON,billing_entity,Halcyon Gensets Pvt Ltd,,,,30.0,,no,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv
+BE-VARDA,billing_entity,Varda Agro Implements Pvt Ltd,,,,35.0,,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv
+BE-SOLARIS,billing_entity,Solaris Bus Body Pvt Ltd,,,,50.0,,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv
+C-101,customer_code,VML PUNE PLANT,VML PUNE PLANT,27AAACV1101K1Z5,Pune,620.0,2026-11-18,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv; sources/06_erp_sales_fy2025-26.csv
+C-102,customer_code,VML CHENNAI,VML CHENNAI,33AAACV1101K1Z2,Chennai,410.0,2026-11-11,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv; sources/06_erp_sales_fy2025-26.csv
+C-103,customer_code,INDREL TRACTORS,INDREL TRACTORS,24AABCI2203L1Z8,Rajkot,540.0,2026-11-20,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv; sources/06_erp_sales_fy2025-26.csv
+C-104,customer_code,SAHYA BUS CORP,SAHYA BUS CORP,29AAECS3304M1Z1,Bengaluru,290.0,2026-11-06,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv; sources/06_erp_sales_fy2025-26.csv
+C-105,customer_code,COASTLINE FLEET SVCS,COASTLINE FLEET SVCS,32AAFCC4405N1Z6,Kochi,250.0,2026-11-14,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv; sources/06_erp_sales_fy2025-26.csv
+C-106,customer_code,ORBIT 2W,ORBIT 2W,27AAGCO5506P1Z3,Aurangabad,300.0,2026-11-19,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv; sources/06_erp_sales_fy2025-26.csv
+C-107,customer_code,MERUVA EV PVT LTD,MERUVA EV PVT LTD,27AAHCM6607Q1Z9,Pune,330.0,2026-11-21,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv; sources/06_erp_sales_fy2025-26.csv
+C-108,customer_code,SAHYA BUSES - SPARES DIV,SAHYA BUSES - SPARES DIV,29AAECS3304M1Z1,Bengaluru,60.0,2026-10-29,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv; sources/06_erp_sales_fy2025-26.csv
+C-109,customer_code,NIMBUS AGRI MACHINES,NIMBUS AGRI MACHINES,23AAJCN7708R1Z4,Indore,0.0,2025-02-11,no,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv; sources/06_erp_sales_fy2025-26.csv
+C-110,customer_code,PRITHVI EARTHMOVERS,PRITHVI EARTHMOVERS,27AAKCP8809S1Z7,Nashik,95.0,2026-11-03,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv; sources/06_erp_sales_fy2025-26.csv
+C-111,customer_code,PRITHVI EM - NAGPUR,PRITHVI EM - NAGPUR,27AAKCP8809S2Z6,Nagpur,40.0,2026-10-17,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv; sources/06_erp_sales_fy2025-26.csv
+C-112,customer_code,KESTREL AUTO ANCILLARY,KESTREL AUTO ANCILLARY,33AALCK9910T1Z1,Hosur,120.0,2026-11-22,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv; sources/06_erp_sales_fy2025-26.csv
+C-113,customer_code,KAA EXPORTS,KAA EXPORTS,33AAMCK1011U1Z8,Chennai,70.0,2026-11-08,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv; sources/06_erp_sales_fy2025-26.csv
+C-114,customer_code,DHRUVA E-RICKSHAW,DHRUVA E-RICKSHAW,09AANCD1112V1Z5,Noida,55.0,2026-11-25,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv; sources/06_erp_sales_fy2025-26.csv
+C-115,customer_code,MALWA TRACTOR PARTS,MALWA TRACTOR PARTS,23AAOCM1213W1Z2,Dewas,80.0,2026-10-21,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv; sources/06_erp_sales_fy2025-26.csv
+C-116,customer_code,TRIDENT COACH BUILDERS,TRIDENT COACH BUILDERS,29AAPCT1314X1Z9,Mysuru,65.0,2026-11-13,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv; sources/06_erp_sales_fy2025-26.csv
+C-117,customer_code,ZEPHYR LOGISTICS,ZEPHYR LOGISTICS,27AAQCZ1415Y1Z6,Mumbai,45.0,2026-09-26,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv; sources/06_erp_sales_fy2025-26.csv
+C-118,customer_code,ARKA MOBILITY,ARKA MOBILITY,27AARCA1516Z1Z3,Pune,110.0,2026-11-24,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv; sources/06_erp_sales_fy2025-26.csv
+C-119,customer_code,HALCYON GENSETS,HALCYON GENSETS,24AASCH1617A1Z0,Vadodara,30.0,2025-09-30,no,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv; sources/06_erp_sales_fy2025-26.csv
+C-121,customer_code,COASTLINE FLEET - GOA,COASTLINE FLEET - GOA,30AAFCC4405N1Z0,Panaji,25.0,2026-10-02,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv; sources/06_erp_sales_fy2025-26.csv
+C-122,customer_code,ORBIT 2W SPARES,ORBIT 2W SPARES,27AAGCO5506P1Z3,Aurangabad,20.0,2026-11-10,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv; sources/06_erp_sales_fy2025-26.csv
+C-123,customer_code,VARDA AGRO IMPLEMENTS,VARDA AGRO IMPLEMENTS,08AATCV1718B1Z7,Kota,35.0,2026-08-19,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv; sources/06_erp_sales_fy2025-26.csv
+C-124,customer_code,SOLARIS BUS BODY,SOLARIS BUS BODY,29AAUCS1819C1Z4,Tumakuru,50.0,2026-11-17,yes,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/04_erp_customer_master.csv; sources/06_erp_sales_fy2025-26.csv
+CRM-VAYUNA,crm_account,Vayuna Motors Ltd,,,,,,,Active (CRM status field is not maintained),R. Kulkarni,Yes,Pune and Chennai plants,,,,,,,,,,,,,,,,,,,,,,,sources/05_crm_accounts.csv
+PER-KULKARNI,person,R. Kulkarni,,,,,,,,,,Sales; account manager,,,,,,,,,,,,,,,,,,,,,,,sources/05_crm_accounts.csv
+CRM-MERUVA,crm_account,Meruva EV,,,,,,,Active (CRM status field is not maintained),R. Kulkarni,Yes,"EV programme, fast growing",,,,,,,,,,,,,,,,,,,,,,,sources/05_crm_accounts.csv
+CRM-INDREL,crm_account,Indrel Tractors & Farm Equipment,,,,,,,Active (CRM status field is not maintained),S. Mehta,Yes,,,,,,,,,,,,,,,,,,,,,,,,sources/05_crm_accounts.csv
+PER-MEHTA,person,S. Mehta,,,,,,,,,,Sales; account manager,,,,,,,,,,,,,,,,,,,,,,,sources/05_crm_accounts.csv
+CRM-SAHYA,crm_account,Sahya Bus Corporation,,,,,,,Active (CRM status field is not maintained),S. Mehta,No,Spares ordered by a separate division,,,,,,,,,,,,,,,,,,,,,,,sources/05_crm_accounts.csv
+CRM-COASTLINE,crm_account,Coastline Fleet Services,,,,,,,Active (CRM status field is not maintained),A. Thomas,No,,,,,,,,,,,,,,,,,,,,,,,,sources/05_crm_accounts.csv
+PER-THOMAS,person,A. Thomas,,,,,,,,,,Sales; account manager,,,,,,,,,,,,,,,,,,,,,,,sources/05_crm_accounts.csv
+CRM-ORBIT,crm_account,Orbit Two-Wheelers,,,,,,,Active (CRM status field is not maintained),A. Thomas,No,,,,,,,,,,,,,,,,,,,,,,,,sources/05_crm_accounts.csv
+CRM-NIMBUS,crm_account,Nimbus Agri Machines,,,,,,,Active (CRM status field is not maintained),S. Mehta,No,Annual buyer,,,,,,,,,,,,,,,,,,,,,,,sources/05_crm_accounts.csv
+CRM-PRITHVI,crm_account,Prithvi Earthmovers,,,,,,,Active (CRM status field is not maintained),S. Mehta,No,Nashik and Nagpur plants,,,,,,,,,,,,,,,,,,,,,,,sources/05_crm_accounts.csv
+CRM-KESTREL,crm_account,Kestrel Auto Ancillary,,,,,,,Active (CRM status field is not maintained),A. Thomas,No,,,,,,,,,,,,,,,,,,,,,,,,sources/05_crm_accounts.csv
+CRM-KAA,crm_account,KAA Exports,,,,,,,Active (CRM status field is not maintained),A. Thomas,No,Export orders,,,,,,,,,,,,,,,,,,,,,,,sources/05_crm_accounts.csv
+CRM-DHRUVA,crm_account,Dhruva E-Rickshaw,,,,,,,Active (CRM status field is not maintained),R. Kulkarni,No,,,,,,,,,,,,,,,,,,,,,,,,sources/05_crm_accounts.csv
+CRM-MALWA,crm_account,Malwa Tractor Parts,,,,,,,Active (CRM status field is not maintained),S. Mehta,No,,,,,,,,,,,,,,,,,,,,,,,,sources/05_crm_accounts.csv
+CRM-TRIDENT,crm_account,Trident Coach Builders,,,,,,,Active (CRM status field is not maintained),S. Mehta,No,,,,,,,,,,,,,,,,,,,,,,,,sources/05_crm_accounts.csv
+CRM-ZEPHYR,crm_account,Zephyr Logistics,,,,,,,Active (CRM status field is not maintained),A. Thomas,No,,,,,,,,,,,,,,,,,,,,,,,,sources/05_crm_accounts.csv
+CRM-ARKA,crm_account,Arka Mobility,,,,,,,Active (CRM status field is not maintained),R. Kulkarni,No,Shared mobility fleet,,,,,,,,,,,,,,,,,,,,,,,sources/05_crm_accounts.csv
+CRM-HALCYON,crm_account,Halcyon Gensets,,,,,,,Active (CRM status field is not maintained),A. Thomas,No,,,,,,,,,,,,,,,,,,,,,,,,sources/05_crm_accounts.csv
+CRM-VARDA,crm_account,Varda Agro Implements,,,,,,,Prospect (CRM status field is not maintained),S. Mehta,No,Converted to customer in 2025,,,,,,,,,,,,,,,,,,,,,,,sources/05_crm_accounts.csv
+CRM-SOLARIS,crm_account,Solaris Bus Body,,,,,,,Active (CRM status field is not maintained),S. Mehta,No,,,,,,,,,,,,,,,,,,,,,,,,sources/05_crm_accounts.csv
+BD-110,product,Brake disc,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/11_bill_of_materials.csv
+ST-01,component,Steel billet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/11_bill_of_materials.csv
+BC-220,product,Brake caliper,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/11_bill_of_materials.csv
+CA-21,component,Caliper casting,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/11_bill_of_materials.csv
+SK-07,component,Seal kit,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/11_bill_of_materials.csv
+CP-330,product,Clutch plate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/11_bill_of_materials.csv
+FL-03,component,Friction lining,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/11_bill_of_materials.csv
+AS-440,product,ABS sensor,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/11_bill_of_materials.csv
+ZX-9,component,Sensor chip,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/11_bill_of_materials.csv
+HS-12,component,Sensor housing,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/11_bill_of_materials.csv
+WL-05,component,Cable set,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/11_bill_of_materials.csv
+WH-550,product,Wheel hub,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/11_bill_of_materials.csv
+CA-55,component,Hub casting,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/11_bill_of_materials.csv
+BR-08,component,Bearing,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/11_bill_of_materials.csv
+EP-660,product,EV motor mount,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/11_bill_of_materials.csv
+AL-60,component,Aluminium casting,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/11_bill_of_materials.csv
+BU-02,component,Rubber bush,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/11_bill_of_materials.csv
+SUP-DECCAN,supplier,Deccan Steel Works,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/12_approved_vendor_list.csv
+SUP-GODAVARI,supplier,Godavari Alloys,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/12_approved_vendor_list.csv
+SUP-KIRAN,supplier,Kiran Castings,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/12_approved_vendor_list.csv
+SUP-VINDHYA,supplier,Vindhya Castings,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/12_approved_vendor_list.csv
+SUP-POLYSEAL,supplier,Polyseal Rubber,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/12_approved_vendor_list.csv
+SUP-ELASTOMER,supplier,Elastomer Works,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/12_approved_vendor_list.csv
+SUP-FRICTO,supplier,Fricto Linings,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/12_approved_vendor_list.csv
+SUP-ZENITH,supplier,Zenith Electronics (import),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/12_approved_vendor_list.csv
+SUP-LUMEN,supplier,Lumen Semicon,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/12_approved_vendor_list.csv
+SUP-WIRELANE,supplier,Wirelane Cables,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/12_approved_vendor_list.csv
+SUP-NARMADA,supplier,Narmada Foundry,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/12_approved_vendor_list.csv
+SUP-ROLLON,supplier,Rollon Bearings,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sources/12_approved_vendor_list.csv
+INVPOS-BD-110,inventory_position,ERP stock of BD-110,,,,,,,,,,,,,,,,,,,2600,0,100,2500,2026-12-01,,,,,,,,,,sources/09_erp_inventory.csv
+INVPOS-BC-220,inventory_position,ERP stock of BC-220,,,,,,,,,,,,,,,,,,,1300,0,0,1300,2026-12-01,,,,,,,,,,sources/09_erp_inventory.csv
+INVPOS-CP-330,inventory_position,ERP stock of CP-330,,,,,,,,,,,,,,,,,,,3400,0,150,3250,2026-12-01,,,,,,,,,,sources/09_erp_inventory.csv
+INVPOS-AS-440,inventory_position,ERP stock of AS-440,,,,,,,,,,,,,,,,,,,1400,500,300,600,2026-12-01,,,,,,,,,,sources/09_erp_inventory.csv
+INVPOS-WH-550,inventory_position,ERP stock of WH-550,,,,,,,,,,,,,,,,,,,700,0,0,700,2026-12-01,,,,,,,,,,sources/09_erp_inventory.csv
+INVPOS-EP-660,inventory_position,ERP stock of EP-660,,,,,,,,,,,,,,,,,,,750,0,40,710,2026-12-01,,,,,,,,,,sources/09_erp_inventory.csv
+INVPOS-ZX-9,inventory_position,ERP stock of ZX-9,,,,,,,,,,,,,,,,,,,0,0,0,0,2026-12-01,,,,,,,,,,sources/09_erp_inventory.csv
+INVPOS-HS-12,inventory_position,ERP stock of HS-12,,,,,,,,,,,,,,,,,,,2100,0,0,2100,2026-12-01,,,,,,,,,,sources/09_erp_inventory.csv
+INVPOS-CA-21,inventory_position,ERP stock of CA-21,,,,,,,,,,,,,,,,,,,900,0,0,900,2026-12-01,,,,,,,,,,sources/09_erp_inventory.csv
+INVPOS-CA-55,inventory_position,ERP stock of CA-55,,,,,,,,,,,,,,,,,,,450,0,0,450,2026-12-01,,,,,,,,,,sources/09_erp_inventory.csv
+INVPOS-ST-01,inventory_position,ERP stock of ST-01,,,,,,,,,,,,,,,,,,,5200,0,0,5200,2026-12-01,,,,,,,,,,sources/09_erp_inventory.csv
+COUNT-BD-110,stock_count,Stores count of BD-110,,,,,,,,,,monthly check by Stores; not the authority for stock,,,,,,,,,,,,,2026-11-09,2710,,,,,,,,,sources/10_warehouse_stock_count.csv
+COUNT-BC-220,stock_count,Stores count of BC-220,,,,,,,,,,monthly check by Stores; not the authority for stock,,,,,,,,,,,,,2026-11-09,1280,,,,,,,,,sources/10_warehouse_stock_count.csv
+COUNT-CP-330,stock_count,Stores count of CP-330,,,,,,,,,,monthly check by Stores; not the authority for stock,,,,,,,,,,,,,2026-11-09,3390,,,,,,,,,sources/10_warehouse_stock_count.csv
+COUNT-AS-440,stock_count,Stores count of AS-440,,,,,,,,,,monthly check by Stores; not the authority for stock,,,,,,,,,,,,,2026-11-09,1550,,,,,,,,,sources/10_warehouse_stock_count.csv
+COUNT-WH-550,stock_count,Stores count of WH-550,,,,,,,,,,monthly check by Stores; not the authority for stock,,,,,,,,,,,,,2026-11-09,735,,,,,,,,,sources/10_warehouse_stock_count.csv
+COUNT-EP-660,stock_count,Stores count of EP-660,,,,,,,,,,monthly check by Stores; not the authority for stock,,,,,,,,,,,,,2026-11-09,760,,,,,,,,,sources/10_warehouse_stock_count.csv
+SO-2244,sales_order,300 x BC-220 for C-103,,,,,,,Open,,,price and value are net of GST,300,2400,720000,2026-12-05,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2245,sales_order,150 x EP-660 for C-104,,,,,,,Open,,,price and value are net of GST,150,2750,412500,2027-01-11,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2284,sales_order,100 x BD-110 for C-122,,,,,,,Open,,,price and value are net of GST,100,1200,120000,2027-01-05,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2211,sales_order,800 x AS-440 for C-107,,,,,,,Open,,,price and value are net of GST,800,1850,1480000,2026-12-10,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2287,sales_order,250 x CP-330 for C-113,,,,,,,Open,,,price and value are net of GST,250,950,237500,2027-01-01,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2251,sales_order,80 x BD-110 for C-121,,,,,,,Open,,,price and value are net of GST,80,1200,96000,2027-01-07,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2268,sales_order,300 x BC-220 for C-114,,,,,,,Open,,,price and value are net of GST,300,2400,720000,2027-01-26,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2207,sales_order,500 x AS-440 for C-105,,,,,,,Allocated,,,price and value are net of GST,500,1850,925000,2026-12-04,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2265,sales_order,50 x WH-550 for C-113,,,,,,,Open,,,price and value are net of GST,50,3100,155000,2026-12-31,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2296,sales_order,150 x BC-220 for C-123,,,,,,,Open,,,price and value are net of GST,150,2400,360000,2027-01-22,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2253,sales_order,250 x EP-660 for C-115,,,,,,,Open,,,price and value are net of GST,250,2750,687500,2026-12-31,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2243,sales_order,300 x BD-110 for C-115,,,,,,,Open,,,price and value are net of GST,300,1200,360000,2026-12-06,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2304,sales_order,400 x EP-660 for C-101,,,,,,,Open,,,price and value are net of GST,400,2750,1100000,2027-01-12,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2276,sales_order,300 x BD-110 for C-105,,,,,,,Open,,,price and value are net of GST,300,1200,360000,2027-01-05,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2264,sales_order,400 x CP-330 for C-124,,,,,,,Open,,,price and value are net of GST,400,950,380000,2026-12-20,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2258,sales_order,100 x EP-660 for C-115,,,,,,,Open,,,price and value are net of GST,100,2750,275000,2027-01-19,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2279,sales_order,300 x EP-660 for C-114,,,,,,,Open,,,price and value are net of GST,300,2750,825000,2026-12-27,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2240,sales_order,300 x CP-330 for C-105,,,,,,,Open,,,price and value are net of GST,300,950,285000,2027-01-12,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2248,sales_order,80 x WH-550 for C-105,,,,,,,Open,,,price and value are net of GST,80,3100,248000,2027-01-07,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2310,sales_order,400 x BD-110 for C-105,,,,,,,Open,,,price and value are net of GST,400,1200,480000,2027-01-22,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2218,sales_order,350 x BC-220 for C-103,,,,,,,Open,,,price and value are net of GST,350,2400,840000,2026-12-18,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2247,sales_order,100 x BC-220 for C-102,,,,,,,Open,,,price and value are net of GST,100,2400,240000,2026-12-20,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2306,sales_order,150 x BD-110 for C-114,,,,,,,Open,,,price and value are net of GST,150,1200,180000,2027-01-01,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2270,sales_order,200 x WH-550 for C-121,,,,,,,Open,,,price and value are net of GST,200,3100,620000,2026-12-10,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2302,sales_order,400 x BD-110 for C-108,,,,,,,Open,,,price and value are net of GST,400,1200,480000,2026-12-14,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2228,sales_order,500 x BD-110 for C-104,,,,,,,Open,,,price and value are net of GST,500,1200,600000,2027-01-06,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2303,sales_order,400 x CP-330 for C-107,,,,,,,Open,,,price and value are net of GST,400,950,380000,2027-01-10,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2295,sales_order,250 x CP-330 for C-108,,,,,,,Open,,,price and value are net of GST,250,950,237500,2027-01-11,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2300,sales_order,250 x CP-330 for C-107,,,,,,,Open,,,price and value are net of GST,250,950,237500,2026-12-30,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2285,sales_order,50 x BD-110 for C-113,,,,,,,Open,,,price and value are net of GST,50,1200,60000,2026-12-06,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2283,sales_order,50 x CP-330 for C-123,,,,,,,Open,,,price and value are net of GST,50,950,47500,2026-12-08,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2224,sales_order,200 x BC-220 for C-105,,,,,,,Open,,,price and value are net of GST,200,2400,480000,2026-12-22,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2230,sales_order,300 x AS-440 for C-103,,,,,,,Open,,,price and value are net of GST,300,1850,555000,2027-01-09,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2262,sales_order,80 x WH-550 for C-103,,,,,,,Open,,,price and value are net of GST,80,3100,248000,2026-12-19,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2212,sales_order,400 x EP-660 for C-107,,,,,,,Open,,,price and value are net of GST,400,2750,1100000,2026-12-12,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2311,sales_order,400 x BC-220 for C-123,,,,,,,Open,,,price and value are net of GST,400,2400,960000,2027-01-13,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2308,sales_order,300 x WH-550 for C-116,,,,,,,Open,,,price and value are net of GST,300,3100,930000,2027-01-18,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2273,sales_order,100 x BC-220 for C-103,,,,,,,Open,,,price and value are net of GST,100,2400,240000,2026-12-11,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2301,sales_order,80 x CP-330 for C-113,,,,,,,Open,,,price and value are net of GST,80,950,76000,2026-12-16,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2242,sales_order,150 x EP-660 for C-102,,,,,,,Open,,,price and value are net of GST,150,2750,412500,2026-12-04,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2298,sales_order,250 x EP-660 for C-117,,,,,,,Open,,,price and value are net of GST,250,2750,687500,2027-01-17,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2257,sales_order,80 x WH-550 for C-111,,,,,,,Open,,,price and value are net of GST,80,3100,248000,2026-12-09,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2288,sales_order,400 x BD-110 for C-104,,,,,,,Open,,,price and value are net of GST,400,1200,480000,2026-12-31,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2261,sales_order,400 x CP-330 for C-123,,,,,,,Open,,,price and value are net of GST,400,950,380000,2027-01-08,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2293,sales_order,200 x EP-660 for C-101,,,,,,,Open,,,price and value are net of GST,200,2750,550000,2027-01-12,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2269,sales_order,100 x WH-550 for C-103,,,,,,,Open,,,price and value are net of GST,100,3100,310000,2026-12-30,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2272,sales_order,300 x WH-550 for C-113,,,,,,,Open,,,price and value are net of GST,300,3100,930000,2026-12-16,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2282,sales_order,100 x BC-220 for C-116,,,,,,,Open,,,price and value are net of GST,100,2400,240000,2026-12-09,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2201,sales_order,1500 x BD-110 for C-101,,,,,,,Open,,,price and value are net of GST,1500,1200,1800000,2026-12-05,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2260,sales_order,250 x BD-110 for C-103,,,,,,,Open,,,price and value are net of GST,250,1200,300000,2026-12-23,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2222,sales_order,400 x AS-440 for C-106,,,,,,,Open,,,price and value are net of GST,400,1850,740000,2026-12-19,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2271,sales_order,200 x WH-550 for C-121,,,,,,,Open,,,price and value are net of GST,200,3100,620000,2027-01-16,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2250,sales_order,150 x EP-660 for C-122,,,,,,,Open,,,price and value are net of GST,150,2750,412500,2026-12-25,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2305,sales_order,80 x CP-330 for C-124,,,,,,,Open,,,price and value are net of GST,80,950,76000,2027-01-24,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2281,sales_order,150 x WH-550 for C-102,,,,,,,Open,,,price and value are net of GST,150,3100,465000,2026-12-06,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2291,sales_order,100 x CP-330 for C-117,,,,,,,Open,,,price and value are net of GST,100,950,95000,2027-01-04,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2216,sales_order,120 x WH-550 for C-108,,,,,,,Open,,,price and value are net of GST,120,3100,372000,2026-12-16,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2256,sales_order,400 x EP-660 for C-111,,,,,,,Open,,,price and value are net of GST,400,2750,1100000,2026-12-23,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2215,sales_order,700 x AS-440 for C-101,,,,,,,Open,,,price and value are net of GST,700,1850,1295000,2026-12-15,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2297,sales_order,150 x BC-220 for C-114,,,,,,,Open,,,price and value are net of GST,150,2400,360000,2026-12-14,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2278,sales_order,50 x EP-660 for C-123,,,,,,,Open,,,price and value are net of GST,50,2750,137500,2026-12-31,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2294,sales_order,250 x BD-110 for C-110,,,,,,,Open,,,price and value are net of GST,250,1200,300000,2026-12-12,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2274,sales_order,50 x BC-220 for C-108,,,,,,,Open,,,price and value are net of GST,50,2400,120000,2027-01-02,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2290,sales_order,250 x BC-220 for C-104,,,,,,,Open,,,price and value are net of GST,250,2400,600000,2027-01-18,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2280,sales_order,400 x WH-550 for C-104,,,,,,,Open,,,price and value are net of GST,400,3100,1240000,2027-01-11,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2267,sales_order,200 x BD-110 for C-107,,,,,,,Open,,,price and value are net of GST,200,1200,240000,2026-12-10,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2213,sales_order,900 x BD-110 for C-106,,,,,,,Open,,,price and value are net of GST,900,1200,1080000,2026-12-14,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2307,sales_order,250 x BC-220 for C-115,,,,,,,Open,,,price and value are net of GST,250,2400,600000,2026-12-07,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2275,sales_order,200 x EP-660 for C-106,,,,,,,Open,,,price and value are net of GST,200,2750,550000,2026-12-20,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2255,sales_order,150 x BC-220 for C-106,,,,,,,Open,,,price and value are net of GST,150,2400,360000,2026-12-07,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2263,sales_order,50 x WH-550 for C-103,,,,,,,Open,,,price and value are net of GST,50,3100,155000,2027-01-17,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2252,sales_order,150 x BD-110 for C-123,,,,,,,Open,,,price and value are net of GST,150,1200,180000,2027-01-02,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2286,sales_order,300 x BC-220 for C-123,,,,,,,Open,,,price and value are net of GST,300,2400,720000,2026-12-11,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2259,sales_order,400 x CP-330 for C-105,,,,,,,Open,,,price and value are net of GST,400,950,380000,2026-12-28,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2299,sales_order,200 x BD-110 for C-101,,,,,,,Open,,,price and value are net of GST,200,1200,240000,2027-01-01,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2254,sales_order,250 x EP-660 for C-116,,,,,,,Open,,,price and value are net of GST,250,2750,687500,2026-12-21,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2205,sales_order,600 x BC-220 for C-102,,,,,,,Open,,,price and value are net of GST,600,2400,1440000,2026-12-10,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2249,sales_order,100 x CP-330 for C-121,,,,,,,Open,,,price and value are net of GST,100,950,95000,2026-12-08,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2246,sales_order,300 x EP-660 for C-102,,,,,,,Open,,,price and value are net of GST,300,2750,825000,2026-12-05,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2277,sales_order,250 x CP-330 for C-123,,,,,,,Open,,,price and value are net of GST,250,950,237500,2026-12-10,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2233,sales_order,300 x EP-660 for C-107,,,,,,,Open,,,price and value are net of GST,300,2750,825000,2027-01-15,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2289,sales_order,200 x WH-550 for C-117,,,,,,,Open,,,price and value are net of GST,200,3100,620000,2026-12-07,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2226,sales_order,1200 x CP-330 for C-102,,,,,,,Open,,,price and value are net of GST,1200,950,1140000,2026-12-23,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2202,sales_order,2000 x CP-330 for C-103,,,,,,,Open,,,price and value are net of GST,2000,950,1900000,2026-12-08,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2204,sales_order,300 x WH-550 for C-104,,,,,,,Open,,,price and value are net of GST,300,3100,930000,2026-12-09,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2231,sales_order,250 x WH-550 for C-101,,,,,,,Open,,,price and value are net of GST,250,3100,775000,2027-01-12,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2309,sales_order,100 x BD-110 for C-106,,,,,,,Open,,,price and value are net of GST,100,1200,120000,2026-12-10,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2292,sales_order,250 x BD-110 for C-107,,,,,,,Open,,,price and value are net of GST,250,1200,300000,2026-12-11,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2241,sales_order,80 x BD-110 for C-103,,,,,,,Open,,,price and value are net of GST,80,1200,96000,2026-12-25,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2266,sales_order,80 x CP-330 for C-106,,,,,,,Open,,,price and value are net of GST,80,950,76000,2027-01-02,,,,,,,,,,,,,,,,,,,sources/07_erp_open_sales_orders.csv
+INV-896,invoice,Invoice to Kestrel Auto Ancillary Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-06-01,6.7,45,2026-07-16,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-828,invoice,Invoice to KAA Exports Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-06-05,8.4,45,2026-07-20,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-844,invoice,Invoice to KAA Exports Pvt Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-06-05,2.5,45,2026-07-20,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-869,invoice,Invoice to Coastline Fleet Services Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-06-05,10.2,45,2026-07-20,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-887,invoice,Invoice to Zephyr Logistics Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-06-05,3.1,45,2026-07-20,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-861,invoice,Invoice to Dhruva E-Rickshaw Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-06-06,10.8,45,2026-07-21,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-893,invoice,Invoice to Dhruva E-Rickshaw Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-06-07,15.3,45,2026-07-22,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-840,invoice,Invoice to Coastline Fleet Services Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-06-12,5.3,45,2026-07-27,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-866,invoice,Invoice to Coastline Fleet Services Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-06-12,12.0,45,2026-07-27,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-900,invoice,Invoice to Prithvi Earthmovers Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-06-13,2.7,45,2026-07-28,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-835,invoice,Invoice to Prithvi Earthmovers Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-06-15,4.6,45,2026-07-30,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-830,invoice,Invoice to Arka Mobility Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-06-17,14.9,45,2026-08-01,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-771,invoice,Invoice to Vayuna Mobility Holdings Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-06-18,58.0,45,2026-08-02,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-821,invoice,Invoice to Malwa Tractor Parts Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-06-19,6.2,45,2026-08-03,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-889,invoice,Invoice to Meruva EV Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-06-20,4.0,45,2026-08-04,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-837,invoice,Invoice to Prithvi Earthmovers Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-06-22,5.1,45,2026-08-06,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-858,invoice,Invoice to Dhruva E-Rickshaw Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-06-22,9.0,45,2026-08-06,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-860,invoice,Invoice to Prithvi Earthmovers Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-06-23,10.2,45,2026-08-07,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-831,invoice,Invoice to Sahya Bus Corporation Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-06-27,5.8,45,2026-08-11,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-897,invoice,Invoice to Dhruva E-Rickshaw Pvt Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-07-01,4.7,45,2026-08-15,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-779,invoice,Invoice to Orbit Two-Wheelers Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-07-02,30.7,45,2026-08-16,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-838,invoice,Invoice to Prithvi Earthmovers Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-07-02,6.7,45,2026-08-16,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-851,invoice,Invoice to Vayuna Mobility Holdings Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-07-04,10.8,45,2026-08-18,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-871,invoice,Invoice to Vayuna Mobility Holdings Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-07-05,15.4,45,2026-08-19,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-882,invoice,Invoice to Coastline Fleet Services Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-07-05,2.8,45,2026-08-19,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-850,invoice,Invoice to Varda Agro Implements Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-07-06,6.9,45,2026-08-20,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-868,invoice,Invoice to Arka Mobility Pvt Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-07-06,12.5,45,2026-08-20,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-823,invoice,Invoice to KAA Exports Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-07-07,3.9,45,2026-08-21,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-865,invoice,Invoice to Zephyr Logistics Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-07-09,10.7,45,2026-08-23,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-822,invoice,Invoice to Sahya Bus Corporation Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-07-10,11.0,45,2026-08-24,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-825,invoice,Invoice to Zephyr Logistics Pvt Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-07-12,13.7,45,2026-08-26,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-841,invoice,Invoice to Sahya Bus Corporation Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-07-12,4.5,45,2026-08-26,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-802,invoice,Invoice to Coastline Fleet Services Pvt Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-07-15,18.9,45,2026-08-29,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-784,invoice,Invoice to Indrel Tractors and Farm Equipment Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-07-21,47.2,45,2026-09-04,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-880,invoice,Invoice to Varda Agro Implements Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-07-21,4.1,45,2026-09-04,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-886,invoice,Invoice to Halcyon Gensets Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-07-22,3.2,45,2026-09-05,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-877,invoice,Invoice to Sahya Bus Corporation Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-07-23,11.1,45,2026-09-06,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-857,invoice,Invoice to Prithvi Earthmovers Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-07-26,2.0,45,2026-09-09,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-824,invoice,Invoice to Trident Coach Builders Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-07-27,3.3,45,2026-09-10,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-892,invoice,Invoice to KAA Exports Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-07-30,14.3,45,2026-09-13,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-846,invoice,Invoice to Zephyr Logistics Pvt Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-08-02,3.5,45,2026-09-16,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-859,invoice,Invoice to Meruva EV Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-08-03,2.1,45,2026-09-17,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-790,invoice,Invoice to Sahya Bus Corporation Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-08-04,26.0,45,2026-09-18,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-876,invoice,Invoice to Zephyr Logistics Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-08-04,13.8,45,2026-09-18,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-833,invoice,Invoice to Solaris Bus Body Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-08-06,9.5,45,2026-09-20,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-890,invoice,Invoice to Arka Mobility Pvt Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-08-07,3.9,45,2026-09-21,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-836,invoice,Invoice to Indrel Tractors and Farm Equipment Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-08-08,10.9,45,2026-09-22,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-855,invoice,Invoice to Orbit Two-Wheelers Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-08-08,5.7,45,2026-09-22,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-832,invoice,Invoice to Orbit Two-Wheelers Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-08-09,13.5,45,2026-09-23,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-801,invoice,Invoice to Vayuna Mobility Holdings Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-08-10,62.0,45,2026-09-24,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-879,invoice,Invoice to Solaris Bus Body Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-08-13,10.6,45,2026-09-27,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-901,invoice,Invoice to Solaris Bus Body Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-08-13,4.1,45,2026-09-27,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-884,invoice,Invoice to Zephyr Logistics Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-08-14,6.0,45,2026-09-28,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-898,invoice,Invoice to Vayuna Mobility Holdings Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-08-14,2.9,45,2026-09-28,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-849,invoice,Invoice to Sahya Bus Corporation Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-08-27,14.3,45,2026-10-11,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-803,invoice,Invoice to Meruva EV Pvt Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-08-28,35.4,45,2026-10-12,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-895,invoice,Invoice to Malwa Tractor Parts Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-08-28,3.7,45,2026-10-12,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-829,invoice,Invoice to Vayuna Mobility Holdings Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-09-07,10.7,45,2026-10-22,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-864,invoice,Invoice to Orbit Two-Wheelers Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-09-08,12.1,45,2026-10-23,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-839,invoice,Invoice to Halcyon Gensets Pvt Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-09-15,5.8,45,2026-10-30,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-827,invoice,Invoice to Kestrel Auto Ancillary Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-09-16,6.5,45,2026-10-31,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-903,invoice,Invoice to KAA Exports Pvt Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-09-18,13.4,45,2026-11-02,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-847,invoice,Invoice to Varda Agro Implements Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-09-19,9.6,45,2026-11-03,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-852,invoice,Invoice to Prithvi Earthmovers Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-09-19,3.2,45,2026-11-03,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-805,invoice,Invoice to Vayuna Mobility Holdings Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-09-20,48.0,45,2026-11-04,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-902,invoice,Invoice to Prithvi Earthmovers Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-09-20,4.7,45,2026-11-04,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-820,invoice,Invoice to Dhruva E-Rickshaw Pvt Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-09-22,11.4,45,2026-11-06,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-843,invoice,Invoice to Prithvi Earthmovers Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-09-23,4.5,45,2026-11-07,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-872,invoice,Invoice to Dhruva E-Rickshaw Pvt Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-09-24,10.8,45,2026-11-08,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-888,invoice,Invoice to Arka Mobility Pvt Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-09-24,7.4,45,2026-11-08,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-894,invoice,Invoice to Solaris Bus Body Pvt Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-09-24,12.2,45,2026-11-08,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-874,invoice,Invoice to Vayuna Mobility Holdings Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-09-25,12.5,45,2026-11-09,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-885,invoice,Invoice to Trident Coach Builders Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-09-28,15.9,45,2026-11-12,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-807,invoice,Invoice to Indrel Tractors and Farm Equipment Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-09-30,55.0,45,2026-11-14,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-878,invoice,Invoice to Trident Coach Builders Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-10-05,3.1,45,2026-11-19,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-809,invoice,Invoice to Sahya Bus Corporation Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-10-08,23.6,45,2026-11-22,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-845,invoice,Invoice to Vayuna Mobility Holdings Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-10-08,4.7,45,2026-11-22,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-848,invoice,Invoice to Dhruva E-Rickshaw Pvt Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-10-08,5.0,45,2026-11-22,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-853,invoice,Invoice to Dhruva E-Rickshaw Pvt Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-10-08,5.9,45,2026-11-22,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-891,invoice,Invoice to Varda Agro Implements Pvt Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-10-09,3.6,45,2026-11-23,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-810,invoice,Invoice to Orbit Two-Wheelers Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-10-12,33.0,45,2026-11-26,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-873,invoice,Invoice to Varda Agro Implements Pvt Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-10-15,8.9,45,2026-11-29,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-875,invoice,Invoice to Arka Mobility Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-10-16,9.4,45,2026-11-30,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-856,invoice,Invoice to Kestrel Auto Ancillary Pvt Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-10-19,2.5,45,2026-12-03,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-812,invoice,Invoice to Vayuna Mobility Holdings Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-10-25,71.0,45,2026-12-09,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-834,invoice,Invoice to Arka Mobility Pvt Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-10-25,6.6,45,2026-12-09,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-862,invoice,Invoice to Indrel Tractors and Farm Equipment Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-10-28,13.9,45,2026-12-12,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-899,invoice,Invoice to Dhruva E-Rickshaw Pvt Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-10-29,15.0,45,2026-12-13,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-814,invoice,Invoice to Coastline Fleet Services Pvt Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-10-30,21.2,45,2026-12-14,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-815,invoice,Invoice to Meruva EV Pvt Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-11-05,29.5,45,2026-12-20,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-842,invoice,Invoice to Prithvi Earthmovers Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-11-08,12.6,45,2026-12-23,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-867,invoice,Invoice to Arka Mobility Pvt Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-11-08,11.8,45,2026-12-23,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-816,invoice,Invoice to Indrel Tractors and Farm Equipment Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-11-12,41.3,45,2026-12-27,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-881,invoice,Invoice to Prithvi Earthmovers Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-11-14,6.3,45,2026-12-29,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-863,invoice,Invoice to Coastline Fleet Services Pvt Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-11-16,13.0,45,2026-12-31,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-818,invoice,Invoice to Orbit Two-Wheelers Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-11-20,27.1,45,2027-01-04,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-883,invoice,Invoice to Prithvi Earthmovers Ltd,,,,,,,Paid,,,amount includes GST,,,,,2026-11-20,5.0,45,2027-01-04,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-854,invoice,Invoice to Sahya Bus Corporation Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-11-25,8.4,45,2027-01-09,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-870,invoice,Invoice to Solaris Bus Body Pvt Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-11-25,3.2,45,2027-01-09,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+INV-826,invoice,Invoice to Orbit Two-Wheelers Ltd,,,,,,,Open,,,amount includes GST,,,,,2026-11-28,9.2,45,2027-01-12,,,,,,,,,,,,,,,sources/08_receivables_ledger.csv
+PO-5512,purchase_order,6000 x ZX-9 from Zenith Electronics (import),,,,,,,,,,effective due date from supplier notice of 2026-11-28 (owner decision 8); ERP not updated,6000,510,3060000,,,,,,,,,,,,2026-12-08,2026-12-29,"Managing Director, with a note to the Board",,,,,,sources/13_purchase_orders_open.csv; sources/17_emails.md
+NOTICE-PO-5512-2026-11-12,supplier_notice,Notice from logistics@zenith-electronics.example on PO-5512,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-11-12,2026-12-22,yes,,,sources/17_emails.md
+NOTICE-PO-5512-2026-11-28,supplier_notice,Notice from logistics@zenith-electronics.example on PO-5512,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-11-28,2026-12-29,no,,,sources/17_emails.md
+PO-5518,purchase_order,1500 x CA-21 from Kiran Castings,,,,,,,,,,no supplier notice; ERP due date applies,1500,910,1365000,,,,,,,,,,,,2026-12-11,2026-12-11,Chief Financial Officer,,,,,,sources/13_purchase_orders_open.csv
+PO-5520,purchase_order,4000 x ST-01 from Deccan Steel Works,,,,,,,,,,no supplier notice; ERP due date applies,4000,640,2560000,,,,,,,,,,,,2026-12-15,2026-12-15,"Managing Director, with a note to the Board",,,,,,sources/13_purchase_orders_open.csv
+PO-5523,purchase_order,800 x AL-60 from Narmada Foundry,,,,,,,,,,no supplier notice; ERP due date applies,800,980,784000,,,,,,,,,,,,2026-12-20,2026-12-20,Chief Financial Officer,,,,,,sources/13_purchase_orders_open.csv
+FIN-REVENUE,financial_fact,"Revenue from operations (net of GST), audited, FY 2025-26",,,,,,,,,,,,,,,,,,,,,,,2026-03-31,,,,,,,,3640.0,,sources/02_audited_financials_summary.md
+FIN-EBITDA,financial_fact,"EBITDA, audited, FY 2025-26",,,,,,,,,,,,,,,,,,,,,,,2026-03-31,,,,,,,,520.0,,sources/02_audited_financials_summary.md
+FIN-PAT,financial_fact,"Profit after tax, audited, FY 2025-26",,,,,,,,,,,,,,,,,,,,,,,2026-03-31,,,,,,,,148.0,,sources/02_audited_financials_summary.md
+FIN-TERM-LOAN,financial_fact,"Term loan outstanding, audited, FY 2025-26",,,,,,,,,,,,,,,,,,,,,,,2026-03-31,,,,,,,,1180.0,,sources/02_audited_financials_summary.md
+FIN-CASH-CREDIT,financial_fact,"Cash credit drawn, audited, FY 2025-26",,,,,,,,,,,,,,,,,,,,,,,2026-03-31,,,,,,,,520.0,,sources/02_audited_financials_summary.md
+FIN-TRADE-RECEIVABLES,financial_fact,"Trade receivables, audited, FY 2025-26",,,,,,,,,,,,,,,,,,,,,,,2026-03-31,,,,,,,,512.0,,sources/02_audited_financials_summary.md
+COV-LEVERAGE,covenant,Leverage: Total Debt / EBITDA,,,,,,,,,,tested on the last day of each quarter; reported within 30 days,,,,,,,,,,,,,,,,,,,,,,3.5,sources/01_loan_term_sheet.md
+COV-CONCENTRATION,covenant,Customer concentration: largest customer with affiliates / Revenue (%),,,,,,,,,,tested on the last day of each quarter; reported within 30 days,,,,,,,,,,,,,,,,,,,,,,40,sources/01_loan_term_sheet.md
+COV-OVERDUE,covenant,Overdue receivables: unpaid >90 days from invoice date / total unpaid (%),,,,,,,,,,tested on the last day of each quarter; reported within 30 days,,,,,,,,,,,,,,,,,,,,,,15,sources/01_loan_term_sheet.md

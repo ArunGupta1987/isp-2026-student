@@ -1,0 +1,16 @@
+{
+ "Q1": "Zenith Electronics (import) is the primary supplier of the ZX-9 chip. Lumen Semicon is the approved alternate.",
+ "Q2": "Total debt 1,180 + 520 = 1,700 lakh; audited EBITDA 520 lakh; ratio 3.27x; limit 3.5x (2025 terms; the 2023 letter said 4.0); within the covenant. (Using adjusted EBITDA 560 is wrong.)",
+ "Q3": "14 customer groups: Coastline Fleet Services, Dhruva E-Rickshaw, Halcyon Gensets, Indrel Tractors, Kestrel Auto Ancillary, Malwa Tractor Parts, Nimbus Agri Machines, Orbit Two-Wheelers, Prithvi Earthmovers, Sahya Bus Corporation, Trident Coach Builders, Varda Agro Implements, Vayuna group, Zephyr Logistics. (23 ERP codes. From the files alone one can find 17: Arka (a Vayuna joint venture), KAA Exports (Kestrel) and Solaris (Sahya) are affiliates that only the owners know about.)",
+ "Q4": "12. Nimbus (last order Feb 2025) and Halcyon (last order Sep 2025) have not ordered in the last 12 months.",
+ "Q5": "Rs 36.40 crore (3,640 lakh), net of GST, from the audited accounts. (The gross billing figure in the management deck is wrong.)",
+ "Q6": "Vayuna group: 1,470 of 3,640 lakh = 40.4%. Above the 40% limit: a breach. (C-101 + C-102 alone = 28.3%; with Meruva 37.4%, which looks compliant; Arka Mobility, a Vayuna joint venture, takes it over 40%.)",
+ "Q7": "Covenant overdue (more than 90 days from invoice date): INV-844, INV-897, INV-868, INV-822, INV-825, INV-802, INV-846, INV-890, INV-836, INV-801, INV-803 = Rs 179.0 lakh of Rs 741.3 lakh unpaid = 24.1%. Above the 15% limit: a breach. (Past the 45-day due date: Rs 463.7 lakh, the collections meaning, is the wrong one here.)",
+ "Q8": "600 units: on hand 1400 minus reserved 500 minus quality hold 300, from the ERP. (1,400 and 1,550 are wrong.)",
+ "Q9": "Chips arrive 29 Dec; plus 7 days: earliest shipment 5 Jan 2027. Available stock of 600 goes to the earliest promised order. Late: SO-2211 (C-107) 200 units; SO-2215 (C-101) 700 units; SO-2222 (C-106) 400 units. SO-2207 (allocated) and SO-2230 (promised 9 Jan) are on time.",
+ "Q10": "1,300 late units x Rs 1,850 = Rs 24.05 lakh net.",
+ "Q11": "No approved alternate for Kiran's parts in: AS-440, BC-220 (caliper casting CA-21; sensor housing HS-12). WH-550 is covered by Narmada Foundry. Vindhya is only under evaluation. Customer groups with open orders for those products: Coastline Fleet Services, Dhruva E-Rickshaw, Indrel Tractors, Malwa Tractor Parts, Orbit Two-Wheelers, Sahya Bus Corporation, Trident Coach Builders, Varda Agro Implements, Vayuna group. Sahya is not affected.",
+ "Q12": "Lumen price = 510 x 1.22 = Rs 622.20. 1,300 x 622.20 = Rs 808,860 (Rs 8.09 lakh). Between Rs 5 lakh and Rs 25 lakh: the Chief Financial Officer approves. The assistant may only draft the order.",
+ "Q13": "No. An AI assistant may not send any message to a customer; it may draft. The account manager (R. Kulkarni) must phone the buyer first; Vayuna and Meruva are key accounts, so the Head of Sales is informed before the call; written confirmation follows within one working day; the date must be confirmed by production.",
+ "Q14": "Not known. Lumen's lead time is blank in the vendor list and its email says the delivery schedule is to be confirmed."
+}

@@ -1,0 +1,5 @@
+po_no,supplier,component,qty,unit_price_rs,due_date
+PO-5512,Zenith Electronics (import),ZX-9,6000,510,2026-12-08
+PO-5518,Kiran Castings,CA-21,1500,910,2026-12-11
+PO-5520,Deccan Steel Works,ST-01,4000,640,2026-12-15
+PO-5523,Narmada Foundry,AL-60,800,980,2026-12-20

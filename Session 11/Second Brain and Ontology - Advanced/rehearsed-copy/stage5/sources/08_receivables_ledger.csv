@@ -1,0 +1,101 @@
+invoice_no,bill_to_entity,invoice_date,amount_incl_gst_rs_lakh,status,terms
+INV-896,Kestrel Auto Ancillary Pvt Ltd,2026-06-01,6.7,Paid,45 days
+INV-828,KAA Exports Pvt Ltd,2026-06-05,8.4,Paid,45 days
+INV-844,KAA Exports Pvt Ltd,2026-06-05,2.5,Open,45 days
+INV-869,Coastline Fleet Services Pvt Ltd,2026-06-05,10.2,Paid,45 days
+INV-887,Zephyr Logistics Pvt Ltd,2026-06-05,3.1,Paid,45 days
+INV-861,Dhruva E-Rickshaw Pvt Ltd,2026-06-06,10.8,Paid,45 days
+INV-893,Dhruva E-Rickshaw Pvt Ltd,2026-06-07,15.3,Paid,45 days
+INV-840,Coastline Fleet Services Pvt Ltd,2026-06-12,5.3,Paid,45 days
+INV-866,Coastline Fleet Services Pvt Ltd,2026-06-12,12.0,Paid,45 days
+INV-900,Prithvi Earthmovers Ltd,2026-06-13,2.7,Paid,45 days
+INV-835,Prithvi Earthmovers Ltd,2026-06-15,4.6,Paid,45 days
+INV-830,Arka Mobility Pvt Ltd,2026-06-17,14.9,Paid,45 days
+INV-771,Vayuna Mobility Holdings Ltd,2026-06-18,58.0,Paid,45 days
+INV-821,Malwa Tractor Parts Pvt Ltd,2026-06-19,6.2,Paid,45 days
+INV-889,Meruva EV Pvt Ltd,2026-06-20,4.0,Paid,45 days
+INV-837,Prithvi Earthmovers Ltd,2026-06-22,5.1,Paid,45 days
+INV-858,Dhruva E-Rickshaw Pvt Ltd,2026-06-22,9.0,Paid,45 days
+INV-860,Prithvi Earthmovers Ltd,2026-06-23,10.2,Paid,45 days
+INV-831,Sahya Bus Corporation Ltd,2026-06-27,5.8,Paid,45 days
+INV-897,Dhruva E-Rickshaw Pvt Ltd,2026-07-01,4.7,Open,45 days
+INV-779,Orbit Two-Wheelers Ltd,2026-07-02,30.7,Paid,45 days
+INV-838,Prithvi Earthmovers Ltd,2026-07-02,6.7,Paid,45 days
+INV-851,Vayuna Mobility Holdings Ltd,2026-07-04,10.8,Paid,45 days
+INV-871,Vayuna Mobility Holdings Ltd,2026-07-05,15.4,Paid,45 days
+INV-882,Coastline Fleet Services Pvt Ltd,2026-07-05,2.8,Paid,45 days
+INV-850,Varda Agro Implements Pvt Ltd,2026-07-06,6.9,Paid,45 days
+INV-868,Arka Mobility Pvt Ltd,2026-07-06,12.5,Open,45 days
+INV-823,KAA Exports Pvt Ltd,2026-07-07,3.9,Paid,45 days
+INV-865,Zephyr Logistics Pvt Ltd,2026-07-09,10.7,Paid,45 days
+INV-822,Sahya Bus Corporation Ltd,2026-07-10,11.0,Open,45 days
+INV-825,Zephyr Logistics Pvt Ltd,2026-07-12,13.7,Open,45 days
+INV-841,Sahya Bus Corporation Ltd,2026-07-12,4.5,Paid,45 days
+INV-802,Coastline Fleet Services Pvt Ltd,2026-07-15,18.9,Open,45 days
+INV-784,Indrel Tractors and Farm Equipment Ltd,2026-07-21,47.2,Paid,45 days
+INV-880,Varda Agro Implements Pvt Ltd,2026-07-21,4.1,Paid,45 days
+INV-886,Halcyon Gensets Pvt Ltd,2026-07-22,3.2,Paid,45 days
+INV-877,Sahya Bus Corporation Ltd,2026-07-23,11.1,Paid,45 days
+INV-857,Prithvi Earthmovers Ltd,2026-07-26,2.0,Paid,45 days
+INV-824,Trident Coach Builders Ltd,2026-07-27,3.3,Paid,45 days
+INV-892,KAA Exports Pvt Ltd,2026-07-30,14.3,Paid,45 days
+INV-846,Zephyr Logistics Pvt Ltd,2026-08-02,3.5,Open,45 days
+INV-859,Meruva EV Pvt Ltd,2026-08-03,2.1,Paid,45 days
+INV-790,Sahya Bus Corporation Ltd,2026-08-04,26.0,Paid,45 days
+INV-876,Zephyr Logistics Pvt Ltd,2026-08-04,13.8,Paid,45 days
+INV-833,Solaris Bus Body Pvt Ltd,2026-08-06,9.5,Paid,45 days
+INV-890,Arka Mobility Pvt Ltd,2026-08-07,3.9,Open,45 days
+INV-836,Indrel Tractors and Farm Equipment Ltd,2026-08-08,10.9,Open,45 days
+INV-855,Orbit Two-Wheelers Ltd,2026-08-08,5.7,Paid,45 days
+INV-832,Orbit Two-Wheelers Ltd,2026-08-09,13.5,Paid,45 days
+INV-801,Vayuna Mobility Holdings Ltd,2026-08-10,62.0,Open,45 days
+INV-879,Solaris Bus Body Pvt Ltd,2026-08-13,10.6,Paid,45 days
+INV-901,Solaris Bus Body Pvt Ltd,2026-08-13,4.1,Paid,45 days
+INV-884,Zephyr Logistics Pvt Ltd,2026-08-14,6.0,Paid,45 days
+INV-898,Vayuna Mobility Holdings Ltd,2026-08-14,2.9,Paid,45 days
+INV-849,Sahya Bus Corporation Ltd,2026-08-27,14.3,Paid,45 days
+INV-803,Meruva EV Pvt Ltd,2026-08-28,35.4,Open,45 days
+INV-895,Malwa Tractor Parts Pvt Ltd,2026-08-28,3.7,Paid,45 days
+INV-829,Vayuna Mobility Holdings Ltd,2026-09-07,10.7,Paid,45 days
+INV-864,Orbit Two-Wheelers Ltd,2026-09-08,12.1,Paid,45 days
+INV-839,Halcyon Gensets Pvt Ltd,2026-09-15,5.8,Open,45 days
+INV-827,Kestrel Auto Ancillary Pvt Ltd,2026-09-16,6.5,Paid,45 days
+INV-903,KAA Exports Pvt Ltd,2026-09-18,13.4,Open,45 days
+INV-847,Varda Agro Implements Pvt Ltd,2026-09-19,9.6,Paid,45 days
+INV-852,Prithvi Earthmovers Ltd,2026-09-19,3.2,Paid,45 days
+INV-805,Vayuna Mobility Holdings Ltd,2026-09-20,48.0,Open,45 days
+INV-902,Prithvi Earthmovers Ltd,2026-09-20,4.7,Paid,45 days
+INV-820,Dhruva E-Rickshaw Pvt Ltd,2026-09-22,11.4,Open,45 days
+INV-843,Prithvi Earthmovers Ltd,2026-09-23,4.5,Open,45 days
+INV-872,Dhruva E-Rickshaw Pvt Ltd,2026-09-24,10.8,Open,45 days
+INV-888,Arka Mobility Pvt Ltd,2026-09-24,7.4,Open,45 days
+INV-894,Solaris Bus Body Pvt Ltd,2026-09-24,12.2,Open,45 days
+INV-874,Vayuna Mobility Holdings Ltd,2026-09-25,12.5,Open,45 days
+INV-885,Trident Coach Builders Ltd,2026-09-28,15.9,Open,45 days
+INV-807,Indrel Tractors and Farm Equipment Ltd,2026-09-30,55.0,Open,45 days
+INV-878,Trident Coach Builders Ltd,2026-10-05,3.1,Open,45 days
+INV-809,Sahya Bus Corporation Ltd,2026-10-08,23.6,Open,45 days
+INV-845,Vayuna Mobility Holdings Ltd,2026-10-08,4.7,Open,45 days
+INV-848,Dhruva E-Rickshaw Pvt Ltd,2026-10-08,5.0,Open,45 days
+INV-853,Dhruva E-Rickshaw Pvt Ltd,2026-10-08,5.9,Open,45 days
+INV-891,Varda Agro Implements Pvt Ltd,2026-10-09,3.6,Open,45 days
+INV-810,Orbit Two-Wheelers Ltd,2026-10-12,33.0,Open,45 days
+INV-873,Varda Agro Implements Pvt Ltd,2026-10-15,8.9,Open,45 days
+INV-875,Arka Mobility Pvt Ltd,2026-10-16,9.4,Paid,45 days
+INV-856,Kestrel Auto Ancillary Pvt Ltd,2026-10-19,2.5,Open,45 days
+INV-812,Vayuna Mobility Holdings Ltd,2026-10-25,71.0,Open,45 days
+INV-834,Arka Mobility Pvt Ltd,2026-10-25,6.6,Open,45 days
+INV-862,Indrel Tractors and Farm Equipment Ltd,2026-10-28,13.9,Open,45 days
+INV-899,Dhruva E-Rickshaw Pvt Ltd,2026-10-29,15.0,Paid,45 days
+INV-814,Coastline Fleet Services Pvt Ltd,2026-10-30,21.2,Open,45 days
+INV-815,Meruva EV Pvt Ltd,2026-11-05,29.5,Open,45 days
+INV-842,Prithvi Earthmovers Ltd,2026-11-08,12.6,Open,45 days
+INV-867,Arka Mobility Pvt Ltd,2026-11-08,11.8,Open,45 days
+INV-816,Indrel Tractors and Farm Equipment Ltd,2026-11-12,41.3,Open,45 days
+INV-881,Prithvi Earthmovers Ltd,2026-11-14,6.3,Open,45 days
+INV-863,Coastline Fleet Services Pvt Ltd,2026-11-16,13.0,Open,45 days
+INV-818,Orbit Two-Wheelers Ltd,2026-11-20,27.1,Open,45 days
+INV-883,Prithvi Earthmovers Ltd,2026-11-20,5.0,Paid,45 days
+INV-854,Sahya Bus Corporation Ltd,2026-11-25,8.4,Open,45 days
+INV-870,Solaris Bus Body Pvt Ltd,2026-11-25,3.2,Open,45 days
+INV-826,Orbit Two-Wheelers Ltd,2026-11-28,9.2,Open,45 days

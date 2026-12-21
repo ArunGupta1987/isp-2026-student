@@ -1,0 +1,8 @@
+group_id,group_name,bill_to_entity,basis
+GRP-VAYUNA,Vayuna group,Vayuna Mobility Holdings Ltd,"owner_decisions.md decision 1: VML Pune and VML Chennai are in the Vayuna group"
+GRP-VAYUNA,Vayuna group,Meruva EV Pvt Ltd,"owner_decisions.md decision 1: Meruva is wholly owned by Vayuna"
+GRP-VAYUNA,Vayuna group,Arka Mobility Pvt Ltd,"owner_decisions.md decision 1: Arka Mobility is a joint venture that Vayuna controls (60%)"
+GRP-KESTREL,Kestrel group,Kestrel Auto Ancillary Pvt Ltd,"owner_decisions.md decision 1: KAA Exports is the export arm of Kestrel Auto Ancillary, same owners"
+GRP-KESTREL,Kestrel group,KAA Exports Pvt Ltd,"owner_decisions.md decision 1: KAA Exports is the export arm of Kestrel Auto Ancillary, same owners"
+GRP-SAHYA,Sahya group,Sahya Bus Corporation Ltd,"owner_decisions.md decision 1: Solaris Bus Body was bought by Sahya Bus Corporation in June 2026"
+GRP-SAHYA,Sahya group,Solaris Bus Body Pvt Ltd,"owner_decisions.md decision 1: Solaris Bus Body was bought by Sahya Bus Corporation in June 2026"

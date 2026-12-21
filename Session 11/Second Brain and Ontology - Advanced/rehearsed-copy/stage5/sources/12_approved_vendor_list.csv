@@ -1,0 +1,17 @@
+component,supplier,status,unit_price_rs,lead_time_days
+ST-01,Deccan Steel Works,Primary,640,10
+ST-01,Godavari Alloys,Approved alternate,668,14
+CA-21,Kiran Castings,Primary,910,12
+CA-21,Vindhya Castings,Under evaluation,870,
+SK-07,Polyseal Rubber,Primary,85,7
+SK-07,Elastomer Works,Approved alternate,92,9
+FL-03,Fricto Linings,Primary,140,15
+ZX-9,Zenith Electronics (import),Primary,510,35
+ZX-9,Lumen Semicon,Approved alternate,,
+HS-12,Kiran Castings,Primary,190,12
+WL-05,Wirelane Cables,Primary,75,6
+CA-55,Kiran Castings,Primary,1150,12
+CA-55,Narmada Foundry,Approved alternate,1210,16
+BR-08,Rollon Bearings,Primary,260,8
+AL-60,Narmada Foundry,Primary,980,16
+BU-02,Polyseal Rubber,Primary,22,7

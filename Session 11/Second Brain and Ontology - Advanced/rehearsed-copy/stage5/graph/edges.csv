@@ -1,0 +1,413 @@
+src,type,dst,qty_per_unit,status,unit_price_rs,lead_time_days,basis,source
+BE-VAYUNA,MEMBER_OF,GRP-VAYUNA,,,,,owner_decisions.md decision 1: VML Pune and VML Chennai are in the Vayuna group,owner_decisions.md
+BE-INDREL,MEMBER_OF,GRP-INDREL,,,,,not in any group named by the owners: a customer on its own,owner_decisions.md
+BE-SAHYA,MEMBER_OF,GRP-SAHYA,,,,,owner_decisions.md decision 1: Solaris Bus Body was bought by Sahya Bus Corporation in June 2026,owner_decisions.md
+BE-COASTLINE,MEMBER_OF,GRP-COASTLINE,,,,,not in any group named by the owners: a customer on its own,owner_decisions.md
+BE-ORBIT,MEMBER_OF,GRP-ORBIT,,,,,not in any group named by the owners: a customer on its own,owner_decisions.md
+BE-MERUVA,MEMBER_OF,GRP-VAYUNA,,,,,owner_decisions.md decision 1: Meruva is wholly owned by Vayuna,owner_decisions.md
+BE-NIMBUS,MEMBER_OF,GRP-NIMBUS,,,,,not in any group named by the owners: a customer on its own,owner_decisions.md
+BE-PRITHVI,MEMBER_OF,GRP-PRITHVI,,,,,not in any group named by the owners: a customer on its own,owner_decisions.md
+BE-KESTREL,MEMBER_OF,GRP-KESTREL,,,,,"owner_decisions.md decision 1: KAA Exports is the export arm of Kestrel Auto Ancillary, same owners",owner_decisions.md
+BE-KAA,MEMBER_OF,GRP-KESTREL,,,,,"owner_decisions.md decision 1: KAA Exports is the export arm of Kestrel Auto Ancillary, same owners",owner_decisions.md
+BE-DHRUVA,MEMBER_OF,GRP-DHRUVA,,,,,not in any group named by the owners: a customer on its own,owner_decisions.md
+BE-MALWA,MEMBER_OF,GRP-MALWA,,,,,not in any group named by the owners: a customer on its own,owner_decisions.md
+BE-TRIDENT,MEMBER_OF,GRP-TRIDENT,,,,,not in any group named by the owners: a customer on its own,owner_decisions.md
+BE-ZEPHYR,MEMBER_OF,GRP-ZEPHYR,,,,,not in any group named by the owners: a customer on its own,owner_decisions.md
+BE-ARKA,MEMBER_OF,GRP-VAYUNA,,,,,owner_decisions.md decision 1: Arka Mobility is a joint venture that Vayuna controls (60%),owner_decisions.md
+BE-HALCYON,MEMBER_OF,GRP-HALCYON,,,,,not in any group named by the owners: a customer on its own,owner_decisions.md
+BE-VARDA,MEMBER_OF,GRP-VARDA,,,,,not in any group named by the owners: a customer on its own,owner_decisions.md
+BE-SOLARIS,MEMBER_OF,GRP-SAHYA,,,,,owner_decisions.md decision 1: Solaris Bus Body was bought by Sahya Bus Corporation in June 2026,owner_decisions.md
+C-101,BILLS_TO,BE-VAYUNA,,,,,,sources/04_erp_customer_master.csv
+C-102,BILLS_TO,BE-VAYUNA,,,,,,sources/04_erp_customer_master.csv
+C-103,BILLS_TO,BE-INDREL,,,,,,sources/04_erp_customer_master.csv
+C-104,BILLS_TO,BE-SAHYA,,,,,,sources/04_erp_customer_master.csv
+C-105,BILLS_TO,BE-COASTLINE,,,,,,sources/04_erp_customer_master.csv
+C-106,BILLS_TO,BE-ORBIT,,,,,,sources/04_erp_customer_master.csv
+C-107,BILLS_TO,BE-MERUVA,,,,,,sources/04_erp_customer_master.csv
+C-108,BILLS_TO,BE-SAHYA,,,,,,sources/04_erp_customer_master.csv
+C-109,BILLS_TO,BE-NIMBUS,,,,,,sources/04_erp_customer_master.csv
+C-110,BILLS_TO,BE-PRITHVI,,,,,,sources/04_erp_customer_master.csv
+C-111,BILLS_TO,BE-PRITHVI,,,,,,sources/04_erp_customer_master.csv
+C-112,BILLS_TO,BE-KESTREL,,,,,,sources/04_erp_customer_master.csv
+C-113,BILLS_TO,BE-KAA,,,,,,sources/04_erp_customer_master.csv
+C-114,BILLS_TO,BE-DHRUVA,,,,,,sources/04_erp_customer_master.csv
+C-115,BILLS_TO,BE-MALWA,,,,,,sources/04_erp_customer_master.csv
+C-116,BILLS_TO,BE-TRIDENT,,,,,,sources/04_erp_customer_master.csv
+C-117,BILLS_TO,BE-ZEPHYR,,,,,,sources/04_erp_customer_master.csv
+C-118,BILLS_TO,BE-ARKA,,,,,,sources/04_erp_customer_master.csv
+C-119,BILLS_TO,BE-HALCYON,,,,,,sources/04_erp_customer_master.csv
+C-121,BILLS_TO,BE-COASTLINE,,,,,,sources/04_erp_customer_master.csv
+C-122,BILLS_TO,BE-ORBIT,,,,,,sources/04_erp_customer_master.csv
+C-123,BILLS_TO,BE-VARDA,,,,,,sources/04_erp_customer_master.csv
+C-124,BILLS_TO,BE-SOLARIS,,,,,,sources/04_erp_customer_master.csv
+CRM-VAYUNA,CRM_FOR,BE-VAYUNA,,,,,matched by name; names differ (CRM 'Vayuna Motors Ltd' vs ERP 'Vayuna Mobility Holdings Ltd'); CRM note 'Pune and Chennai plants' fits codes C-101 and C-102,sources/05_crm_accounts.csv
+CRM-VAYUNA,MANAGED_BY,PER-KULKARNI,,,,,,sources/05_crm_accounts.csv
+CRM-MERUVA,CRM_FOR,BE-MERUVA,,,,,matched by name,sources/05_crm_accounts.csv
+CRM-MERUVA,MANAGED_BY,PER-KULKARNI,,,,,,sources/05_crm_accounts.csv
+CRM-INDREL,CRM_FOR,BE-INDREL,,,,,matched by name,sources/05_crm_accounts.csv
+CRM-INDREL,MANAGED_BY,PER-MEHTA,,,,,,sources/05_crm_accounts.csv
+CRM-SAHYA,CRM_FOR,BE-SAHYA,,,,,matched by name,sources/05_crm_accounts.csv
+CRM-SAHYA,MANAGED_BY,PER-MEHTA,,,,,,sources/05_crm_accounts.csv
+CRM-COASTLINE,CRM_FOR,BE-COASTLINE,,,,,matched by name,sources/05_crm_accounts.csv
+CRM-COASTLINE,MANAGED_BY,PER-THOMAS,,,,,,sources/05_crm_accounts.csv
+CRM-ORBIT,CRM_FOR,BE-ORBIT,,,,,matched by name,sources/05_crm_accounts.csv
+CRM-ORBIT,MANAGED_BY,PER-THOMAS,,,,,,sources/05_crm_accounts.csv
+CRM-NIMBUS,CRM_FOR,BE-NIMBUS,,,,,matched by name,sources/05_crm_accounts.csv
+CRM-NIMBUS,MANAGED_BY,PER-MEHTA,,,,,,sources/05_crm_accounts.csv
+CRM-PRITHVI,CRM_FOR,BE-PRITHVI,,,,,matched by name,sources/05_crm_accounts.csv
+CRM-PRITHVI,MANAGED_BY,PER-MEHTA,,,,,,sources/05_crm_accounts.csv
+CRM-KESTREL,CRM_FOR,BE-KESTREL,,,,,matched by name,sources/05_crm_accounts.csv
+CRM-KESTREL,MANAGED_BY,PER-THOMAS,,,,,,sources/05_crm_accounts.csv
+CRM-KAA,CRM_FOR,BE-KAA,,,,,matched by name,sources/05_crm_accounts.csv
+CRM-KAA,MANAGED_BY,PER-THOMAS,,,,,,sources/05_crm_accounts.csv
+CRM-DHRUVA,CRM_FOR,BE-DHRUVA,,,,,matched by name,sources/05_crm_accounts.csv
+CRM-DHRUVA,MANAGED_BY,PER-KULKARNI,,,,,,sources/05_crm_accounts.csv
+CRM-MALWA,CRM_FOR,BE-MALWA,,,,,matched by name,sources/05_crm_accounts.csv
+CRM-MALWA,MANAGED_BY,PER-MEHTA,,,,,,sources/05_crm_accounts.csv
+CRM-TRIDENT,CRM_FOR,BE-TRIDENT,,,,,matched by name,sources/05_crm_accounts.csv
+CRM-TRIDENT,MANAGED_BY,PER-MEHTA,,,,,,sources/05_crm_accounts.csv
+CRM-ZEPHYR,CRM_FOR,BE-ZEPHYR,,,,,matched by name,sources/05_crm_accounts.csv
+CRM-ZEPHYR,MANAGED_BY,PER-THOMAS,,,,,,sources/05_crm_accounts.csv
+CRM-ARKA,CRM_FOR,BE-ARKA,,,,,matched by name,sources/05_crm_accounts.csv
+CRM-ARKA,MANAGED_BY,PER-KULKARNI,,,,,,sources/05_crm_accounts.csv
+CRM-HALCYON,CRM_FOR,BE-HALCYON,,,,,matched by name,sources/05_crm_accounts.csv
+CRM-HALCYON,MANAGED_BY,PER-THOMAS,,,,,,sources/05_crm_accounts.csv
+CRM-VARDA,CRM_FOR,BE-VARDA,,,,,matched by name,sources/05_crm_accounts.csv
+CRM-VARDA,MANAGED_BY,PER-MEHTA,,,,,,sources/05_crm_accounts.csv
+CRM-SOLARIS,CRM_FOR,BE-SOLARIS,,,,,matched by name,sources/05_crm_accounts.csv
+CRM-SOLARIS,MANAGED_BY,PER-MEHTA,,,,,,sources/05_crm_accounts.csv
+BD-110,USES_COMPONENT,ST-01,1,,,,,sources/11_bill_of_materials.csv
+BC-220,USES_COMPONENT,CA-21,1,,,,,sources/11_bill_of_materials.csv
+BC-220,USES_COMPONENT,SK-07,1,,,,,sources/11_bill_of_materials.csv
+CP-330,USES_COMPONENT,ST-01,1,,,,,sources/11_bill_of_materials.csv
+CP-330,USES_COMPONENT,FL-03,2,,,,,sources/11_bill_of_materials.csv
+AS-440,USES_COMPONENT,ZX-9,1,,,,,sources/11_bill_of_materials.csv
+AS-440,USES_COMPONENT,HS-12,1,,,,,sources/11_bill_of_materials.csv
+AS-440,USES_COMPONENT,WL-05,1,,,,,sources/11_bill_of_materials.csv
+WH-550,USES_COMPONENT,CA-55,1,,,,,sources/11_bill_of_materials.csv
+WH-550,USES_COMPONENT,BR-08,2,,,,,sources/11_bill_of_materials.csv
+EP-660,USES_COMPONENT,AL-60,1,,,,,sources/11_bill_of_materials.csv
+EP-660,USES_COMPONENT,BU-02,4,,,,,sources/11_bill_of_materials.csv
+SUP-DECCAN,SUPPLIES,ST-01,,Primary,640,10,,sources/12_approved_vendor_list.csv
+SUP-GODAVARI,SUPPLIES,ST-01,,Approved alternate,668,14,,sources/12_approved_vendor_list.csv
+SUP-KIRAN,SUPPLIES,CA-21,,Primary,910,12,,sources/12_approved_vendor_list.csv
+SUP-VINDHYA,SUPPLIES,CA-21,,Under evaluation,870,,,sources/12_approved_vendor_list.csv
+SUP-POLYSEAL,SUPPLIES,SK-07,,Primary,85,7,,sources/12_approved_vendor_list.csv
+SUP-ELASTOMER,SUPPLIES,SK-07,,Approved alternate,92,9,,sources/12_approved_vendor_list.csv
+SUP-FRICTO,SUPPLIES,FL-03,,Primary,140,15,,sources/12_approved_vendor_list.csv
+SUP-ZENITH,SUPPLIES,ZX-9,,Primary,510,35,,sources/12_approved_vendor_list.csv
+SUP-LUMEN,SUPPLIES,ZX-9,,Approved alternate,,,,sources/12_approved_vendor_list.csv
+SUP-KIRAN,SUPPLIES,HS-12,,Primary,190,12,,sources/12_approved_vendor_list.csv
+SUP-WIRELANE,SUPPLIES,WL-05,,Primary,75,6,,sources/12_approved_vendor_list.csv
+SUP-KIRAN,SUPPLIES,CA-55,,Primary,1150,12,,sources/12_approved_vendor_list.csv
+SUP-NARMADA,SUPPLIES,CA-55,,Approved alternate,1210,16,,sources/12_approved_vendor_list.csv
+SUP-ROLLON,SUPPLIES,BR-08,,Primary,260,8,,sources/12_approved_vendor_list.csv
+SUP-NARMADA,SUPPLIES,AL-60,,Primary,980,16,,sources/12_approved_vendor_list.csv
+SUP-POLYSEAL,SUPPLIES,BU-02,,Primary,22,7,,sources/12_approved_vendor_list.csv
+INVPOS-BD-110,STOCK_OF,BD-110,,,,,,sources/09_erp_inventory.csv
+INVPOS-BC-220,STOCK_OF,BC-220,,,,,,sources/09_erp_inventory.csv
+INVPOS-CP-330,STOCK_OF,CP-330,,,,,,sources/09_erp_inventory.csv
+INVPOS-AS-440,STOCK_OF,AS-440,,,,,,sources/09_erp_inventory.csv
+INVPOS-WH-550,STOCK_OF,WH-550,,,,,,sources/09_erp_inventory.csv
+INVPOS-EP-660,STOCK_OF,EP-660,,,,,,sources/09_erp_inventory.csv
+INVPOS-ZX-9,STOCK_OF,ZX-9,,,,,,sources/09_erp_inventory.csv
+INVPOS-HS-12,STOCK_OF,HS-12,,,,,,sources/09_erp_inventory.csv
+INVPOS-CA-21,STOCK_OF,CA-21,,,,,,sources/09_erp_inventory.csv
+INVPOS-CA-55,STOCK_OF,CA-55,,,,,,sources/09_erp_inventory.csv
+INVPOS-ST-01,STOCK_OF,ST-01,,,,,,sources/09_erp_inventory.csv
+COUNT-BD-110,COUNT_OF,BD-110,,,,,,sources/10_warehouse_stock_count.csv
+COUNT-BC-220,COUNT_OF,BC-220,,,,,,sources/10_warehouse_stock_count.csv
+COUNT-CP-330,COUNT_OF,CP-330,,,,,,sources/10_warehouse_stock_count.csv
+COUNT-AS-440,COUNT_OF,AS-440,,,,,,sources/10_warehouse_stock_count.csv
+COUNT-WH-550,COUNT_OF,WH-550,,,,,,sources/10_warehouse_stock_count.csv
+COUNT-EP-660,COUNT_OF,EP-660,,,,,,sources/10_warehouse_stock_count.csv
+SO-2244,PLACED_BY,C-103,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2244,ORDERS_PRODUCT,BC-220,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2245,PLACED_BY,C-104,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2245,ORDERS_PRODUCT,EP-660,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2284,PLACED_BY,C-122,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2284,ORDERS_PRODUCT,BD-110,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2211,PLACED_BY,C-107,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2211,ORDERS_PRODUCT,AS-440,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2287,PLACED_BY,C-113,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2287,ORDERS_PRODUCT,CP-330,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2251,PLACED_BY,C-121,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2251,ORDERS_PRODUCT,BD-110,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2268,PLACED_BY,C-114,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2268,ORDERS_PRODUCT,BC-220,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2207,PLACED_BY,C-105,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2207,ORDERS_PRODUCT,AS-440,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2265,PLACED_BY,C-113,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2265,ORDERS_PRODUCT,WH-550,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2296,PLACED_BY,C-123,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2296,ORDERS_PRODUCT,BC-220,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2253,PLACED_BY,C-115,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2253,ORDERS_PRODUCT,EP-660,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2243,PLACED_BY,C-115,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2243,ORDERS_PRODUCT,BD-110,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2304,PLACED_BY,C-101,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2304,ORDERS_PRODUCT,EP-660,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2276,PLACED_BY,C-105,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2276,ORDERS_PRODUCT,BD-110,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2264,PLACED_BY,C-124,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2264,ORDERS_PRODUCT,CP-330,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2258,PLACED_BY,C-115,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2258,ORDERS_PRODUCT,EP-660,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2279,PLACED_BY,C-114,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2279,ORDERS_PRODUCT,EP-660,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2240,PLACED_BY,C-105,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2240,ORDERS_PRODUCT,CP-330,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2248,PLACED_BY,C-105,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2248,ORDERS_PRODUCT,WH-550,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2310,PLACED_BY,C-105,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2310,ORDERS_PRODUCT,BD-110,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2218,PLACED_BY,C-103,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2218,ORDERS_PRODUCT,BC-220,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2247,PLACED_BY,C-102,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2247,ORDERS_PRODUCT,BC-220,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2306,PLACED_BY,C-114,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2306,ORDERS_PRODUCT,BD-110,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2270,PLACED_BY,C-121,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2270,ORDERS_PRODUCT,WH-550,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2302,PLACED_BY,C-108,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2302,ORDERS_PRODUCT,BD-110,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2228,PLACED_BY,C-104,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2228,ORDERS_PRODUCT,BD-110,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2303,PLACED_BY,C-107,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2303,ORDERS_PRODUCT,CP-330,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2295,PLACED_BY,C-108,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2295,ORDERS_PRODUCT,CP-330,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2300,PLACED_BY,C-107,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2300,ORDERS_PRODUCT,CP-330,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2285,PLACED_BY,C-113,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2285,ORDERS_PRODUCT,BD-110,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2283,PLACED_BY,C-123,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2283,ORDERS_PRODUCT,CP-330,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2224,PLACED_BY,C-105,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2224,ORDERS_PRODUCT,BC-220,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2230,PLACED_BY,C-103,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2230,ORDERS_PRODUCT,AS-440,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2262,PLACED_BY,C-103,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2262,ORDERS_PRODUCT,WH-550,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2212,PLACED_BY,C-107,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2212,ORDERS_PRODUCT,EP-660,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2311,PLACED_BY,C-123,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2311,ORDERS_PRODUCT,BC-220,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2308,PLACED_BY,C-116,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2308,ORDERS_PRODUCT,WH-550,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2273,PLACED_BY,C-103,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2273,ORDERS_PRODUCT,BC-220,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2301,PLACED_BY,C-113,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2301,ORDERS_PRODUCT,CP-330,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2242,PLACED_BY,C-102,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2242,ORDERS_PRODUCT,EP-660,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2298,PLACED_BY,C-117,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2298,ORDERS_PRODUCT,EP-660,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2257,PLACED_BY,C-111,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2257,ORDERS_PRODUCT,WH-550,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2288,PLACED_BY,C-104,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2288,ORDERS_PRODUCT,BD-110,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2261,PLACED_BY,C-123,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2261,ORDERS_PRODUCT,CP-330,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2293,PLACED_BY,C-101,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2293,ORDERS_PRODUCT,EP-660,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2269,PLACED_BY,C-103,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2269,ORDERS_PRODUCT,WH-550,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2272,PLACED_BY,C-113,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2272,ORDERS_PRODUCT,WH-550,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2282,PLACED_BY,C-116,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2282,ORDERS_PRODUCT,BC-220,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2201,PLACED_BY,C-101,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2201,ORDERS_PRODUCT,BD-110,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2260,PLACED_BY,C-103,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2260,ORDERS_PRODUCT,BD-110,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2222,PLACED_BY,C-106,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2222,ORDERS_PRODUCT,AS-440,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2271,PLACED_BY,C-121,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2271,ORDERS_PRODUCT,WH-550,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2250,PLACED_BY,C-122,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2250,ORDERS_PRODUCT,EP-660,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2305,PLACED_BY,C-124,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2305,ORDERS_PRODUCT,CP-330,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2281,PLACED_BY,C-102,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2281,ORDERS_PRODUCT,WH-550,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2291,PLACED_BY,C-117,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2291,ORDERS_PRODUCT,CP-330,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2216,PLACED_BY,C-108,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2216,ORDERS_PRODUCT,WH-550,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2256,PLACED_BY,C-111,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2256,ORDERS_PRODUCT,EP-660,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2215,PLACED_BY,C-101,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2215,ORDERS_PRODUCT,AS-440,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2297,PLACED_BY,C-114,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2297,ORDERS_PRODUCT,BC-220,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2278,PLACED_BY,C-123,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2278,ORDERS_PRODUCT,EP-660,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2294,PLACED_BY,C-110,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2294,ORDERS_PRODUCT,BD-110,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2274,PLACED_BY,C-108,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2274,ORDERS_PRODUCT,BC-220,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2290,PLACED_BY,C-104,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2290,ORDERS_PRODUCT,BC-220,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2280,PLACED_BY,C-104,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2280,ORDERS_PRODUCT,WH-550,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2267,PLACED_BY,C-107,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2267,ORDERS_PRODUCT,BD-110,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2213,PLACED_BY,C-106,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2213,ORDERS_PRODUCT,BD-110,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2307,PLACED_BY,C-115,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2307,ORDERS_PRODUCT,BC-220,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2275,PLACED_BY,C-106,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2275,ORDERS_PRODUCT,EP-660,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2255,PLACED_BY,C-106,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2255,ORDERS_PRODUCT,BC-220,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2263,PLACED_BY,C-103,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2263,ORDERS_PRODUCT,WH-550,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2252,PLACED_BY,C-123,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2252,ORDERS_PRODUCT,BD-110,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2286,PLACED_BY,C-123,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2286,ORDERS_PRODUCT,BC-220,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2259,PLACED_BY,C-105,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2259,ORDERS_PRODUCT,CP-330,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2299,PLACED_BY,C-101,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2299,ORDERS_PRODUCT,BD-110,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2254,PLACED_BY,C-116,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2254,ORDERS_PRODUCT,EP-660,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2205,PLACED_BY,C-102,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2205,ORDERS_PRODUCT,BC-220,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2249,PLACED_BY,C-121,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2249,ORDERS_PRODUCT,CP-330,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2246,PLACED_BY,C-102,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2246,ORDERS_PRODUCT,EP-660,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2277,PLACED_BY,C-123,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2277,ORDERS_PRODUCT,CP-330,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2233,PLACED_BY,C-107,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2233,ORDERS_PRODUCT,EP-660,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2289,PLACED_BY,C-117,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2289,ORDERS_PRODUCT,WH-550,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2226,PLACED_BY,C-102,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2226,ORDERS_PRODUCT,CP-330,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2202,PLACED_BY,C-103,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2202,ORDERS_PRODUCT,CP-330,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2204,PLACED_BY,C-104,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2204,ORDERS_PRODUCT,WH-550,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2231,PLACED_BY,C-101,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2231,ORDERS_PRODUCT,WH-550,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2309,PLACED_BY,C-106,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2309,ORDERS_PRODUCT,BD-110,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2292,PLACED_BY,C-107,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2292,ORDERS_PRODUCT,BD-110,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2241,PLACED_BY,C-103,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2241,ORDERS_PRODUCT,BD-110,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2266,PLACED_BY,C-106,,,,,,sources/07_erp_open_sales_orders.csv
+SO-2266,ORDERS_PRODUCT,CP-330,,,,,,sources/07_erp_open_sales_orders.csv
+INV-896,BILLED_TO,BE-KESTREL,,,,,,sources/08_receivables_ledger.csv
+INV-828,BILLED_TO,BE-KAA,,,,,,sources/08_receivables_ledger.csv
+INV-844,BILLED_TO,BE-KAA,,,,,,sources/08_receivables_ledger.csv
+INV-869,BILLED_TO,BE-COASTLINE,,,,,,sources/08_receivables_ledger.csv
+INV-887,BILLED_TO,BE-ZEPHYR,,,,,,sources/08_receivables_ledger.csv
+INV-861,BILLED_TO,BE-DHRUVA,,,,,,sources/08_receivables_ledger.csv
+INV-893,BILLED_TO,BE-DHRUVA,,,,,,sources/08_receivables_ledger.csv
+INV-840,BILLED_TO,BE-COASTLINE,,,,,,sources/08_receivables_ledger.csv
+INV-866,BILLED_TO,BE-COASTLINE,,,,,,sources/08_receivables_ledger.csv
+INV-900,BILLED_TO,BE-PRITHVI,,,,,,sources/08_receivables_ledger.csv
+INV-835,BILLED_TO,BE-PRITHVI,,,,,,sources/08_receivables_ledger.csv
+INV-830,BILLED_TO,BE-ARKA,,,,,,sources/08_receivables_ledger.csv
+INV-771,BILLED_TO,BE-VAYUNA,,,,,,sources/08_receivables_ledger.csv
+INV-821,BILLED_TO,BE-MALWA,,,,,,sources/08_receivables_ledger.csv
+INV-889,BILLED_TO,BE-MERUVA,,,,,,sources/08_receivables_ledger.csv
+INV-837,BILLED_TO,BE-PRITHVI,,,,,,sources/08_receivables_ledger.csv
+INV-858,BILLED_TO,BE-DHRUVA,,,,,,sources/08_receivables_ledger.csv
+INV-860,BILLED_TO,BE-PRITHVI,,,,,,sources/08_receivables_ledger.csv
+INV-831,BILLED_TO,BE-SAHYA,,,,,,sources/08_receivables_ledger.csv
+INV-897,BILLED_TO,BE-DHRUVA,,,,,,sources/08_receivables_ledger.csv
+INV-779,BILLED_TO,BE-ORBIT,,,,,,sources/08_receivables_ledger.csv
+INV-838,BILLED_TO,BE-PRITHVI,,,,,,sources/08_receivables_ledger.csv
+INV-851,BILLED_TO,BE-VAYUNA,,,,,,sources/08_receivables_ledger.csv
+INV-871,BILLED_TO,BE-VAYUNA,,,,,,sources/08_receivables_ledger.csv
+INV-882,BILLED_TO,BE-COASTLINE,,,,,,sources/08_receivables_ledger.csv
+INV-850,BILLED_TO,BE-VARDA,,,,,,sources/08_receivables_ledger.csv
+INV-868,BILLED_TO,BE-ARKA,,,,,,sources/08_receivables_ledger.csv
+INV-823,BILLED_TO,BE-KAA,,,,,,sources/08_receivables_ledger.csv
+INV-865,BILLED_TO,BE-ZEPHYR,,,,,,sources/08_receivables_ledger.csv
+INV-822,BILLED_TO,BE-SAHYA,,,,,,sources/08_receivables_ledger.csv
+INV-825,BILLED_TO,BE-ZEPHYR,,,,,,sources/08_receivables_ledger.csv
+INV-841,BILLED_TO,BE-SAHYA,,,,,,sources/08_receivables_ledger.csv
+INV-802,BILLED_TO,BE-COASTLINE,,,,,,sources/08_receivables_ledger.csv
+INV-784,BILLED_TO,BE-INDREL,,,,,,sources/08_receivables_ledger.csv
+INV-880,BILLED_TO,BE-VARDA,,,,,,sources/08_receivables_ledger.csv
+INV-886,BILLED_TO,BE-HALCYON,,,,,,sources/08_receivables_ledger.csv
+INV-877,BILLED_TO,BE-SAHYA,,,,,,sources/08_receivables_ledger.csv
+INV-857,BILLED_TO,BE-PRITHVI,,,,,,sources/08_receivables_ledger.csv
+INV-824,BILLED_TO,BE-TRIDENT,,,,,,sources/08_receivables_ledger.csv
+INV-892,BILLED_TO,BE-KAA,,,,,,sources/08_receivables_ledger.csv
+INV-846,BILLED_TO,BE-ZEPHYR,,,,,,sources/08_receivables_ledger.csv
+INV-859,BILLED_TO,BE-MERUVA,,,,,,sources/08_receivables_ledger.csv
+INV-790,BILLED_TO,BE-SAHYA,,,,,,sources/08_receivables_ledger.csv
+INV-876,BILLED_TO,BE-ZEPHYR,,,,,,sources/08_receivables_ledger.csv
+INV-833,BILLED_TO,BE-SOLARIS,,,,,,sources/08_receivables_ledger.csv
+INV-890,BILLED_TO,BE-ARKA,,,,,,sources/08_receivables_ledger.csv
+INV-836,BILLED_TO,BE-INDREL,,,,,,sources/08_receivables_ledger.csv
+INV-855,BILLED_TO,BE-ORBIT,,,,,,sources/08_receivables_ledger.csv
+INV-832,BILLED_TO,BE-ORBIT,,,,,,sources/08_receivables_ledger.csv
+INV-801,BILLED_TO,BE-VAYUNA,,,,,,sources/08_receivables_ledger.csv
+INV-879,BILLED_TO,BE-SOLARIS,,,,,,sources/08_receivables_ledger.csv
+INV-901,BILLED_TO,BE-SOLARIS,,,,,,sources/08_receivables_ledger.csv
+INV-884,BILLED_TO,BE-ZEPHYR,,,,,,sources/08_receivables_ledger.csv
+INV-898,BILLED_TO,BE-VAYUNA,,,,,,sources/08_receivables_ledger.csv
+INV-849,BILLED_TO,BE-SAHYA,,,,,,sources/08_receivables_ledger.csv
+INV-803,BILLED_TO,BE-MERUVA,,,,,,sources/08_receivables_ledger.csv
+INV-895,BILLED_TO,BE-MALWA,,,,,,sources/08_receivables_ledger.csv
+INV-829,BILLED_TO,BE-VAYUNA,,,,,,sources/08_receivables_ledger.csv
+INV-864,BILLED_TO,BE-ORBIT,,,,,,sources/08_receivables_ledger.csv
+INV-839,BILLED_TO,BE-HALCYON,,,,,,sources/08_receivables_ledger.csv
+INV-827,BILLED_TO,BE-KESTREL,,,,,,sources/08_receivables_ledger.csv
+INV-903,BILLED_TO,BE-KAA,,,,,,sources/08_receivables_ledger.csv
+INV-847,BILLED_TO,BE-VARDA,,,,,,sources/08_receivables_ledger.csv
+INV-852,BILLED_TO,BE-PRITHVI,,,,,,sources/08_receivables_ledger.csv
+INV-805,BILLED_TO,BE-VAYUNA,,,,,,sources/08_receivables_ledger.csv
+INV-902,BILLED_TO,BE-PRITHVI,,,,,,sources/08_receivables_ledger.csv
+INV-820,BILLED_TO,BE-DHRUVA,,,,,,sources/08_receivables_ledger.csv
+INV-843,BILLED_TO,BE-PRITHVI,,,,,,sources/08_receivables_ledger.csv
+INV-872,BILLED_TO,BE-DHRUVA,,,,,,sources/08_receivables_ledger.csv
+INV-888,BILLED_TO,BE-ARKA,,,,,,sources/08_receivables_ledger.csv
+INV-894,BILLED_TO,BE-SOLARIS,,,,,,sources/08_receivables_ledger.csv
+INV-874,BILLED_TO,BE-VAYUNA,,,,,,sources/08_receivables_ledger.csv
+INV-885,BILLED_TO,BE-TRIDENT,,,,,,sources/08_receivables_ledger.csv
+INV-807,BILLED_TO,BE-INDREL,,,,,,sources/08_receivables_ledger.csv
+INV-878,BILLED_TO,BE-TRIDENT,,,,,,sources/08_receivables_ledger.csv
+INV-809,BILLED_TO,BE-SAHYA,,,,,,sources/08_receivables_ledger.csv
+INV-845,BILLED_TO,BE-VAYUNA,,,,,,sources/08_receivables_ledger.csv
+INV-848,BILLED_TO,BE-DHRUVA,,,,,,sources/08_receivables_ledger.csv
+INV-853,BILLED_TO,BE-DHRUVA,,,,,,sources/08_receivables_ledger.csv
+INV-891,BILLED_TO,BE-VARDA,,,,,,sources/08_receivables_ledger.csv
+INV-810,BILLED_TO,BE-ORBIT,,,,,,sources/08_receivables_ledger.csv
+INV-873,BILLED_TO,BE-VARDA,,,,,,sources/08_receivables_ledger.csv
+INV-875,BILLED_TO,BE-ARKA,,,,,,sources/08_receivables_ledger.csv
+INV-856,BILLED_TO,BE-KESTREL,,,,,,sources/08_receivables_ledger.csv
+INV-812,BILLED_TO,BE-VAYUNA,,,,,,sources/08_receivables_ledger.csv
+INV-834,BILLED_TO,BE-ARKA,,,,,,sources/08_receivables_ledger.csv
+INV-862,BILLED_TO,BE-INDREL,,,,,,sources/08_receivables_ledger.csv
+INV-899,BILLED_TO,BE-DHRUVA,,,,,,sources/08_receivables_ledger.csv
+INV-814,BILLED_TO,BE-COASTLINE,,,,,,sources/08_receivables_ledger.csv
+INV-815,BILLED_TO,BE-MERUVA,,,,,,sources/08_receivables_ledger.csv
+INV-842,BILLED_TO,BE-PRITHVI,,,,,,sources/08_receivables_ledger.csv
+INV-867,BILLED_TO,BE-ARKA,,,,,,sources/08_receivables_ledger.csv
+INV-816,BILLED_TO,BE-INDREL,,,,,,sources/08_receivables_ledger.csv
+INV-881,BILLED_TO,BE-PRITHVI,,,,,,sources/08_receivables_ledger.csv
+INV-863,BILLED_TO,BE-COASTLINE,,,,,,sources/08_receivables_ledger.csv
+INV-818,BILLED_TO,BE-ORBIT,,,,,,sources/08_receivables_ledger.csv
+INV-883,BILLED_TO,BE-PRITHVI,,,,,,sources/08_receivables_ledger.csv
+INV-854,BILLED_TO,BE-SAHYA,,,,,,sources/08_receivables_ledger.csv
+INV-870,BILLED_TO,BE-SOLARIS,,,,,,sources/08_receivables_ledger.csv
+INV-826,BILLED_TO,BE-ORBIT,,,,,,sources/08_receivables_ledger.csv
+PO-5512,PLACED_WITH,SUP-ZENITH,,,,,,sources/13_purchase_orders_open.csv
+PO-5512,ORDERS_COMPONENT,ZX-9,,,,,,sources/13_purchase_orders_open.csv
+NOTICE-PO-5512-2026-11-12,REVISES,PO-5512,,,,,,sources/17_emails.md
+NOTICE-PO-5512-2026-11-28,REVISES,PO-5512,,,,,,sources/17_emails.md
+PO-5518,PLACED_WITH,SUP-KIRAN,,,,,,sources/13_purchase_orders_open.csv
+PO-5518,ORDERS_COMPONENT,CA-21,,,,,,sources/13_purchase_orders_open.csv
+PO-5520,PLACED_WITH,SUP-DECCAN,,,,,,sources/13_purchase_orders_open.csv
+PO-5520,ORDERS_COMPONENT,ST-01,,,,,,sources/13_purchase_orders_open.csv
+PO-5523,PLACED_WITH,SUP-NARMADA,,,,,,sources/13_purchase_orders_open.csv
+PO-5523,ORDERS_COMPONENT,AL-60,,,,,,sources/13_purchase_orders_open.csv

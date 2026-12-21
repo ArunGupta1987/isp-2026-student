@@ -1,0 +1,13 @@
+product,product_name,component,component_name,qty_per_unit
+BD-110,Brake disc,ST-01,Steel billet,1
+BC-220,Brake caliper,CA-21,Caliper casting,1
+BC-220,Brake caliper,SK-07,Seal kit,1
+CP-330,Clutch plate,ST-01,Steel billet,1
+CP-330,Clutch plate,FL-03,Friction lining,2
+AS-440,ABS sensor,ZX-9,Sensor chip,1
+AS-440,ABS sensor,HS-12,Sensor housing,1
+AS-440,ABS sensor,WL-05,Cable set,1
+WH-550,Wheel hub,CA-55,Hub casting,1
+WH-550,Wheel hub,BR-08,Bearing,2
+EP-660,EV motor mount,AL-60,Aluminium casting,1
+EP-660,EV motor mount,BU-02,Rubber bush,4
