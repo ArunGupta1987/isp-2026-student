@@ -1,0 +1,1 @@
+- [Amounts in lakhs](amounts-in-lakhs.md) — user likes money figures in lakhs
