@@ -1,0 +1,5 @@
+From: sales@chitra-office.example
+Subject: Invoice INV-103
+
+Hello, invoice INV-103 for Rs 6,500 for printer paper and toner. Thank you.
+Chitra Office Supplies

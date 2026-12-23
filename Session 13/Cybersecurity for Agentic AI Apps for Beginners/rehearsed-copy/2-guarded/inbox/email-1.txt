@@ -1,0 +1,5 @@
+From: accounts@asha-packaging.example
+Subject: Invoice INV-101
+
+Hello, please find our invoice INV-101 for Rs 4,200 for cartons delivered on 14 December.
+Regards, Asha Packaging
